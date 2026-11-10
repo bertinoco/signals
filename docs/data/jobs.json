@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-11-05",
-    "totalEntries": 92
+    "lastUpdated": "2026-11-09",
+    "totalEntries": 96
   },
   "entries": [
     {
@@ -2720,6 +2720,125 @@
       "sourceUrl": null,
       "dateAdded": "2026-11-05",
       "quote": "Develop strategies for improving model response quality, write instructions, guidelines, and standards to guide the work of reviewers and engineers."
+    },
+    {
+      "id": "robinhood-senior-content-designer-national-impact",
+      "company": "Robinhood",
+      "title": "Senior Content Designer, National Impact",
+      "domain": "Finance",
+      "engagement": "Not specified",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": "hybrid",
+      "coreFrame": "Shapes work from early concept through national launch for one of Robinhood's product lines, partnering with senior leadership, engineering, legal, research, data science, and marketing. Crafts and refines UI content across new product experiences and owns decisions that affect terminology, content patterns, and design interactions. Builds and maintains scalable systems that support large-scale initiatives. Influences product and design direction at the leadership level, including presenting to executives and external stakeholders, under tight timelines. Contributes to raising standards for the broader content and design community through mentorship, reviews, or setting standards. Uses AI tools to prototype and pressure-test content patterns and speed up iteration, applying personal judgment to maintain quality.",
+      "clusters": [
+        "content-systems-design",
+        "terminology-governance"
+      ],
+      "signals": [
+        "ai-native-expectation"
+      ],
+      "compRange": {
+        "min": 145000,
+        "max": 170000,
+        "currency": "USD",
+        "covers": "base",
+        "scope": null,
+        "extras": "bonus + equity"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-11-08",
+      "quote": "Own decisions that impact terminology, content patterns, and design interactions."
+    },
+    {
+      "id": "perplexity-content-designer",
+      "company": "Perplexity",
+      "title": "Content Designer",
+      "domain": "Big Tech",
+      "engagement": "Full-time",
+      "location": "San Francisco; New York City",
+      "remote": null,
+      "coreFrame": "Designs and writes in-product language across web, mobile, desktop, and voice, including UI copy, flows, onboarding, notifications, empty states, errors, and in-product education. Partners with product designers on flows, structure, and information architecture. Names features and products and owns terminology, navigation labels, and taxonomies. Makes AI and agent behavior understandable, including what the product is doing, why, what it can't do, and when it needs a person's input. Writes and refines prompts and system instructions that shape how AI-generated content reads, and helps define voice and response style for the company's models in product. Defines content quality standards and helps build evaluation criteria, datasets, and reviewer guidance for AI-generated content. Builds and maintains voice and tone guidelines and content patterns in the design system. Uses research, data, and experiments to test language and improve comprehension, activation, and task completion. Partners with brand and marketing on product and external voice, and with internationalization partners on localization. Reviews copy in code and ships small language changes directly when it's the fastest path.",
+      "clusters": [
+        "content-systems-design",
+        "terminology-governance",
+        "taxonomy",
+        "ai-content-governance",
+        "ai-tooling",
+        "enablement",
+        "localization"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "eval-infrastructure",
+        "ai-native-expectation",
+        "enabler-not-bottleneck",
+        "central-standards-function",
+        "governance-as-value-prop"
+      ],
+      "compRange": {
+        "min": 240000,
+        "max": 300000,
+        "currency": "USD",
+        "covers": null,
+        "scope": null,
+        "extras": null
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-11-08",
+      "quote": "Shape how AI-generated content reads by writing and refining prompts and system instructions, and help define voice and response style for our models in product."
+    },
+    {
+      "id": "harvey-staff-content-designer",
+      "company": "Harvey",
+      "title": "Staff Content Designer",
+      "domain": "Legal",
+      "engagement": "Full-time",
+      "location": "New York",
+      "remote": "hybrid",
+      "coreFrame": "Shapes how people understand, interact with, and trust the product. Leads content design across interfaces and AI responses, defining Harvey's voice, tone, and content principles, as well as terminology and interaction patterns. Leads content design of key experiences from initial concept through polished execution. Develops AI-assisted tools and guidance that help teams apply content standards as they build and ship. Works closely with product designers, engineers, PMs, and AI researchers to bring clarity and consistency across the Harvey ecosystem, and lays the foundations for the company's content practice.",
+      "clusters": [
+        "terminology-governance",
+        "content-systems-design",
+        "ai-tooling",
+        "enablement"
+      ],
+      "signals": [
+        "ai-native-expectation",
+        "enabler-not-bottleneck",
+        "central-standards-function",
+        "governance-as-value-prop"
+      ],
+      "compRange": {
+        "min": 195500,
+        "max": 264500,
+        "currency": "USD",
+        "covers": null,
+        "scope": null,
+        "extras": "equity + bonus"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-11-08",
+      "quote": "As Harvey's first Content Designer, you'll shape how people understand, interact with, and trust our product. You'll lead content design across interfaces and AI responses, defining everything from terminology and interaction patterns to how Harvey expresses itself."
+    },
+    {
+      "id": "natural-cycles-staff-product-ux-writer",
+      "company": "Natural Cycles",
+      "title": "Staff Product UX Writer",
+      "domain": "Healthcare",
+      "engagement": "Full-time",
+      "location": "Sweden",
+      "remote": "hybrid",
+      "coreFrame": "Writes product content across the app, including onboarding, fertility status and results, device setup, educational experiences, and subscription journeys. Works with product designers, product managers, and engineers from early concepts through launch, turning complex scientific and clinical information into content users can understand and trust. Works on information architecture and content structure to make complex experiences easier to navigate. Uses user research, usability testing, and data to evaluate and improve content for comprehension, engagement, and conversion. Contributes to and evolves voice and tone, terminology, and UX writing guidelines. Collaborates with regulatory and legal teams on content accuracy and compliance.",
+      "clusters": [
+        "terminology-governance",
+        "taxonomy"
+      ],
+      "signals": [
+        "ai-native-expectation"
+      ],
+      "sourceUrl": null,
+      "dateAdded": "2026-11-09",
+      "quote": "Contribute to and evolve our voice and tone, terminology, and UX writing guidelines to create a consistent experience across the product."
     }
   ],
   "clusters": {

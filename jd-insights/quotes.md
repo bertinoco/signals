@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **91 of 92** entries carry one.
+Every stored quote, verbatim from the posting. **95 of 96** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -253,6 +253,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 
 `gds-senior-interaction-designer-conversation` · added 2026-08-21
 
+### Harvey — Staff Content Designer
+
+> As Harvey's first Content Designer, you'll shape how people understand, interact with, and trust our product. You'll lead content design across interfaces and AI responses, defining everything from terminology and interaction patterns to how Harvey expresses itself.
+
+`harvey-staff-content-designer` · added 2026-11-08
+
 ### HelloFresh — Staff AI Content Designer
 
 > Active usage of AI as a core part of your daily workflow includes synthesizing user insights, accelerating discovery, building rapid interactive prototypes (using tools like Claude Code, Gemini, or Figma AI), and closing the gap between design and implementation.
@@ -331,6 +337,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 
 `meta-taxonomist-content-design` · added 2026-08-07
 
+### Natural Cycles — Staff Product UX Writer
+
+> Contribute to and evolve our voice and tone, terminology, and UX writing guidelines to create a consistent experience across the product.
+
+`natural-cycles-staff-product-ux-writer` · added 2026-11-09
+
 ### Nedbank — Principal UX Writer
 
 > Designing and optimizing prompts for AI models to ensure accurate, relevant and coherent outputs.
@@ -361,6 +373,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 
 `openai-content-designer` · added 2026-05-24
 
+### Perplexity — Content Designer
+
+> Shape how AI-generated content reads by writing and refining prompts and system instructions, and help define voice and response style for our models in product.
+
+`perplexity-content-designer` · added 2026-11-08
+
 ### Personio — Content Designer (d/f/m)
 
 > You will build and maintain reusable content patterns, standards, and self-service tools, using AI where it helps scale their impact, so Product teams can handle everyday content needs independently.
@@ -390,6 +408,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Establish the strategic governance and prompt-design frameworks for AI-native trading assistants and LLM-generated market insights, ensuring machine-generated content adheres to strict financial disclosure standards and algorithmic transparency requirements.
 
 `robinhood-senior-content-designer` · added 2026-09-23
+
+### Robinhood — Senior Content Designer, National Impact
+
+> Own decisions that impact terminology, content patterns, and design interactions.
+
+`robinhood-senior-content-designer-national-impact` · added 2026-11-08
 
 ### Roche — Content Design & AI Readiness Specialist
 
