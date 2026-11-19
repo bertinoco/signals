@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **95 of 96** entries carry one.
+Every stored quote, verbatim from the posting. **99 of 100** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -277,6 +277,18 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 
 `huge-director-ai-content-strategy` · added 2026-09-26
 
+### Ibotta — Senior Content Designer, Conversational AI
+
+> Build the content and AI experience layer of our design system: voice, patterns, error and empty states, and the language of system reasoning, structured so both designers and agents can consume it.
+
+`ibotta-senior-content-designer-conversational-ai` · added 2026-11-16
+
+### iCapital — UX Writer - Vice President
+
+> Drive content design leadership by shaping and evolving iCapital design system writing style guides, reusable patterns, and governance frameworks to ensure consistent, multi-language and multi-currency experiences across platforms.
+
+`icapital-ux-writer-vp` · added 2026-11-16
+
 ### Insurify — Editor, AI Content Systems
 
 > Take the lead on designing, testing, and refining AI workflows and model configurations that produce engaging, accurate editorial content tailored to our brand's unique voice.
@@ -402,6 +414,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Establish the conventions, systems, libraries, style guides, tools and AI skills that Relay relies on to ensure consistency of language as we scale and diversify our product experiences.
 
 `relay-senior-content-designer` · added 2026-08-28
+
+### Render — Senior Content Engineer
+
+> You'll ship focused, technically grounded pieces that help them answer developer questions and cite Render: use-case articles, stack-specific guides, comparisons, and docs.
+
+`render-senior-content-engineer` · added 2026-11-16
 
 ### Robinhood — Senior Content Designer
 
@@ -570,6 +588,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > We define Kyarapu's own Japanese voice & tone guideline and glossary.
 
 `wrtn-jp-ux-writer-kyarapu` · added 2026-10-21
+
+### ZEN.COM — UX Writer and Content Designer (Poland / Remote)
+
+> Own the Polish experience end to end. Transcreate rather than translate, so the copy reads as natural, gender-neutral Polish in ZEN's friendly voice.
+
+`zen-com-ux-writer-content-designer` · added 2026-11-12
 
 ### Zoom — AI Information Architect / Content Strategist
 
