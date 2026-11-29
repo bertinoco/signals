@@ -3,7 +3,7 @@
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
     "lastUpdated": "2026-11-29",
-    "totalEntries": 103
+    "totalEntries": 104
   },
   "entries": [
     {
@@ -3050,6 +3050,40 @@
       "sourceUrl": null,
       "dateAdded": "2026-11-29",
       "quote": "Define and structure user intents, goals, and conversation outcomes to support both deterministic and AI-assisted conversational experiences."
+    },
+    {
+      "id": "n8n-internal-context-engineer",
+      "company": "n8n",
+      "title": "Internal Context Engineer",
+      "domain": "SaaS",
+      "engagement": "Full-time",
+      "location": "Remote (Europe)",
+      "remote": true,
+      "coreFrame": "Builds and operates n8n's internal context platform — the shared knowledge base, or “company brain,” that both people and AI agents draw on. Defines the taxonomy, structure, contributor guidelines, and templates that turn fragmented company knowledge into reusable context, and establishes and evolves the standards that keep it navigable without duplication. Onboards functions to the platform and trains champions to structure and maintain their own knowledge, and gives non-technical contributors templates and support to contribute independently. Configures and operates ingestion from sources such as Slack, Gong, Drive, and Notion, owns day-to-day platform configuration and basic troubleshooting, and partners with IT, Security, and Legal on access requirements for sensitive company knowledge. Keeps content structures, contributor guidelines, and knowledge freshness current as the platform and company evolve.",
+      "clusters": [
+        "taxonomy",
+        "content-systems-design",
+        "enablement",
+        "ai-tooling"
+      ],
+      "signals": [
+        "agent-retrieval",
+        "governance-as-value-prop",
+        "content-adjacent",
+        "central-standards-function"
+      ],
+      "compRange": {
+        "min": 65500,
+        "max": 103600,
+        "currency": "EUR",
+        "covers": null,
+        "scope": null,
+        "extras": "equity"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-11-29",
+      "tag": "content-adjacent",
+      "quote": "Define the taxonomy, structure, contributor guidelines, and templates that turn fragmented company knowledge into reliable, reusable context."
     }
   ],
   "clusters": {

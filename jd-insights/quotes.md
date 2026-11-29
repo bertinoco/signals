@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **102 of 103** entries carry one.
+Every stored quote, verbatim from the posting. **103 of 104** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -354,6 +354,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Design, build, and maintain taxonomies, ontologies, and controlled vocabularies that support content organization and navigation across Meta products and platforms.
 
 `meta-taxonomist-content-design` · added 2026-08-07
+
+### n8n — Internal Context Engineer
+
+> Define the taxonomy, structure, contributor guidelines, and templates that turn fragmented company knowledge into reliable, reusable context.
+
+`n8n-internal-context-engineer` · added 2026-11-29
 
 ### Natural Cycles — Staff Product UX Writer
 
