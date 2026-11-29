@@ -639,6 +639,26 @@ familiarity.* Two would justify separating the practice from
 `model-behavior-design`, which currently covers both writing a system
 instruction and building the harness that tests it.
 
+**Update, 2026-11-29: the vocabulary itself surfaces in a posting.** UBS's
+Senior Conversation Designer, Experience Design Center of Excellence states
+the responsibility to "define and structure user intents, goals, and
+conversation outcomes to support both deterministic and AI-assisted
+conversational experiences" — the first instance in the corpus to use
+CLAUDE.md's own borrowed term "deterministic" directly and verbatim in
+posting text, rather than a functionally-equivalent paraphrase read off
+scattered responsibilities. This does not clear the trigger above: UBS's own
+closest line to an authored harness — analyzing "user interactions and
+conversation logs... to identify areas for improvement" — is analysis of
+logs, not an eval harness, model-graded rubrics, or authored lint rules named
+as a stated responsibility, the same gap Ibotta's posting left open. Recorded
+as a second, distinct kind of evidence for the same underlying split — this
+time the term itself surfacing in posting language, rather than the
+dichotomy being named functionally without the word, as Ibotta's "Decide
+with engineering when a scripted flow serves people better than a generated
+response" does — and held here rather than promoted. The trigger to revisit
+is unchanged: a posting naming an eval harness, model-graded rubrics, or
+authored lint rules as a stated responsibility.
+
 *A posting-based instance, not just testimony — excluded.* Fin's "Staff AI
 Designer" (page header; the body calls itself "Staff AI Product Designer"
 throughout) was excluded from the dataset: no occurrence of *content,
@@ -1594,25 +1614,39 @@ of comparable scope-elasticity/catch-all-responsibilities disclaimer
 language, ideally in an included entry.*
 
 **Department-level "Marketing" label wider than the stated reporting
-line — one instance.** Citizens' Content Architect Manager is filed under a
-department called "Marketing, Digital Experience, and Communications," which
-on its own would read as a sixth instance of the "Content roles are appearing
-outside design orgs" finding's marketing-sited group (CoLab, Insurify, Ride
-Platform, Ally, Meta). But the posting also names a specific reporting line
-and team one level in — reports to the Head of Web Experience, sits on the
-Digital Content Experience Strategy team — and neither is marketing or
-editorial work. `content-marketing-adjacent` was not assigned: the more
-specific, more concrete placement the posting itself states overrides the
-broader department bucket above it, per Step 2's rule to ground assignments in
-what the JD states rather than the widest label available. This is a
-different shape from the five existing marketing-sited entries, where the
-stated placement (not just the department name) is the marketing or editorial
-function the systems work sits inside. One instance, one domain (Finance) —
-below Step 4's floor, and not a candidate key regardless since this is a
-placement-reading question, not a cluster or signal. *Trigger to revisit: a
-second posting where a department-level label names marketing but a more
-specific stated reporting line or team clearly does not — worth revisiting as
-a note on how to read `orgPlacement` rather than as a taxonomy key.*
+line — two instances, both Finance.** Citizens' Content Architect Manager is
+filed under a department called "Marketing, Digital Experience, and
+Communications," which on its own would read as a sixth instance of the
+"Content roles are appearing outside design orgs" finding's marketing-sited
+group (CoLab, Insurify, Ride Platform, Ally, Meta). But the posting also
+names a specific reporting line and team one level in — reports to the Head
+of Web Experience, sits on the Digital Content Experience Strategy team — and
+neither is marketing or editorial work. `content-marketing-adjacent` was not
+assigned: the more specific, more concrete placement the posting itself
+states overrides the broader department bucket above it, per Step 2's rule to
+ground assignments in what the JD states rather than the widest label
+available. This is a different shape from the five existing marketing-sited
+entries, where the stated placement (not just the department name) is the
+marketing or editorial function the systems work sits inside.
+
+UBS's Senior Conversation Designer, Experience Design Center of Excellence is
+a second instance of the identical shape. Its department header reads
+"Marketing and Communications," but the posting's team section names a more
+specific placement one level in — "the Center of Excellence (CoE) for
+Experience Design," within "Marketing, Design & Digital Sales" — a
+design-function team, not a marketing or editorial one. `content-marketing-adjacent`
+was not assigned here either, for the same reason as Citizens: the more
+specific stated placement overrides the department-level label.
+
+Two instances, but both in the same domain (Finance) — per Step 4's caution
+that recurrence confined to one domain is weaker evidence than recurrence
+across domains, this stays flagged as domain-clustered rather than confirmed
+as a cross-industry pattern, and still below the bar for a taxonomy key
+regardless, since this is a placement-reading question, not a cluster or
+signal. *Trigger to revisit: a third instance of this shape in a domain other
+than Finance — worth promoting to a confirmed cross-industry note on how to
+read `orgPlacement` once it appears, not just a second instance in Finance
+again.*
 
 **Behavioral-science / behavior-change framing as an explicit content-strategy
 responsibility — one instance.** HealthEquity's Sr. Content Strategist &

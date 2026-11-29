@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-11-23",
-    "totalEntries": 102
+    "lastUpdated": "2026-11-29",
+    "totalEntries": 103
   },
   "entries": [
     {
@@ -3025,6 +3025,31 @@
       "sourceUrl": null,
       "dateAdded": "2026-11-23",
       "quote": "Develop and refine LLM prompts, instructions, and conversational frameworks that guide AI-generated responses."
+    },
+    {
+      "id": "ubs-senior-conversation-designer",
+      "company": "UBS",
+      "title": "Senior Conversation Designer - Experience Design Center of Excellence",
+      "domain": "Finance",
+      "engagement": "Full-time",
+      "location": "Zürich, Switzerland",
+      "remote": "hybrid",
+      "coreFrame": "Designs and optimizes end-to-end conversational journeys across chat and voice interfaces, developing conversational flows, error handling, fallback strategies, and human handover paths. Writes dialog for chat and voice and maintains conversation design documentation. Defines and structures user intents, goals, and conversation outcomes to support both deterministic and AI-assisted conversational experiences, and designs and refines prompts and interaction patterns for LLM-based systems. Creates, documents, and evaluates system-level guidance for AI personas and interaction models, and analyzes conversation logs and KPIs such as intent success and resolution rate to identify improvements. Ensures conversational experiences comply with regulatory, legal, and data privacy requirements, and leads a community around conversation design while establishing conversation design standards across the organization.",
+      "clusters": [
+        "content-systems-design",
+        "ai-tooling",
+        "ai-content-governance",
+        "taxonomy"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "central-standards-function",
+        "governance-as-value-prop",
+        "ai-native-expectation"
+      ],
+      "sourceUrl": null,
+      "dateAdded": "2026-11-29",
+      "quote": "Define and structure user intents, goals, and conversation outcomes to support both deterministic and AI-assisted conversational experiences."
     }
   ],
   "clusters": {

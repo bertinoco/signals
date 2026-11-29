@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **101 of 102** entries carry one.
+Every stored quote, verbatim from the posting. **102 of 103** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -528,6 +528,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Design and own the taxonomy that organizes Trustly's knowledge base end to end, defining what counts as the source of truth for each domain.
 
 `trustly-adoption-knowledge-manager` · added 2026-09-21
+
+### UBS — Senior Conversation Designer - Experience Design Center of Excellence
+
+> Define and structure user intents, goals, and conversation outcomes to support both deterministic and AI-assisted conversational experiences.
+
+`ubs-senior-conversation-designer` · added 2026-11-29
 
 ### UKG — Lead Conversational Designer - Agentic Experiences
 
