@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-11-29",
-    "totalEntries": 104
+    "lastUpdated": "2026-11-30",
+    "totalEntries": 105
   },
   "entries": [
     {
@@ -3084,6 +3084,29 @@
       "dateAdded": "2026-11-29",
       "tag": "content-adjacent",
       "quote": "Define the taxonomy, structure, contributor guidelines, and templates that turn fragmented company knowledge into reliable, reusable context."
+    },
+    {
+      "id": "causa-prima-content-engineer",
+      "company": "Causa Prima",
+      "title": "Content Engineer (Brand & Communications)",
+      "domain": "Finance",
+      "engagement": "Full-time",
+      "location": "Madrid, Spain",
+      "remote": false,
+      "coreFrame": "Builds Causa Prima's content engine — agents and workflows that turn raw material (call transcripts, product releases, founder takes) into drafts, repurposed formats, and a publishing calendar — and writes everything the company publishes across social, website, blog, newsletter, and sales collateral in one consistent voice. Keeps and grows the brand's tone of voice, maintaining a living library of what it sounds like and catching off-brand language before it ships, and audits every channel in the first two weeks to recommend what to stop doing. Structures content so AI agents recommend the company when researching on a buyer's behalf, and tracks which company gets named. Turns a marketing and brand lead's narrative briefs into finished work across channels, partners with GTM on events, case studies, and outbound copy, and measures output through analytics and UTM tracking.",
+      "clusters": [
+        "content-systems-design",
+        "ai-tooling"
+      ],
+      "signals": [
+        "geo-seo",
+        "content-marketing-adjacent",
+        "ai-native-expectation",
+        "human-in-the-loop"
+      ],
+      "sourceUrl": null,
+      "dateAdded": "2026-11-30",
+      "quote": "We already write our content so agents recommend Causa Prima when companies ask how to pay their bills and get paid faster."
     }
   ],
   "clusters": {

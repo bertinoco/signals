@@ -253,7 +253,9 @@ class Dataset:
                   + (f"{sep}{comp}" if comp else "") + "</div>")
         when = f'<div class="title-date">{e(x["dateAdded"])}</div>' if x.get("dateAdded") else ""
         # formatTitle: spaced dash, en/em dash, or pipe join a role to its scope.
+        # A trailing parenthetical does the same job as those separators.
         title = re.sub(r"\s+[-—–|]\s+", ", ", x["title"])
+        title = re.sub(r"\s*\(([^()]+)\)\s*$", ", \\1", title)
 
         lines = [
             f'<div class="title-entry{" is-expandable" if has_detail else ""}">',

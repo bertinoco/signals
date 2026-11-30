@@ -659,6 +659,24 @@ response" does — and held here rather than promoted. The trigger to revisit
 is unchanged: a posting naming an eval harness, model-graded rubrics, or
 authored lint rules as a stated responsibility.
 
+**Update, 2026-11-30: a second posting names the split functionally, in the
+sharpest terms yet.** Causa Prima's Content Engineer (Brand &
+Communications) states: "That's why the title says engineer. Writing the
+piece is half the job. The other half is the system around it... If either
+half feels beneath you, this isn't the role." This is the same functional
+naming Ibotta's instance was (the dichotomy described rather than labeled
+with the word "deterministic," as UBS's instance does), now a second
+example of that specific kind. Still does not clear the trigger: Causa
+Prima's "agents and workflows that take raw material... and turn it into
+drafts" is content-production tooling, not an eval harness, model-graded
+rubrics, or authored lint rules named as a responsibility. Three postings
+now carry some form of this split stated directly (Ibotta functionally, UBS
+lexically, Causa Prima functionally and most emphatically, framed as an
+ultimatum rather than a description) — still held here rather than
+promoted, since the trigger itself is about a different, more specific kind
+of evidence (an authored harness/rubric/lint mechanism) that none of the
+three provides.
+
 *A posting-based instance, not just testimony — excluded.* Fin's "Staff AI
 Designer" (page header; the body calls itself "Staff AI Product Designer"
 throughout) was excluded from the dataset: no occurrence of *content,
