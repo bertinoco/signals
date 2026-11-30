@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **103 of 104** entries carry one.
+Every stored quote, verbatim from the posting. **104 of 105** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -114,6 +114,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Instead of focusing only on isolated product screens, you will focus on building the foundational tools — including content design systems, voice guidelines, and structured prompt libraries — that empower broader product design teams to handle day-to-day writing tasks independently.
 
 `capitalone-senior-manager-content-designer` · added 2026-08-12
+
+### Causa Prima — Content Engineer (Brand & Communications)
+
+> We already write our content so agents recommend Causa Prima when companies ask how to pay their bills and get paid faster.
+
+`causa-prima-content-engineer` · added 2026-11-30
 
 ### Chime — Senior Content Strategist
 

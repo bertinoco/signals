@@ -417,6 +417,14 @@ first title using a spaced hyphen rather than an em dash or pipe; it needed
 no code change, only this note, since the existing regex already matched it
 correctly.
 
+A trailing parenthetical does the same job: `Content Engineer (Brand &
+Communications)` renders as `Content Engineer, Brand & Communications`.
+Unlike the spaced-hyphen case, this one did need a code change — the
+existing regex only matched whitespace-surrounded dashes/pipes, not
+parentheses — added to `formatTitle` in `docs/js/scripts.js` and mirrored in
+`scripts/build-home.py`. Causa Prima's Content Engineer entry is the first
+to use this separator.
+
 **What does not**
 
 - A forward slash joins two titles naming one role — Zoom's
