@@ -440,6 +440,56 @@ relevant entries were added within a single two-week window, which is a
 sourcing artifact of when they were submitted, not evidence that either
 direction is accelerating. Nothing here should be read as a trend over time.
 
+## Content is being built for an agent as the reader, not only a person searching
+
+**What the data shows.** Nine entries carry the `geo-seo` signal, across four
+domains and spanning nearly the full life of this dataset so far: Phase2's
+Content Architect (Agency, 2026-05-24) and Accenture's Content Strategist,
+Agentic Commerce (Agency, 2026-06-10); The Ride Platform's AI-Powered Content
+Systems Specialist (E-commerce, 2026-07-13); Zoom's AI Information Architect
+/ Content Strategist (SaaS, 2026-07-29) and Render's Senior Content Engineer
+(SaaS, 2026-11-16); Ally Financial's Content Architect, Citizens' Content
+Architect Manager, Taxfix's Content Engineer (d/f/m), and Causa Prima's
+Content Engineer (Brand & Communications) (all Finance, 2026-07-29 through
+2026-11-30).
+
+The throughline is explicit in each: content work increasingly names an AI
+system, not only a human searcher, as part of its audience. Phase2: "ensuring
+content is optimized for traditional SEO and generative AI discovery (GEO),
+including AI visibility requirements such as citability, entity clarity, and
+authority signals." Accenture: "a deep understanding of Generative Engine
+Optimization (GEO) and Answer Engine Optimization (AEO)... You will architect
+AI-native, agent-compatible content ecosystems." The Ride Platform: "Build
+and own our GEO framework, ensuring content is optimized for AI-driven
+discovery and generative engines." Zoom: "Aligning with search optimization
+analysts to ensure content performs well across AI-powered search, automated
+responses, and agentic workflow outcomes." Ally Financial: content built to
+"guide consumers seamlessly from AI-driven entry points to Ally-owned
+experiences." Citizens: structured data "so content is discoverable,
+retrievable, and reusable by search engines, answer engines, LLMs, and
+internal systems." Taxfix: schema "optimised for AI answer engines (AEO) and
+LLM consumption." Render: content that helps developers "answer... questions
+and cite Render." Causa Prima, most directly: "We already write our content
+so agents recommend Causa Prima when companies ask how to pay their bills
+and get paid faster" — paired with "the first reader isn't a person. It's an
+agent, researching and shortlisting on behalf of someone who may never visit
+our site, deciding which company to mention. You write for both."
+
+Four domains, not one, and a span from the dataset's earliest entries to its
+most recent — this isn't a single industry's recruiting language, and it
+isn't a sudden arrival either.
+
+**What I think it means.** Unlike taxonomy, which has started to break off
+into its own standalone title in a couple of instances (Meta's Taxonomist,
+Vinted's Taxonomist), GEO work has stayed folded inside a broader
+content-systems identity in every one of its nine instances so far — a
+responsibility inside a "Content Architect," "Content Engineer," or "Content
+Strategist" title, never the title itself. That may just reflect where this
+dataset happens to be sampling from, but it's also consistent with GEO work
+needing the surrounding content-systems scaffolding (taxonomy, structured
+data, content models) to act on, rather than standing alone as a discipline
+the way classification work has started to.
+
 ---
 
 # Watching
