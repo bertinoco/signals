@@ -3,7 +3,7 @@
 
 # Stats
 
-Dataset state: **105 entries**, `meta.lastUpdated` 2026-11-30. Generated 2026-11-30.
+Dataset state: **105 entries**, `meta.lastUpdated` 2026-11-30. Generated 2026-12-01.
 
 Every figure here is counted from `docs/data/jobs.json`. If you quote one in something published, quote the entry count with it — these move.
 

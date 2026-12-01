@@ -1,4 +1,4 @@
-// Data path for GitHub Pages with `docs/` at repo root
+// Data path, relative to the published `docs/` folder
 const DATA_PATH = 'data/jobs.json';
 const SIGNAL_THRESHOLD = 2;
 // Every home section shows 6 before its "View all" — cards, findings, and
@@ -353,9 +353,11 @@ function formatDate(iso) {
 }
 
 // Titles are stored verbatim, so they arrive with whatever separator the
-// employer used. Em dash and pipe both join a role to its scope — "Annotation
-// Manager — Content Platform", "Content Strategist | Agentic Commerce" — which
-// is what a comma does, so those are normalised.
+// employer used. A spaced hyphen, en dash, em dash, or pipe joins a role to its
+// scope — "Annotation Manager — Content Platform", "Content Strategist |
+// Agentic Commerce" — which is what a comma does, so those are normalised. A
+// trailing parenthetical is treated the same way: "Content Engineer (Brand &
+// Communications)" renders as "Content Engineer, Brand & Communications".
 //
 // A forward slash is left alone. It joins two titles naming one role, as in
 // Zoom's "AI Information Architect / Content Strategist", and a comma there

@@ -550,7 +550,7 @@ def render_home_findings(posts):
 def render_findings_redirect():
     """/findings/ listed every post until the home page took the list over.
     It stays as a redirect so links and bookmarks to it still land on the
-    list. GitHub Pages can't send a real 301, so an immediate meta refresh
+    list. The repo has no server redirect rule for it, so an immediate meta refresh
     plus a canonical to the home page is the closest equivalent, and search
     engines treat it as one. No noindex: alongside the canonical it would
     send mixed signals about which page to keep."""

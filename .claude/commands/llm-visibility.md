@@ -10,7 +10,7 @@ Review the current state of index.html against LLM visibility best practices (so
 ### AI crawler access
 - Does `robots.txt` explicitly allow known AI crawlers: `GPTBot`, `ClaudeBot`, `PerplexityBot`, `anthropic-ai`, `Googlebot-Extended`, `cohere-ai`?
 - Does the `<meta name="robots">` tag avoid accidentally blocking AI crawlers?
-- Note: GitHub Pages does not generate a `robots.txt` by default — flag if none exists.
+- Note: the host (Netlify) does not generate a `robots.txt` — `docs/robots.txt` is the only one. Flag if it's missing.
 
 ### Entity disambiguation
 - Is "Bertino Consulting" used as a consistent entity name across all surfaces (title, meta, body copy)?
