@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **104 of 105** entries carry one.
+Every stored quote, verbatim from the posting. **105 of 106** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -240,6 +240,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Create evaluations and guardrails for AI-generated and AI-maintained documentation, investigate failures, and improve the context, tools, prompts, and systems that shape output quality.
 
 `glean-content-systems-engineer-technical-documentation` · added 2026-10-14
+
+### Global Relay — Senior UX Writer
+
+> Contribute to the corporate content strategy, design system, UX writing style guide, content library, and content patterns, upholding brand and corporate voice.
+
+`global-relay-senior-ux-writer` · added 2026-12-02
 
 ### GM — Senior Content Designer, Language Systems
 

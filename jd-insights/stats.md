@@ -3,24 +3,24 @@
 
 # Stats
 
-Dataset state: **105 entries**, `meta.lastUpdated` 2026-11-30. Generated 2026-11-30.
+Dataset state: **106 entries**, `meta.lastUpdated` 2026-12-02. Generated 2026-12-02.
 
 Every figure here is counted from `docs/data/jobs.json`. If you quote one in something published, quote the entry count with it — these move.
 
 ## Headline
 
-- **105** entries across **94** companies and **16** domains
-- Date range: 2026-05-24 to 2026-11-30
+- **106** entries across **95** companies and **16** domains
+- Date range: 2026-05-24 to 2026-12-02
 
 ## Responsibility clusters
 
 | | Entries | Share |
 |---|---:|---:|
-| Content systems design | 94 | 90% |
-| Enablement & team upskilling | 80 | 76% |
+| Content systems design | 95 | 90% |
+| Enablement & team upskilling | 80 | 75% |
 | AI tooling & automation | 76 | 72% |
-| AI-generated content governance | 49 | 47% |
-| Terminology & language governance | 39 | 37% |
+| AI-generated content governance | 49 | 46% |
+| Terminology & language governance | 40 | 38% |
 | Taxonomy & information architecture | 37 | 35% |
 | Localization & internationalization | 19 | 18% |
 | Technical writing & documentation | 19 | 18% |
@@ -39,8 +39,8 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 | Evaluation infrastructure | 13 | 12% |
 | Structured for agent retrieval | 11 | 10% |
 | Human in the loop | 11 | 10% |
-| GEO & SEO | 9 | 9% |
-| Accessibility as structural constraint | 9 | 9% |
+| GEO & SEO | 9 | 8% |
+| Accessibility as structural constraint | 9 | 8% |
 | Structured data | 7 | 7% |
 | Content work under new titles | 6 | 6% |
 | Classification for ML | 6 | 6% |
@@ -49,14 +49,14 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 ## Compensation
 
-- Stated in **66 of 105** entries (55 USD, 5 CAD, 4 GBP, 2 EUR)
+- Stated in **67 of 106** entries (55 USD, 6 CAD, 4 GBP, 2 EUR)
 - Full spread: **$62,120** to **$710,000**
 - USD medians: **$144,000** low, **$190,000** high
-- `covers`: 39 base, 25 unstated, 2 total
+- `covers`: 40 base, 25 unstated, 2 total
 
 ## Compensation by signal
 
-USD entries only (55 of 66 stated ranges). Signals carried by at least 3 of them.
+USD entries only (55 of 67 stated ranges). Signals carried by at least 3 of them.
 
 | Signal | n | Median low | Median high | vs. all USD |
 |---|---:|---:|---:|---:|
@@ -80,21 +80,21 @@ Read the n column before quoting any of these. A median over fewer than roughly 
 
 ## Title vocabulary
 
-Words appearing in 3 or more of the 105 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
+Words appearing in 3 or more of the 106 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
 
 | Word | Titles | Share |
 |---|---:|---:|
-| Content | 71 | 68% |
-| Designer | 49 | 47% |
-| Senior | 27 | 26% |
-| UX | 21 | 20% |
+| Content | 71 | 67% |
+| Designer | 49 | 46% |
+| Senior | 28 | 26% |
+| UX | 22 | 21% |
 | AI | 21 | 20% |
 | Staff | 18 | 17% |
-| Writer | 13 | 12% |
+| Writer | 14 | 13% |
 | Systems | 12 | 11% |
 | Design | 12 | 11% |
 | Engineer | 11 | 10% |
-| Lead | 10 | 10% |
+| Lead | 10 | 9% |
 | Architect | 8 | 8% |
 | Strategist | 8 | 8% |
 | Conversation | 8 | 8% |
@@ -113,7 +113,7 @@ Words appearing in 3 or more of the 105 stored titles. Counted from `title`, whi
 | | Entries | Companies |
 |---|---:|---|
 | Finance | 26 | Ally Financial, American Express, Bank of America, Capital One, Causa Prima, Chime, Citizens, Cleo, Ethos, Insurify, Intuit, JPMorgan Chase, Nedbank, Robinhood, Rocket, Sanna, Sequence, Taxfix, Trustly, UBS, Wealthsimple, Wise, ZEN.COM, iCapital |
-| SaaS | 24 | Adobe, Autodesk, Bolt.new, CoLab, Deepgram, Docebo, Engrain, Figma, Fin, Glean, HoneyBook, Notion, Personio, Render, Salesforce, Slang AI, Smartly, Soda, Splunk, UKG, Wix, Zoom, n8n |
+| SaaS | 25 | Adobe, Autodesk, Bolt.new, CoLab, Deepgram, Docebo, Engrain, Figma, Fin, Glean, Global Relay, HoneyBook, Notion, Personio, Render, Salesforce, Slang AI, Smartly, Soda, Splunk, UKG, Wix, Zoom, n8n |
 | Big Tech | 15 | Alibaba, Amazon, Anthropic, Apple, DeepMind, Google, LinkedIn, Meta, OpenAI, Perplexity |
 | Healthcare | 10 | Atria, Evinova, Felix, Function Health, Maven Clinic, Natural Cycles, Roche, Teladoc Health, UnitedHealth Group, Virta Health |
 | E-commerce | 9 | Airbnb, Coupang, Deliveroo, Etsy, HelloFresh, The Ride Platform, Vinted, Wellhub |
@@ -131,7 +131,7 @@ Words appearing in 3 or more of the 105 stored titles. Counted from `title`, whi
 
 ## Stated org placement
 
-Recorded in `jd-source` front matter. **83 of 105** postings say where the role sits; the rest do not, which is itself a fact about the posting.
+Recorded in `jd-source` front matter. **83 of 106** postings say where the role sits; the rest do not, which is itself a fact about the posting.
 
 | Company | Placement as stated |
 |---|---|
@@ -221,7 +221,7 @@ Recorded in `jd-source` front matter. **83 of 105** postings say where the role 
 
 ## Stated posting dates
 
-**15 of 105** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
+**15 of 106** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
 
 | Company | Posted | Added |
 |---|---|---|
