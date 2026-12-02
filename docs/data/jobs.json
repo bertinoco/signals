@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-11-30",
-    "totalEntries": 105
+    "lastUpdated": "2026-12-02",
+    "totalEntries": 106
   },
   "entries": [
     {
@@ -3107,6 +3107,32 @@
       "sourceUrl": null,
       "dateAdded": "2026-11-30",
       "quote": "We already write our content so agents recommend Causa Prima when companies ask how to pay their bills and get paid faster."
+    },
+    {
+      "id": "global-relay-senior-ux-writer",
+      "company": "Global Relay",
+      "title": "Senior UX Writer",
+      "domain": "SaaS",
+      "engagement": "Not specified",
+      "location": "Vancouver, British Columbia",
+      "remote": null,
+      "coreFrame": "Sets the direction for content from ideation through delivery and implementation for Global Relay's enterprise archiving, surveillance, and compliance applications, writing UI content and microcopy for buttons, menus, error and confirmation messages, tooltips, navigation, and CTAs. Leads content for complex, cross-product initiatives, setting direction on language, structure, and approach, and partners with UX, Product, Technical Documentation, and Marketing to deliver consistent content across touchpoints. Contributes to the corporate content strategy, design system, UX writing style guide, content library, and content patterns, upholding brand and corporate voice, and reviews content against established strategies and styles. Streamlines content creation by improving UX writing and design processes, including the responsible use of AI tools, and supports hiring and onboarding of new UX Writers.",
+      "clusters": [
+        "content-systems-design",
+        "terminology-governance"
+      ],
+      "signals": [],
+      "compRange": {
+        "min": 85000,
+        "max": 110000,
+        "currency": "CAD",
+        "covers": "base",
+        "scope": "British Columbia",
+        "extras": "bonus"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-02",
+      "quote": "Contribute to the corporate content strategy, design system, UX writing style guide, content library, and content patterns, upholding brand and corporate voice."
     }
   ],
   "clusters": {
