@@ -21,16 +21,16 @@ alone — that is Step 2 of the audit process and this file does not amend it. I
 a finding here seems to justify an assignment, the finding has drifted from its
 evidence.
 
-Figures below are as of **96 entries, 2026-11-09**. They move. Regenerate
+Figures below are as of **106 entries, 2026-12-02**. They move. Regenerate
 `stats.md` before quoting any of them.
 
 ---
 
 ## Content standards are being pulled into central functions
 
-**What the data shows.** The `central-standards-function` signal now has 32
-holders across 11 domains — Big Tech, Finance, Media, SaaS, Cybersecurity,
-Government, E-commerce, Retail, Consumer Goods, Healthcare, Legal — up from 8 holders in 7 companies when this
+**What the data shows.** The `central-standards-function` signal now has 37
+holders across 12 domains — Big Tech, Finance, Media, SaaS, Cybersecurity,
+Government, E-commerce, Retail, Consumer Goods, Healthcare, Legal, AdTech — up from 8 holders in 7 companies when this
 finding was first written. They describe it in their own words rather than a
 shared vocabulary — Netflix's "centralized authority" over "a decentralized
 content design community", Ally's "sits above channels and formats",
@@ -55,9 +55,9 @@ and the other branch ends somewhere closer to platform engineering.
 
 ## The work has moved from producing content to producing systems
 
-**What the data shows.** Content systems design appears in 87 of 96 postings
-(91%). Enablement — building templates, playbooks, and guidance so other people
-can write — appears in 76 (79%). Both are more common than any craft
+**What the data shows.** Content systems design appears in 95 of 106 postings
+(90%). Enablement — building templates, playbooks, and guidance so other people
+can write — appears in 80 (75%). Both are more common than any craft
 responsibility.
 
 Several postings say outright that writing is not the job. CoLab: "not by
@@ -74,13 +74,13 @@ people who are excellent at the mechanism.
 
 ## AI fluency is a baseline, not a differentiator
 
-**What the data shows.** 67 of 96 postings (70%) expect the candidate to
+**What the data shows.** 74 of 106 postings (70%) expect the candidate to
 already be working with AI tools — not curious about them. HelloFresh names the
 tools: "Active usage of AI as a core part of your daily workflow… building
 rapid interactive prototypes (using tools like Claude Code, Gemini, or Figma
 AI)." Wealthsimple asks for "shipping your own code changes" via AI.
 
-The 29 postings that omit it are not the ones you would guess. Whether a
+The 32 postings that omit it are not the ones you would guess. Whether a
 content role involves AI does not track whether the employer builds AI. Two
 excluded records are AI companies posting content roles with no AI in the work
 at all: Google's YouTube Staff UX Content Designer, rejected because the JD
@@ -183,7 +183,7 @@ Sequence, and Intuit. Gap is the first Retail-domain instance.
 
 **What the data shows.** Stated ranges run from **$65,000** (Insurify, Editor,
 AI Content Systems) to **$710,000** (Netflix, Staff Systems Designer,
-Language). Both have "Systems" in the title. 60 of 96 postings state a range —
+Language). Both have "Systems" in the title. 67 of 106 postings state a range —
 down from 22 of 29 (76%) when this was first written to 63% now, a real shift
 toward fewer postings disclosing comp, not just a bigger sample.
 
@@ -284,8 +284,13 @@ into instructions, examples and evals that coding and design agents follow,
 so on-voice copy is produced automatically and your time goes to the cases
 that need a human." Perplexity's Content Designer is an eleventh: "help
 build evaluation criteria, datasets, and reviewer guidance for AI-generated
-content." Eleven companies, seven
-domains (Media, Big Tech ×2, SaaS ×3, Agency, E-commerce ×2, Finance, Legal) — the
+content." Render's Senior Content Engineer is a twelfth, a fourth SaaS
+instance alongside Soda, Glean, and Deepgram: "Test changes with evals and
+keep the system reliable as output grows." Ibotta's Senior Content Designer,
+Conversational AI is a thirteenth, and the first in AdTech: "Set up a
+repeatable way to review the quality of AI-generated responses, and use what
+you learn to improve them." Thirteen companies, eight
+domains (Media, Big Tech ×2, SaaS ×4, Agency, E-commerce ×2, Finance, Legal, AdTech) — the
 `eval-infrastructure` signal this finding grounds.
 
 Two structurally similar postings were checked and stay excluded, for
@@ -312,17 +317,17 @@ being validated is language. A hiring filter built around "does the
 candidate's background show content craft" will systematically undercount
 this work. Expect this signal to be thin for a while — it names a real
 pattern, not yet a common one, and future JDs should be left to fill it out
-rather than backfilling every past posting with a passing mention. Seven more
+rather than backfilling every past posting with a passing mention. Nine more
 instances have landed since this was first written — Etsy (E-commerce), Huge
 (Agency), Deepgram (SaaS), Intuit (Finance), Deliveroo (E-commerce), Legora
-(Legal), and Perplexity (Big Tech) —
-bringing this to eleven companies across seven domains, past the point where it reads as two adjacent sectors' shared house
+(Legal), Perplexity (Big Tech), Render (SaaS), and Ibotta (AdTech) —
+bringing this to thirteen companies across eight domains, past the point where it reads as two adjacent sectors' shared house
 style, though still worth a fresh read before calling it a settled
 discipline-wide pattern rather than a signal still filling out.
 
 ## Taxonomy work is starting to get its own title, and its own org
 
-**What the data shows.** 33 entries carry the `taxonomy` cluster. In 31, it's
+**What the data shows.** 37 entries carry the `taxonomy` cluster. In 35, it's
 one responsibility folded into a broader content-design, architecture, or
 strategy title: Wellhub's "Senior Global UX Writer, Content Systems",
 LinkedIn's "Staff Content Architect", Ally's "Content Architect." Still only
@@ -384,7 +389,7 @@ within either one.
 
 ## Content roles are appearing outside design orgs
 
-**What the data shows.** 77 of 96 postings state where the role sits (up from
+**What the data shows.** 83 of 106 postings state where the role sits (up from
 23 of 29 when this was first written; counted from the `orgPlacement` fields
 in `jd-source/`, excluding those that read "Not stated"), and the placements still do not
 cluster in design. HelloFresh files its Staff AI Content Designer under
@@ -395,12 +400,12 @@ tagged to two categories at once — Design, and Engineering and Product.
 
 The `content-marketing-adjacent` signal — marketing- or editorial-sited roles
 whose systems or AI responsibilities are substantive enough to include
-despite that placement — now has 13 holders, up from the 5 postings (CoLab,
+despite that placement — now has 15 holders, up from the 5 postings (CoLab,
 Insurify, The Ride Platform, Ally, Meta's AI Content Strategy Lead) originally
 named here. Note this signal isn't a perfect proxy for "sits in marketing":
 Insurify itself doesn't carry it (it's tagged `title-dilution` instead), so
 the two counts were never counting exactly the same thing. Worth a full
-re-read of org placement across the current 96 rather than treating 13 as a
+re-read of org placement across the current 106 rather than treating 15 as a
 direct update of "five."
 
 **What I think it means.** The discipline is being claimed by several
@@ -427,7 +432,7 @@ of 6 comparable postings claim any content-design lineage at all. Note: Fin
 has a second, later, *included* posting (Brand Voice Lead - Systems) that is
 not part of this lineage — the exclusion applies to the Staff AI Designer
 posting specifically, not to Fin as a company. This "2 of 6" count itself has
-not been re-checked against the current 96-entry corpus for new
+not been re-checked against the current 106-entry corpus for new
 conversation/model-design instances since this was written; treat it as
 dated pending that recheck.
 
@@ -553,6 +558,15 @@ Citizens, Trustly, Roche, Smartly, and Red Bull now also carry
 `agent-retrieval`, bringing the key to nine holders. This doesn't reopen or
 resolve anything above — it's a straight count correction against the
 96-entry corpus.
+
+**Update, 2026-12-02: count correction, two more instances.** Autodesk's
+Principal Content Designer, Autodesk Assistant ("Partner with Product and
+Engineering to shape how trusted knowledge supports retrieval, grounding, and
+customer-facing guidance") and n8n's Internal Context Engineer ("Define the
+taxonomy, structure, contributor guidelines, and templates that turn
+fragmented company knowledge into reliable, reusable context") now also carry
+`agent-retrieval`, bringing the key to 11 holders. Straight count correction
+against the 106-entry corpus; nothing above is reopened.
 
 **Content governance authored as a lateral layer, not a system you write
 content inside — 2 instances.** Legora and American Express both name an
@@ -842,9 +856,9 @@ over accuracy.*
 **`content-marketing-adjacent` description versus use.** The description reads
 "systems and architecture language is being used to describe what is
 fundamentally content marketing work… the core responsibilities haven't
-shifted." All 13 holders contradict it — CoLab, The Ride Platform, Ally,
+shifted." All 15 holders contradict it — CoLab, The Ride Platform, Ally,
 Meta, Intercept, Alibaba, Engrain, Booking.com, Fin, Soda, Taxfix, Sequence,
-and Rocket were each admitted *because* their systems responsibilities were
+Rocket, Render, and Causa Prima were each admitted *because* their systems responsibilities were
 substantive, and CLAUDE.md's marketing-sited note instructs assigning the key
 on placement rather than on hollowness. The key is doing one job and its
 description claims another. Noted rather than rewritten, because the
@@ -853,7 +867,7 @@ description is user-facing card copy.
 **`ai-native-expectation` label versus description.** The label reads "AI
 fluency expected", broad enough to cover roles that optimize content *for* AI
 consumption. The description narrows it to "actively working with AI tools",
-and all 67 assignments follow the narrow reading. Ally was declined on that
+and all 74 assignments follow the narrow reading. Ally was declined on that
 basis. Left alone deliberately; noted because the gap makes the call look
 arbitrary from the label alone.
 
@@ -1054,6 +1068,16 @@ and Notion's "human review" count alongside the four postings that use
 `eval-infrastructure` by design: it marks the named review step, not the
 standards or the eval suite around it. Resolved; kept here for the
 backcheck record.
+
+**Update, 2026-12-02: count correction, two more instances, a new domain.**
+Ibotta's Senior Content Designer, Conversational AI ("Set up a repeatable way
+to review the quality of AI-generated responses, and use what you learn to
+improve them") is the first instance in AdTech. Causa Prima's Content
+Engineer (Brand & Communications) ("You catch the off-brand sentence before
+it ships") is a second Finance instance — flagged in its own audit as an
+ambiguous call, since the posting doesn't explicitly tie that review line to
+AI-generated output by name. 11 holders across seven domains now. Straight
+count correction against the 106-entry corpus; nothing above is reopened.
 
 **End-user oversight of AI as a design responsibility — 2 instances, 1
 domain.** Split out of the human-in-the-loop backcheck above. UKG (SaaS):
@@ -1879,6 +1903,24 @@ transparency law — either would be the first evidence of the EU Pay
 Transparency Directive (2023/970, transposition deadline June 2026) showing
 up in a posting.*
 
+**Update, 2026-12-02: the trigger has been met — count correction.** A fresh
+check of `compRange` against every EU-jurisdiction posting in the current
+106-entry corpus finds the "0 instances" claim above no longer holds. Vinted's
+Taxonomist, Supply (Berlin, Germany) states a range: EUR 75,200–101,800. This
+is the first instance in the corpus of an EU-jurisdiction posting stating a
+compensation range, and it clears the trigger set above on its own terms. Every
+other EU-jurisdiction posting now in the corpus — Evinova, Vinted's Content
+Design Lead, Spotify's Stockholm option, Booking.com, Adidas, Roche, Personio,
+Smartly, Taxfix, Legora's Stockholm option, Natural Cycles, ZEN.COM, Red Bull,
+and Causa Prima — still states `compRange: null`, so this is one instance
+against a wider EU-jurisdiction set, not a broader shift in disclosure. Not
+enough on its own to say the EU Pay Transparency Directive is driving this
+particular posting's disclosure, and no posting anywhere in the corpus
+explicitly references pay transparency law by name — only that the "zero"
+claim is no longer accurate. *Trigger to revisit: a second EU-jurisdiction
+posting stating a compensation range, or any posting explicitly referencing
+pay transparency law by name.*
+
 **A full multi-category tool stack named by brand — one instance.** Taxfix's
 Content Engineer names tools across five separate categories rather than one:
 AI tools (Claude, Langdock, Antigravity), no-code/low-code automation
@@ -1908,13 +1950,13 @@ positioning. The dataset is filtered *toward* forward-leaning roles by
 construction. It shows what ambitious employers are asking for. It says nothing
 about the median content design job.
 
-**n = 96, over about 24 weeks (2026-05-24 to 2026-11-09).** Enough to notice a
+**n = 106, over about 27 weeks (2026-05-24 to 2026-12-02).** Enough to notice a
 pattern across companies. Not enough for a trend over time, and the entries
 are unevenly distributed — 15 landed in May (nine of them on a single day),
 25 in August alone.
 
 **`dateAdded` is not a posting date.** Where both are known the gap runs from
-zero to sixty-six days. Any claim about change over time needs `postedDate`,
+zero to 124 days. Any claim about change over time needs `postedDate`,
 which only a minority of postings state.
 
 **It cannot see role change without a hiring event.** Every entry exists
