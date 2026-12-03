@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-12-02",
-    "totalEntries": 106
+    "lastUpdated": "2026-12-03",
+    "totalEntries": 107
   },
   "entries": [
     {
@@ -3133,6 +3133,38 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-02",
       "quote": "Contribute to the corporate content strategy, design system, UX writing style guide, content library, and content patterns, upholding brand and corporate voice."
+    },
+    {
+      "id": "google-senior-ux-content-designer-model-design-analytics",
+      "company": "Google",
+      "title": "Senior UX Content Designer and Model Design, Analytics, Insights and Measurement",
+      "domain": "Big Tech",
+      "engagement": "Not specified",
+      "location": "Mountain View, CA; Los Angeles, CA; New York, NY; Seattle, WA; or San Francisco, CA",
+      "remote": null,
+      "coreFrame": "Leads content strategy for Google Ads' advertiser-facing data and measurement products, helping advertisers connect first-party data and third-party platforms to activate audiences and measure performance. Shapes AI-powered advertiser experiences by writing system instructions, drafting AI evaluation frameworks for tone and accuracy, and defining quality standards for LLM-generated content, and crafts UI copy across data onboarding, audience management, and AI-assisted measurement workflows. Partners with Interaction Designers, PMs, Engineers, and Researchers to develop in-product narratives and align on AI behavior and product requirements, and establishes and maintains writing guidelines—including standards for deterministic UI and generative AI outputs—to keep content consistent, accessible, and scalable across Google Ads.",
+      "clusters": [
+        "content-systems-design",
+        "ai-content-governance"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "central-standards-function",
+        "governance-as-value-prop",
+        "ai-native-expectation",
+        "eval-infrastructure"
+      ],
+      "compRange": {
+        "min": 159000,
+        "max": 230000,
+        "currency": "USD",
+        "covers": null,
+        "scope": null,
+        "extras": "15% bonus target + equity"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-03",
+      "quote": "Shape AI-powered advertiser experiences by writing clear system instructions, drafting AI evaluation frameworks (evals) for tone and accuracy, and defining quality standards for LLM-generated content."
     }
   ],
   "clusters": {
