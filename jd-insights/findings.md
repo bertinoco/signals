@@ -741,6 +741,31 @@ promoted, since the trigger itself is about a different, more specific kind
 of evidence (an authored harness/rubric/lint mechanism) that none of the
 three provides.
 
+**Update, 2026-12-03: the trigger itself clears, for the first time, and a
+second posting pairs the literal terms.** Google's Senior UX Content
+Designer and Model Design, Analytics, Insights and Measurement states the
+responsibility to "Shape AI-powered advertiser experiences by writing clear
+system instructions, drafting AI evaluation frameworks (evals) for tone and
+accuracy, and defining quality standards for LLM-generated content." Drafting
+an eval framework is authoring/construction language for the mechanism
+itself — the same pattern as Etsy's "set the eval framework that determines
+if the output meets the quality bar" and Deliveroo's "Create evaluation
+datasets, testing plans and scoring rubrics" — not the applying/diagnosing
+framing DeepMind's Senior UX Model Designer, Trust and Safety entry used
+("applying mastery of the eval process to develop strategies for continuous
+quality hillclimbing") and that this entry declined to count. This is the
+first posting in the corpus to name an eval harness, model-graded rubrics,
+or authored lint rules as a stated responsibility rather than as tool
+familiarity or applied practice — the trigger set out above. One instance is
+not the two the trigger itself requires to justify separating the practice
+from `model-behavior-design`; held here, watching for a second. The same
+posting also states "Establish and maintain writing guidelines—including
+standards for deterministic UI and generative AI outputs—to ensure
+consistent, accessible, and scalable content across Google Ads," making it
+the second posting after UBS to pair CLAUDE.md's own borrowed terms
+"deterministic" and "generative" literally, in one sentence, rather than
+describing the dichotomy functionally without the words.
+
 *A posting-based instance, not just testimony — excluded.* Fin's "Staff AI
 Designer" (page header; the body calls itself "Staff AI Product Designer"
 throughout) was excluded from the dataset: no occurrence of *content,

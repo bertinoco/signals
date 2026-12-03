@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **105 of 106** entries carry one.
+Every stored quote, verbatim from the posting. **106 of 107** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -264,6 +264,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Consider the user experience, including AI-specific elements like prompt design and system instructions.
 
 `google-senior-ux-writer-chrome` · added 2026-05-25
+
+### Google — Senior UX Content Designer and Model Design, Analytics, Insights and Measurement
+
+> Shape AI-powered advertiser experiences by writing clear system instructions, drafting AI evaluation frameworks (evals) for tone and accuracy, and defining quality standards for LLM-generated content.
+
+`google-senior-ux-content-designer-model-design-analytics` · added 2026-12-03
 
 ### Government Digital Service — Senior Interaction Designer (Conversation)
 
