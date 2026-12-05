@@ -53,11 +53,6 @@ EMPTY = {
     "titles": ("No roles yet", "Roles appear here as job descriptions are added to the dataset."),
 }
 
-CLOSE_SVG = (
-    '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">\n'
-    '  <path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>\n'
-    '</svg>'
-)
 
 
 class BuildError(Exception):
@@ -170,7 +165,7 @@ class Dataset:
         front_label = (f'<h3>{e(item["label"])}</h3>' if label_html_tag == "h3"
                        else f'<div class="signal-label">{e(item["label"])}</div>')
         return (
-            f'<div class="flip-card {kind}" data-key="{ea(key)}" role="button" tabindex="0" '
+            f'<div class="flip-card {kind}" data-key="{ea(key)}" role="button" tabindex="0" aria-expanded="false" '
             f'aria-label="Expand {ea(item["label"])}, {pct}% of roles{", newly added" if new else ""}">\n'
             f'  <div class="flip-card-front{" has-new-chip" if new else ""}">\n'
             f'    {front_label}\n'
@@ -178,9 +173,6 @@ class Dataset:
             + f'    <div class="flip-card-stat">{pct}%</div>\n'
             f'  </div>\n'
             f'  <div class="flip-card-back">\n'
-            f'    <button type="button" class="flip-card-close" aria-label="Close">\n'
-            f'{indent(CLOSE_SVG, 6)}\n'
-            f'    </button>\n'
             f'    <div class="flip-card-back-content">\n'
             + ('      <span class="new-chip new-chip--back">New</span>\n' if new else '')
             + f'      <h3 class="flip-card-back-title">{e(item["label"])}</h3>\n'

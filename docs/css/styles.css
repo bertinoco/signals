@@ -472,7 +472,7 @@ body {
   outline-offset: 2px;
 }
 
-/* Above the flip-card overlay's 1000-1002, so the menu always wins. */
+/* Above everything else on the page, so the menu always wins. */
 .site-menu-backdrop {
   position: fixed;
   inset: 0;
@@ -506,7 +506,7 @@ body {
 }
 
 /* display: flex above would otherwise beat the UA's [hidden] rule — same
-   fix as .flip-card-nav[hidden]. */
+   fix as other flex containers that use [hidden]. */
 .site-menu[hidden] {
   display: none;
 }
@@ -785,23 +785,11 @@ body {
 }
 
 @media (min-width: 600px) {
-  .cluster-grid { grid-template-columns: 1fr 1fr; }
+  .cluster-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; }
 }
 
 @media (min-width: 900px) {
   .cluster-grid { grid-template-columns: 1fr 1fr 1fr; }
-}
-
-.cluster-card {
-  background: hsl(var(--card));
-  border-radius: var(--radius);
-  padding: var(--space-3);
-  border: 1px solid hsl(var(--border));
-  transition: border-color var(--duration-fast) ease;
-}
-
-.cluster-card:hover {
-  border-color: hsl(var(--foreground) / 0.45);
 }
 
 .cluster-card h3 {
@@ -1348,23 +1336,11 @@ body {
 }
 
 @media (min-width: 600px) {
-  .signal-list { grid-template-columns: 1fr 1fr; }
+  .signal-list { grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; }
 }
 
 @media (min-width: 900px) {
   .signal-list { grid-template-columns: 1fr 1fr 1fr; }
-}
-
-.signal-card {
-  background: hsl(var(--card));
-  border-radius: var(--radius);
-  padding: var(--space-3);
-  border: 1px solid hsl(var(--border));
-  transition: border-color var(--duration-fast) ease;
-}
-
-.signal-card:hover {
-  border-color: hsl(var(--foreground) / 0.45);
 }
 
 .signal-label {
@@ -1377,55 +1353,75 @@ body {
   color: hsl(var(--foreground));
 }
 
-/* ── Flip-card overlay ────────────────────────────────────── */
-/* Cluster/signal cards grow to fill the viewport, with the front label
-   crossfading to the back content as they go. The outer element owns
-   position/size via top/left/width/height (real layout, so text reflows
-   correctly at every step rather than distorting under a
-   transform-scale); front/back opacity runs on the same --duration-flip
-   so the fade lands exactly as the resize finishes. See scripts.js: the
-   trigger card stays in the grid (visibility: hidden) while a clone,
-   `.flip-card--overlay`, does the animating.
-   (Previously a 3D rotateY flip — dropped because rotating and resizing
-   at once read as two conflicting motions rather than one clear gesture.) */
+/* ── Flip cards ───────────────────────────────────────────── */
+/* A cluster/signal card flips in place to show its back. Front and back
+   share one grid cell, so the card is as tall as the taller face and
+   nothing resizes during the flip; the grids use equal-height rows
+   (grid-auto-rows: 1fr, from 600px up; in the single mobile column each
+   card is only as tall as its own content), so every card in a multi-column
+   grid is as tall as the longest back.
+   The faces carry the card's fill, radius and padding because they are
+   what rotates. See scripts.js for the toggle. */
 .flip-card {
   position: relative;
+  display: grid;
   cursor: pointer;
+  perspective: 1200px;
 }
 
 .flip-card:focus-visible {
   outline: 2px solid hsl(var(--ring));
   outline-offset: 2px;
+  border-radius: var(--radius);
 }
 
-/* The front carries only the label now — no description, so the grid
-   reads as a set of short, even tiles rather than a wall of text. Taller
-   box with the label bottom-aligned (rather than centered) gives each
-   tile visible breathing room above its label instead of reading as a
-   dense, uniform grid. */
-/* Title pins top-left (normal flow); the stat pins bottom-right
-   (absolute, independent of the title's own height) — corners rather
-   than a bottom-anchored group, so neither moves when the other wraps
-   to a second line. */
+.flip-card-front,
+.flip-card-back {
+  grid-area: 1 / 1;
+  padding: var(--space-3);
+  background: hsl(var(--card));
+  border-radius: var(--radius);
+  text-align: left;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transition: transform var(--duration-flip) var(--ease-out),
+              background-color var(--duration-fast) ease;
+}
+
+.flip-card:hover .flip-card-front,
+.flip-card:hover .flip-card-back {
+  background: hsl(var(--muted));
+}
+
+/* The front carries only the label and the stat, so the grid reads as a
+   set of even tiles. Title pins top-left (normal flow); the stat pins
+   bottom-right (absolute), so neither moves when the other wraps. */
 .flip-card-front {
   position: relative;
-  min-height: 180px;
-  text-align: left;
-  transition: opacity var(--duration-flip) var(--ease-out);
+  min-height: calc(180px + 2 * var(--space-3));
+}
+
+.flip-card-back {
+  transform: rotateY(-180deg);
+}
+
+.flip-card.is-flipped .flip-card-front {
+  transform: rotateY(180deg);
+}
+
+.flip-card.is-flipped .flip-card-back {
+  transform: rotateY(0deg);
 }
 
 /* The bare percentage only — full context ("Appears in N of M roles")
-   stays behind the click, on the back. Mono, like every other stat/
-   metadata treatment on the site (dates, comp, counts), set against the
-   title's Inter for contrast. */
-/* Secondary-foreground, not a new accent — the same grey the rest of the
-   site already uses to rank supporting text below a heading. Achromatic
-   throughout on purpose (see the file header): red is the only hue in
-   the system, reserved for failure/flagged states, never for emphasis. */
+   is on the back. Mono, like every other stat/metadata treatment on the
+   site (dates, comp, counts), set against the title's Inter for contrast.
+   Secondary-foreground, not a new accent: the palette is achromatic
+   except red, which is reserved for failure/flagged states. */
 .flip-card-stat {
   position: absolute;
-  right: 0;
-  bottom: 0;
+  right: var(--space-3);
+  bottom: var(--space-3);
   font-family: var(--font-mono);
   font-size: var(--font-3xl);
   font-weight: var(--weight-medium);
@@ -1435,13 +1431,12 @@ body {
 }
 
 /* Sits in the corner the title/stat pairing leaves empty (top-left title,
-   bottom-right stat). Bordered, not filled — the palette is achromatic
-   except red, reserved for failure states, so "new" has to read through
+   bottom-right stat). Bordered, not filled — "new" has to read through
    shape and text rather than an accent color. */
 .new-chip {
   position: absolute;
-  top: 0;
-  right: 0;
+  top: var(--space-3);
+  right: var(--space-3);
   font-family: var(--font-mono);
   font-size: var(--font-xs);
   letter-spacing: var(--tracking-label);
@@ -1452,21 +1447,12 @@ body {
   padding: 2px 6px;
 }
 
-/* On the back of the card, above the title and left-aligned with it,
-   rather than in the corner, which the close button holds there. The chip
-   takes over the title's top margin, and the title follows it closely.
-   A block with fit-content width rather than inline-block: the opened card
-   is a clone appended to <body>, which centers inline content, and that
-   pulled an inline chip off the title's left edge. */
+/* On the back, the chip sits above the title and left-aligned with it. */
 .new-chip--back {
   position: static;
   display: block;
   width: fit-content;
-  margin-top: var(--space-6);
-}
-
-.new-chip--back + .flip-card-back-title {
-  margin-top: var(--space-2);
+  margin-bottom: var(--space-1);
 }
 
 /* Reserves clearance so the title's own text doesn't wrap underneath the
@@ -1477,158 +1463,19 @@ body {
   padding-right: 52px;
 }
 
-.flip-card-back {
-  position: absolute;
-  inset: 0;
-  overflow-y: auto;
-  padding: var(--space-4);
-  opacity: 0;
-  pointer-events: none;
-  /* Shorter than the resize, and triggered separately (is-content-visible,
-     added by JS partway through the resize — see CONTENT_REVEAL_DELAY_MS in
-     scripts.js) rather than at is-open's own t=0. Fading this in over the
-     same 420ms as the resize, starting at the same instant, meant the title
-     and description were reflowing under a box that hadn't finished
-     changing size yet. */
-  transition: opacity var(--duration-base) var(--ease-out);
-}
-
-.flip-card.is-open .flip-card-front {
-  opacity: 0;
-}
-
-.flip-card.is-open .flip-card-back {
-  pointer-events: auto;
-}
-
-.flip-card.is-content-visible .flip-card-back {
-  opacity: 1;
-}
-
-/* border-radius here is the resting (fully-open) value only — the clone
-   starts each open/close with an explicit inline override matching the
-   grid card's actual radius (see openFlipCard/closeFlipCard in scripts.js),
-   so this rule is what it animates *to*, not what it starts at. Setting
-   the overlay class before that inline value was in place used to skip
-   the transition entirely: the clone rendered at --radius-lg from its very
-   first frame, while still sized like the closed card. */
-.flip-card--overlay {
-  z-index: 1001;
-  border-radius: var(--radius-lg);
-  box-shadow: 0 24px 64px hsl(var(--foreground) / 0.28);
-  transition: top var(--duration-flip) var(--ease-out),
-              left var(--duration-flip) var(--ease-out),
-              width var(--duration-flip) var(--ease-out),
-              height var(--duration-flip) var(--ease-out),
-              border-radius var(--duration-flip) var(--ease-out);
-}
-
-/* Full-screen on mobile (see computeOverlayTarget) — no rounded corners
-   or shadow floating against a viewport it already fills edge-to-edge. */
-@media (max-width: 599px) {
-  .flip-card--overlay {
-    border-radius: 0;
-    box-shadow: none;
-  }
-}
-
-/* Horizontal padding clears the nav chevrons: the chevron's near edge
-   always sits 64px in from the panel's edge (see positionNavButtons in
-   scripts.js), so 64 + a --space-3 buffer = 88px, otherwise text wraps
-   right up against — or under — them, since the chevrons sit at the
-   panel's vertical center regardless of how tall the content is.
-   (Previously 72px, derived from the same double-counted offset that
-   misaligned the chevron itself — corrected alongside that fix.) */
-.flip-card--overlay .flip-card-back {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: var(--space-8) 88px;
-}
-
-@media (max-width: 599px) {
-  .flip-card--overlay .flip-card-back {
-    padding: var(--space-6) var(--space-4) 88px;
-  }
-}
-
-.flip-card-close {
-  position: absolute;
-  top: var(--space-3);
-  right: var(--space-3);
-  width: 36px;
-  height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: hsl(var(--muted-foreground));
-  background: none;
-  border: none;
-  cursor: pointer;
-  transition: color var(--duration-fast) ease;
-}
-
-.flip-card-close:hover {
-  color: hsl(var(--foreground));
-}
-
-.flip-card-close:focus-visible {
-  outline: 2px solid hsl(var(--ring));
-  outline-offset: 2px;
-}
-
-/* The carousel swap only ever touches this wrapper — title, description,
-   and the stat line slide/fade together while the close button and the
-   panel's own position/size transitions stay untouched. */
-.flip-card-back-content {
-  transition: transform var(--duration-fast) var(--ease-out),
-              opacity var(--duration-fast) var(--ease-out);
-}
-
-/* "next" content exits left, and the new content that replaces it enters
-   from the right (so it needs the same starting offset as "prev"'s exit,
-   which is also to the right) — hence the cross-pairing below. */
-.flip-card-back-content.is-sliding-out-next,
-.flip-card-back-content.is-sliding-in-from-left {
-  transform: translateX(-16px);
-  opacity: 0;
-}
-
-.flip-card-back-content.is-sliding-out-prev,
-.flip-card-back-content.is-sliding-in-from-right {
-  transform: translateX(16px);
-  opacity: 0;
-}
-
 .flip-card-back-title {
-  max-width: 560px;
   font-family: var(--font-sans);
-  font-size: var(--font-xl);
+  font-size: var(--font-lg);
   font-weight: var(--weight-semibold);
-  line-height: var(--leading-tight);
-  letter-spacing: var(--tracking-tight);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-snug);
   text-wrap: balance;
-  text-align: left;
   color: hsl(var(--foreground));
-  margin-top: var(--space-6);
 }
 
-.flip-card-back-desc {
-  max-width: 560px;
-  margin-top: var(--space-3);
-  font-size: var(--font-sm);
-  line-height: var(--leading-relaxed);
-  color: hsl(var(--secondary-foreground));
-  text-align: left;
-}
-
-/* Sits directly under the title now, as a scannable stat before the
-   prose — closer spacing than it had trailing after the description. */
+/* Sits directly under the title as a scannable stat before the prose. */
 .flip-card-roles {
-  width: 100%;
-  max-width: 560px;
-  margin-top: var(--space-2);
-  text-align: left;
+  margin-top: var(--space-1);
 }
 
 .flip-card-roles-label {
@@ -1636,101 +1483,40 @@ body {
   font-size: var(--font-xs);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: hsl(var(--muted-foreground));
+  /* Secondary, not muted: the card's hover fill is --muted, and
+     muted-foreground on it falls below 4.5:1 in light mode. */
+  color: hsl(var(--secondary-foreground));
 }
 
-.card-overlay-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  background: hsl(var(--background) / 0.7);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  opacity: 0;
-  transition: opacity var(--duration-flip) var(--ease-out);
-  pointer-events: none;
+.flip-card-back-desc {
+  margin-top: var(--space-2);
+  font-size: var(--font-sm);
+  line-height: var(--leading-relaxed);
+  color: hsl(var(--secondary-foreground));
 }
 
-.card-overlay-backdrop.is-visible {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-/* Carousel prev/next. JS sets top/left inset from the PANEL's own edges
-   (see positionNavButtons) rather than the viewport's — viewport-edge
-   positioning breaks down on narrow screens, where the panel (up to 90vw)
-   leaves too little margin to avoid overlapping its own content. */
-.flip-card-nav {
-  position: fixed;
-  transform: translateY(-50%);
-  z-index: 1002;
-  width: 44px;
-  height: 44px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: hsl(var(--muted-foreground));
-  background: none;
-  border: none;
-  cursor: pointer;
-  transition: color var(--duration-fast) ease, opacity var(--duration-fast) ease;
-}
-
-.flip-card-nav[hidden] { display: none; }
-
-.flip-card-nav:hover:not(:disabled) {
-  color: hsl(var(--foreground));
-}
-
-.flip-card-nav:focus-visible {
-  outline: 2px solid hsl(var(--ring));
-  outline-offset: 2px;
-}
-
-.flip-card-nav:disabled {
-  opacity: 0.35;
-  cursor: default;
-}
-
-/* Bare passthrough on desktop — the ring only appears in the mobile
-   footer bar below, where it anchors the icon inside a much larger tap
-   zone that would otherwise read as empty. */
-.flip-card-nav-ring {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-/* Below the same 600px breakpoint the grid drops to a single column,
-   the overlay switches from a centered panel to a full-screen sheet with
-   a fixed split footer (see computeOverlayTarget / positionNavButtons in
-   scripts.js) — floating side chevrons are awkward to reach one-handed,
-   and a bottom bar puts both tap targets within thumb reach. */
-@media (max-width: 599px) {
-  .flip-card-nav {
-    top: auto;
-    bottom: 0;
+/* No rotation for people who ask for less motion: the faces swap with a
+   short fade instead. */
+@media (prefers-reduced-motion: reduce) {
+  .flip-card-front,
+  .flip-card-back,
+  .flip-card.is-flipped .flip-card-front,
+  .flip-card.is-flipped .flip-card-back {
     transform: none;
-    width: 50vw;
-    height: 64px;
-    background: hsl(var(--card));
-    border-top: 1px solid hsl(var(--border));
+    backface-visibility: visible;
+    -webkit-backface-visibility: visible;
+    transition: opacity var(--duration-fast) ease;
   }
 
-  .flip-card-nav--prev {
-    left: 0;
-    border-right: 1px solid hsl(var(--border));
+  .flip-card-back,
+  .flip-card.is-flipped .flip-card-front {
+    opacity: 0;
+    visibility: hidden;
   }
 
-  .flip-card-nav--next {
-    left: 50vw;
-  }
-
-  .flip-card-nav-ring {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    border: 1px solid hsl(var(--border));
+  .flip-card.is-flipped .flip-card-back {
+    opacity: 1;
+    visibility: visible;
   }
 }
 
@@ -1931,7 +1717,6 @@ body {
   .hero-cta,
   .hero-data-cta,
   .post-byline-text a,
-  .flip-card-close,
   .state-body a,
   .site-bar-nav a,
   .site-bar-icon,
@@ -1943,8 +1728,6 @@ body {
   .site-menu-github,
   .explore-toggle-btn,
   .section-desc-link,
-  .cluster-card,
-  .signal-card,
   .title-detail,
   .title-expand,
   .show-more-btn,
@@ -1953,11 +1736,7 @@ body {
   .finding-arrow,
   .post-back,
   .flip-card-front,
-  .flip-card-back,
-  .flip-card--overlay,
-  .flip-card-back-content,
-  .flip-card-nav,
-  .card-overlay-backdrop {
+  .flip-card-back {
     transition: none;
   }
 

@@ -11,7 +11,7 @@ Review the current state of `docs/index.html` and `docs/css/styles.css` against 
 **Typography**
 - Are `--font-sans` (Inter, for prose/headings) and `--font-mono` (IBM Plex Mono, for metadata, stats, labels, dates, comp figures) applied to the right content — mono never for body prose, sans never for tabular/label data?
 - Is the type hierarchy clear (H1 → card headings → card stat → body → labels)?
-- Are font sizes from the type scale (`--font-xs` through `--font-3xl`) applied consistently — no ad-hoc values? (One known exception: `.flip-card-back-title` at `1.625rem`, predates the current scale and hasn't yet met the project's own bar for tokenizing — a single usage. Don't re-flag it unless a second element now shares that size.)
+- Are font sizes from the type scale (`--font-xs` through `--font-3xl`) applied consistently — no ad-hoc values?
 
 **Color & contrast**
 - Are CSS custom properties used — no hardcoded hex values except in `:root`?
@@ -30,7 +30,7 @@ Review the current state of `docs/index.html` and `docs/css/styles.css` against 
 - Does the expandable title row in the job descriptions list (reveals the quote and signal chips) work cleanly — click-anywhere-on-the-row to expand, not just the icon, with a real ≥24px hit area?
 
 **Responsive behavior**
-- Breakpoints in actual use: `599px` (card overlay switches to a full-screen mobile sheet), `600px`/`900px` (grid column counts), `768px`/`1024px` (`.container` padding steps — not grid columns). Confirm these are complete and don't conflict.
+- Breakpoints in actual use: `599px` (links give way to the drawer; grids go single-column), `600px`/`900px` (grid column counts), `768px`/`1024px` (`.container` padding steps — not grid columns). Confirm these are complete and don't conflict.
 - Does anything clip, overlap, or force horizontal scroll at **320px** viewport width — the actual WCAG reflow checkpoint, not just 375px. (375px alone previously missed a real nav-overflow bug that only appeared at 320-340px; always include 320px explicitly.)
 
 **Semantic HTML & accessibility**
@@ -39,7 +39,7 @@ Review the current state of `docs/index.html` and `docs/css/styles.css` against 
 - Do interactive elements (menu button and links, the Signals/Clusters toggle, expand buttons, cards) have visible focus states, and does each card's accessible name (`aria-label`) reflect everything meaningful shown on its face — including the front-facing percentage stat, not just the title?
 
 **Design system adherence**
-- Are `--radius`/`--radius-sm` (small controls), `--radius-lg` (panel-scale surfaces, e.g. the card overlay), `--max-width`, and the spacing scale applied consistently? A new panel-scale rounded surface should reuse `--radius-lg`, not introduce a raw value.
+- Are `--radius`/`--radius-sm` (small controls), `--radius-lg` (panel-scale surfaces; currently unused since the cards flip in place), `--max-width`, and the spacing scale applied consistently? A new panel-scale rounded surface should reuse `--radius-lg`, not introduce a raw value.
 - Does any element use inline styles or non-system values where a token already exists for that purpose? (Inline `style="display:none"` on the three show-more wrapper divs is an established, consistent pattern — not a violation to re-flag each time.)
 
 ## Output format

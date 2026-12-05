@@ -35,13 +35,6 @@ let showAllClusters = false;
 let showAllSignals = false;
 let globalData = null;
 
-// Full sorted key order for each collection, snapshotted at render time —
-// the overlay carousel reads from these, not the grid's DOM, so it can
-// always reach every entry regardless of what pagination currently has
-// rendered (see openFlipCard/navigateFlipCard).
-let clusterOrder = [];
-let signalOrder = [];
-
 // ── Copy ────────────────────────────────────────────────────
 // All loading, empty, and error copy lives here. See copy-patterns.md
 // for the rules these strings follow and why each one is worded this way.
@@ -204,7 +197,7 @@ function displayedSignalKeys(data) {
 }
 
 // Entries that carry a given cluster/signal key, most recent first — backs
-// the "appears in N roles" list on the flip-card overlay.
+// the "appears in N of M roles" line on the back of a card.
 function entriesForKey(data, key, field) {
   return data.entries
     .filter(entry => (entry[field] || []).includes(key))
@@ -249,10 +242,8 @@ function keyPercentage(data, key, field) {
   return total ? Math.round((entries.length / total) * 100) : 0;
 }
 
-// Title + description + stat line only — the part that swaps when the
-// overlay carousel navigates to another key. The close button lives
-// outside this wrapper so navigating never has to re-wire its listener.
-// Percentage is deliberately not repeated here — the front already shows
+// The back of a card: title, stat line, description. Percentage is
+// deliberately not repeated here — the front already shows
 // the bare number, and this line's own "N of M roles" count is the same
 // conclusion stated a different way; a reader can connect the two without
 // the figure appearing twice.
@@ -264,8 +255,7 @@ function flipCardContentHtml(key, field, label, description, data) {
         <p class="flip-card-roles-label">Appears in ${entries.length} of ${total} roles</p>
       </div>`
     : '';
-  // The front's "New" chip carries over, above the title — the front's
-  // top-right corner is the close button's on this side.
+  // The front's "New" chip carries over, above the title.
   const newChipHtml = isRecentlyIntroduced(data, key, field)
     ? '<span class="new-chip new-chip--back">New</span>'
     : '';
@@ -279,11 +269,6 @@ function flipCardContentHtml(key, field, label, description, data) {
 
 function flipCardBackHtml(key, field, label, description, data) {
   return `
-    <button type="button" class="flip-card-close" aria-label="Close">
-      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M1 1L13 13M13 1L1 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-      </svg>
-    </button>
     <div class="flip-card-back-content">
       ${flipCardContentHtml(key, field, label, description, data)}
     </div>
@@ -312,7 +297,6 @@ function renderClusters(data) {
   // Sort by number of companies, descending
   clusterKeys.sort((a, b) => clusterMap[b].length - clusterMap[a].length);
   const orderedClusters = newFirst(clusterKeys, data, 'clusters');
-  clusterOrder = orderedClusters.slice();
 
   const showMore = document.getElementById('clusters-show-more');
   const showMoreBtn = showMore ? showMore.querySelector('.show-more-btn') : null;
@@ -334,7 +318,7 @@ function renderClusters(data) {
     const newChipHtml = isNew ? `<span class="new-chip">New</span>` : '';
     const ariaSuffix = isNew ? ', newly added' : '';
     return `
-      <div class="flip-card cluster-card" data-key="${key}" role="button" tabindex="0" aria-label="Expand ${cluster.label}, ${pct}% of roles${ariaSuffix}">
+      <div class="flip-card cluster-card" data-key="${key}" role="button" tabindex="0" aria-expanded="false" aria-label="Expand ${cluster.label}, ${pct}% of roles${ariaSuffix}">
         <div class="flip-card-front${isNew ? ' has-new-chip' : ''}">
           <h3>${cluster.label}</h3>
           ${newChipHtml}
@@ -509,7 +493,6 @@ function renderSignals(data) {
     return;
   }
 
-  signalOrder = relevantSignals.slice();
 
   const showMore = document.getElementById('signals-show-more');
   const showMoreBtn = showMore ? showMore.querySelector('.show-more-btn') : null;
@@ -531,7 +514,7 @@ function renderSignals(data) {
     const newChipHtml = isNew ? `<span class="new-chip">New</span>` : '';
     const ariaSuffix = isNew ? ', newly added' : '';
     return `
-      <div class="flip-card signal-card" data-key="${key}" role="button" tabindex="0" aria-label="Expand ${signal.label}, ${pct}% of roles${ariaSuffix}">
+      <div class="flip-card signal-card" data-key="${key}" role="button" tabindex="0" aria-expanded="false" aria-label="Expand ${signal.label}, ${pct}% of roles${ariaSuffix}">
         <div class="flip-card-front${isNew ? ' has-new-chip' : ''}">
           <div class="signal-label">${signal.label}</div>
           ${newChipHtml}
@@ -625,373 +608,59 @@ if (findingsShowMore) {
   });
 }
 
-// ── Flip-card overlay ───────────────────────────────────────
-// Clicking a cluster/signal card flips it and grows it to fill the
-// viewport. The trigger card stays in the grid (visibility: hidden, so
-// layout doesn't reflow) while a clone does the animating: `.flip-card`
-// owns position/size via top/left/width/height (real layout, so text
-// reflows correctly at every step, not a distorted transform-scale) while
-// the front label crossfades to the back content via the `.is-open`
-// class. The back's own opacity is driven by a separate is-content-visible
-// class, added CONTENT_REVEAL_DELAY_MS into the resize rather than at the
-// same instant — content that faded in at t=0 was reflowing under a box
-// that hadn't finished changing size yet.
-const overlayBackdrop = document.getElementById('card-overlay-backdrop');
-const overlayPrevBtn = document.getElementById('card-overlay-prev');
-const overlayNextBtn = document.getElementById('card-overlay-next');
-let activeOverlay = null;
-
-// How far into the 420ms resize (--duration-flip) the back content starts
-// fading in, rather than at the same instant the resize starts.
-const CONTENT_REVEAL_DELAY_MS = 160;
-
-// Elements outside the overlay that are visually behind the backdrop while
-// it's open. Both attributes are set together: aria-hidden removes them
-// from the accessibility tree, inert additionally blocks focus and pointer
-// interaction — aria-hidden alone still leaves a focusable descendant
-// reachable by Tab, which is exactly what it isn't supposed to be.
-const BACKGROUND_SELECTOR = '.site-bar, .site-header, .hero-quote, main, .site-footer';
-
-function reducedMotion() {
-  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+// ── Flip cards ──────────────────────────────────────────────
+// Clicking a cluster/signal card flips it in place to show its back; a
+// second click, or Escape, flips it back. One card is open at a time. The
+// rotation is CSS (.is-flipped in styles.css); this only toggles the class
+// and keeps the accessible name in step. The card is role="button", so its
+// children are not exposed to a screen reader. The open label carries the
+// back's text instead.
+function flippedLabel(card) {
+  const text = sel => (card.querySelector(sel) || { textContent: '' }).textContent.trim();
+  return [text('.flip-card-back-title'), text('.flip-card-roles-label'), text('.flip-card-back-desc')]
+    .filter(Boolean)
+    .join('. ') + '. Collapse';
 }
 
-// The back face fills whatever box it's given (position: absolute; inset: 0),
-// so it can't reveal its own natural content height. Render its markup into
-// an offscreen probe at the target width to measure the height a centered
-// panel should grow to, capped so a long roles list still scrolls internally
-// instead of pushing the panel past the viewport.
-function measureOverlayHeight(backInnerHTML, width) {
-  const probe = document.createElement('div');
-  // Padding must match .flip-card--overlay .flip-card-back exactly (see
-  // styles.css) — a narrower probe wraps text less than the real render
-  // does, so the estimated height comes in short.
-  probe.style.cssText = `position:fixed; visibility:hidden; left:-9999px; top:0;
-    width:${width}px; box-sizing:border-box; display:flex; flex-direction:column;
-    align-items:flex-start; padding: var(--space-8) 88px;`;
-  probe.innerHTML = backInnerHTML;
-  document.body.appendChild(probe);
-  const height = probe.scrollHeight;
-  probe.remove();
-  return height;
+function setFlipped(card, flipped) {
+  if (!card.dataset.closedLabel) card.dataset.closedLabel = card.getAttribute('aria-label');
+  card.classList.toggle('is-flipped', flipped);
+  card.setAttribute('aria-expanded', String(flipped));
+  card.setAttribute('aria-label', flipped ? flippedLabel(card) : card.dataset.closedLabel);
 }
 
-// Matches the grid's own single-column breakpoint (see .cluster-grid) —
-// below it the overlay switches from a centered panel to a full-screen
-// sheet with a fixed footer, driven by the same media query in styles.css.
-function isMobileOverlay() {
-  return window.matchMedia('(max-width: 599px)').matches;
-}
-
-// A centered panel, not an edge-to-edge sheet, so the blurred page stays
-// visible around it — except on mobile, where it goes full-screen instead
-// (a floating panel has too little margin to work with at that width,
-// and the footer nav below needs the full viewport height to anchor to).
-function computeOverlayTarget(clone) {
-  if (isMobileOverlay()) {
-    return { top: 0, left: 0, width: window.innerWidth, height: window.innerHeight };
+function toggleFlipCard(card) {
+  const flipping = !card.classList.contains('is-flipped');
+  if (flipping) {
+    document.querySelectorAll('.flip-card.is-flipped').forEach(other => {
+      if (other !== card) setFlipped(other, false);
+    });
   }
-  const width = Math.min(680, window.innerWidth * 0.9);
-  const backHTML = clone.querySelector('.flip-card-back').innerHTML;
-  const contentHeight = measureOverlayHeight(backHTML, width);
-  const height = Math.min(contentHeight, window.innerHeight * 0.85);
-  const left = (window.innerWidth - width) / 2;
-  const top = Math.max((window.innerHeight - height) / 2, 24);
-  return { top, left, width, height };
+  setFlipped(card, flipping);
 }
-
-// The nav buttons sit inset from the PANEL's own edges rather than the
-// viewport's — anchoring them to the viewport instead breaks down on
-// narrow screens, where the panel (up to 90vw) leaves too little margin
-// for viewport-edge buttons to avoid overlapping its content. Vertically
-// centered on the panel; the "next" button's column aligns with the close
-// button directly above it. `right`/`top` on an absolutely-positioned
-// child resolve against the containing block's *padding edge* — the
-// containing block's own padding does not add a further offset on top of
-// that, so the close button's true center is just 24 (its own `right`) +
-// 18 (half its 36px width) in from the panel's actual right edge.
-// (Previously double-counted the base card padding here too, which
-// silently misaligned the chevron from the close button above it by
-// exactly that amount — 24px — and let description text run underneath it.)
-function positionNavButtons(target) {
-  // Mobile positions them via the fixed-footer CSS instead — clear any
-  // inline values a wider viewport may have set.
-  if (isMobileOverlay()) {
-    overlayPrevBtn.style.top = '';
-    overlayPrevBtn.style.left = '';
-    overlayNextBtn.style.top = '';
-    overlayNextBtn.style.left = '';
-    return;
-  }
-  const midY = target.top + target.height / 2;
-  const closeCenterX = target.left + target.width - 24 - 18;
-  overlayPrevBtn.style.top = `${midY}px`;
-  overlayNextBtn.style.top = `${midY}px`;
-  overlayPrevBtn.style.left = `${target.left + 24}px`;
-  overlayNextBtn.style.left = `${closeCenterX - 22}px`;
-}
-
-function onOverlayKeydown(e) {
-  if (e.key === 'Escape') closeFlipCard();
-  if (e.key === 'ArrowLeft') navigateFlipCard('prev');
-  if (e.key === 'ArrowRight') navigateFlipCard('next');
-}
-
-// Full key order for the active collection — clusterOrder/signalOrder are
-// snapshotted at render time (see renderClusters/renderSignals), independent
-// of how many of those keys the grid currently has rendered. The carousel
-// reads from here rather than querying DOM `.flip-card` elements, so it can
-// reach every entry even when the grid itself is still paginated ("View
-// all" not yet clicked) — previously it stopped at whatever was rendered.
-function overlayKeys() {
-  return activeOverlay.type === 'clusters' ? clusterOrder : signalOrder;
-}
-
-// The grid tile for a key, if the grid currently has one rendered (it may
-// not, past a pagination cutoff) — used only to hide/restore the underlying
-// tile while its overlay is open, never to drive navigation itself.
-function gridTileForKey(key) {
-  return activeOverlay.container.querySelector(`.flip-card[data-key="${key}"]`);
-}
-
-function updateNavButtons() {
-  const keys = overlayKeys();
-  const index = keys.indexOf(activeOverlay.currentKey);
-  overlayPrevBtn.disabled = index <= 0;
-  overlayNextBtn.disabled = index >= keys.length - 1;
-}
-
-function openFlipCard(card) {
-  if (activeOverlay) return;
-
-  const rect = card.getBoundingClientRect();
-  // Captured before the clone gets the .flip-card--overlay class, which
-  // carries its own (much larger) --radius-lg — without an explicit
-  // starting value the clone would render at that radius from its very
-  // first frame, while still sized like the closed card.
-  const startRadius = getComputedStyle(card).borderRadius;
-  const lastFocused = document.activeElement;
-  const container = card.closest('#cluster-grid, #signal-list');
-  const type = container.id === 'cluster-grid' ? 'clusters' : 'signals';
-  const key = card.dataset.key;
-  const item = globalData[type][key];
-  const pct = keyPercentage(globalData, key, type);
-  const newSuffix = isRecentlyIntroduced(globalData, key, type) ? ', newly added' : '';
-
-  const clone = card.cloneNode(true);
-  card.style.visibility = 'hidden';
-  clone.classList.add('flip-card--overlay');
-  clone.removeAttribute('tabindex');
-  clone.setAttribute('role', 'dialog');
-  clone.setAttribute('aria-modal', 'true');
-  clone.setAttribute('aria-label', `${item.label}, ${pct}% of roles${newSuffix}`);
-  clone.style.position = 'fixed';
-  clone.style.margin = '0';
-  clone.style.top = `${rect.top}px`;
-  clone.style.left = `${rect.left}px`;
-  clone.style.width = `${rect.width}px`;
-  clone.style.height = `${rect.height}px`;
-  clone.style.borderRadius = startRadius;
-  document.body.appendChild(clone);
-
-  document.querySelectorAll(BACKGROUND_SELECTOR)
-    .forEach(el => { el.setAttribute('aria-hidden', 'true'); el.inert = true; });
-  overlayBackdrop.hidden = false;
-  overlayPrevBtn.hidden = false;
-  overlayNextBtn.hidden = false;
-  document.body.style.overflow = 'hidden';
-
-  const closeBtn = clone.querySelector('.flip-card-close');
-  closeBtn.addEventListener('click', closeFlipCard);
-
-  // triggerCard is fixed for the whole overlay session — the close animation
-  // always shrinks back to where it opened, regardless of how far the
-  // carousel navigated (its target key may not even have a grid tile if the
-  // grid is still paginated). currentKey is what actually drives the
-  // carousel and the accessible name as navigation moves it.
-  activeOverlay = { clone, triggerCard: card, currentKey: key, container, type, lastFocused, pendingHandler: null, navigating: false };
-  updateNavButtons();
-
-  // Force layout with the clone at the card's original rect, so the style
-  // change below animates from there instead of jumping straight there.
-  void clone.getBoundingClientRect();
-
-  const finishOpen = () => {
-    activeOverlay.pendingHandler = null;
-    closeBtn.focus();
-  };
-
-  const target = computeOverlayTarget(clone);
-  positionNavButtons(target);
-
-  if (reducedMotion()) {
-    clone.style.top = `${target.top}px`;
-    clone.style.left = `${target.left}px`;
-    clone.style.width = `${target.width}px`;
-    clone.style.height = `${target.height}px`;
-    clone.style.borderRadius = '';
-    clone.classList.add('is-open', 'is-content-visible');
-    overlayBackdrop.classList.add('is-visible');
-    finishOpen();
-    return;
-  }
-
-  requestAnimationFrame(() => {
-    overlayBackdrop.classList.add('is-visible');
-    clone.style.top = `${target.top}px`;
-    clone.style.left = `${target.left}px`;
-    clone.style.width = `${target.width}px`;
-    clone.style.height = `${target.height}px`;
-    clone.style.borderRadius = '';
-    clone.classList.add('is-open');
-  });
-
-  // Delayed rather than added alongside is-open: see CONTENT_REVEAL_DELAY_MS
-  // above. Safe even if the overlay closes before this fires — classList.add
-  // on an already-detached clone is a no-op, not an error.
-  setTimeout(() => clone.classList.add('is-content-visible'), CONTENT_REVEAL_DELAY_MS);
-
-  function onOpenEnd(e) {
-    if (e.propertyName !== 'width') return;
-    clone.removeEventListener('transitionend', onOpenEnd);
-    finishOpen();
-  }
-  activeOverlay.pendingHandler = onOpenEnd;
-  clone.addEventListener('transitionend', onOpenEnd);
-
-  document.addEventListener('keydown', onOverlayKeydown);
-}
-
-// Swaps the panel's content in place (slide + fade) instead of closing and
-// reopening — the flip/grow animation only ever plays once, on first open.
-function navigateFlipCard(direction) {
-  if (!activeOverlay || activeOverlay.navigating) return;
-
-  const keys = overlayKeys();
-  const index = keys.indexOf(activeOverlay.currentKey);
-  const nextIndex = index + (direction === 'next' ? 1 : -1);
-  if (nextIndex < 0 || nextIndex >= keys.length) return;
-
-  const nextKey = keys[nextIndex];
-  const { clone, type } = activeOverlay;
-  const contentEl = clone.querySelector('.flip-card-back-content');
-  const outClass = direction === 'next' ? 'is-sliding-out-next' : 'is-sliding-out-prev';
-  const inClass = direction === 'next' ? 'is-sliding-in-from-right' : 'is-sliding-in-from-left';
-
-  activeOverlay.navigating = true;
-
-  const swap = () => {
-    // Neither tile is guaranteed to exist — the grid may still be paginated
-    // past one or both keys. Only hide/restore a tile that's actually there.
-    const prevTile = gridTileForKey(activeOverlay.currentKey);
-    const nextTile = gridTileForKey(nextKey);
-    if (prevTile) prevTile.style.visibility = '';
-    if (nextTile) nextTile.style.visibility = 'hidden';
-    activeOverlay.currentKey = nextKey;
-
-    const item = globalData[type][nextKey];
-    const pct = keyPercentage(globalData, nextKey, type);
-    contentEl.innerHTML = flipCardContentHtml(nextKey, type, item.label, item.description, globalData);
-    const newSuffix = isRecentlyIntroduced(globalData, nextKey, type) ? ', newly added' : '';
-    clone.setAttribute('aria-label', `${item.label}, ${pct}% of roles${newSuffix}`);
-
-    const target = computeOverlayTarget(clone);
-    clone.style.top = `${target.top}px`;
-    clone.style.left = `${target.left}px`;
-    clone.style.width = `${target.width}px`;
-    clone.style.height = `${target.height}px`;
-    positionNavButtons(target);
-
-    updateNavButtons();
-    activeOverlay.navigating = false;
-  };
-
-  if (reducedMotion()) {
-    swap();
-    return;
-  }
-
-  contentEl.classList.add(outClass);
-  const onSlideOutEnd = (e) => {
-    if (e.propertyName !== 'opacity') return;
-    contentEl.removeEventListener('transitionend', onSlideOutEnd);
-    swap();
-    contentEl.classList.remove(outClass);
-    contentEl.classList.add(inClass);
-    void contentEl.getBoundingClientRect();
-    requestAnimationFrame(() => contentEl.classList.remove(inClass));
-  };
-  contentEl.addEventListener('transitionend', onSlideOutEnd);
-}
-
-function closeFlipCard() {
-  if (!activeOverlay) return;
-  const { clone, triggerCard, currentKey, lastFocused, pendingHandler } = activeOverlay;
-  if (pendingHandler) clone.removeEventListener('transitionend', pendingHandler);
-
-  // Always shrinks back to the tile that opened it, not wherever the
-  // carousel ended up — that key may not even have a grid tile right now.
-  const rect = triggerCard.getBoundingClientRect();
-  const endRadius = getComputedStyle(triggerCard).borderRadius;
-  overlayBackdrop.classList.remove('is-visible');
-  overlayPrevBtn.hidden = true;
-  overlayNextBtn.hidden = true;
-  document.removeEventListener('keydown', onOverlayKeydown);
-
-  const currentTile = gridTileForKey(currentKey);
-
-  const finishClose = () => {
-    clone.remove();
-    triggerCard.style.visibility = '';
-    if (currentTile && currentTile !== triggerCard) currentTile.style.visibility = '';
-    document.querySelectorAll(BACKGROUND_SELECTOR)
-      .forEach(el => { el.removeAttribute('aria-hidden'); el.inert = false; });
-    document.body.style.overflow = '';
-    overlayBackdrop.hidden = true;
-    activeOverlay = null;
-    if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
-  };
-
-  if (reducedMotion()) {
-    finishClose();
-    return;
-  }
-
-  clone.style.top = `${rect.top}px`;
-  clone.style.left = `${rect.left}px`;
-  clone.style.width = `${rect.width}px`;
-  clone.style.height = `${rect.height}px`;
-  // Animates down to the trigger card's own radius, not back to
-  // --radius-lg's default — same reasoning as openFlipCard's startRadius.
-  clone.style.borderRadius = endRadius;
-  clone.classList.remove('is-open', 'is-content-visible');
-
-  function onCloseEnd(e) {
-    if (e.propertyName !== 'width') return;
-    clone.removeEventListener('transitionend', onCloseEnd);
-    finishClose();
-  }
-  clone.addEventListener('transitionend', onCloseEnd);
-}
-
-overlayPrevBtn.addEventListener('click', () => navigateFlipCard('prev'));
-overlayNextBtn.addEventListener('click', () => navigateFlipCard('next'));
 
 function bindFlipCards(container) {
   container.addEventListener('click', (e) => {
     const card = e.target.closest('.flip-card');
-    if (card) openFlipCard(card);
+    if (card) toggleFlipCard(card);
   });
   container.addEventListener('keydown', (e) => {
     if (e.key !== 'Enter' && e.key !== ' ') return;
     const card = e.target.closest('.flip-card');
     if (!card) return;
     e.preventDefault();
-    openFlipCard(card);
+    toggleFlipCard(card);
   });
 }
 
-overlayBackdrop.addEventListener('click', closeFlipCard);
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape') return;
+  const open = document.querySelector('.flip-card.is-flipped');
+  if (!open) return;
+  setFlipped(open, false);
+  open.focus();
+});
+
 bindFlipCards(document.getElementById('cluster-grid'));
 bindFlipCards(document.getElementById('signal-list'));
 
