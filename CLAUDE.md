@@ -237,32 +237,44 @@ Signal + implication. State what the data shows, then note what it means for the
 - Overpromising: don't imply the site offers career advice or preparation guidance it doesn't provide
 - Value judgments: don't rank roles or label responsibilities as basic or advanced
 - Projections: don't predict where the market is heading beyond what the data shows
-- The "not X, but Y" construction: setting up something nobody claimed, then knocking it down to land the real point. Two-sentence versions ("The postings that go furthest don't just ask for judgment. They decide where it sits.") and one-line ones ("assumed, not taught"; "the floor, not the ceiling") are the same move. It performs insight rather than stating it, reads as strategic theater, and is one of the most recognizable tells of machine-written prose. State the point directly. This applies to anything Claude drafts in Joe's voice too, including a findings post's "My take". The Findings tab exception frees what Joe writes, not this habit in Claude's drafts of it.
+- The "not X, but Y" construction: setting up something nobody claimed, then knocking it down to land the real point. Two-sentence versions ("The postings that go furthest don't just ask for judgment. They decide where it sits.") and one-line ones ("assumed, not taught"; "the floor, not the ceiling") are the same move. It performs insight rather than stating it, reads as strategic theater, and is one of the most recognizable tells of machine-written prose. State the point directly. This applies to anything Claude drafts in Joe's voice too, including a findings post's "What this means" and "My take". The Findings tab exception frees what Joe writes, not this habit in Claude's drafts of it.
 - Importance-signaling intensifiers: "the real work," "what actually matters," "truly," "genuinely." They try too hard to sound impressive, and they're another machine-prose tell. Drop the intensifier and let the sentence stand. This applies to Claude's drafts in Joe's voice too.
 
 **Reporting vs. editorializing**
-Card descriptions are the one place on most of the site we editorialize lightly — stating an implication based on evidence. A findings post's `<aside>`, rendered under the label "My take," is a full exception to the rules on this page, covered below. Everywhere else (cluster/signal assignments, JD entries, quotes, and a post's title, summary, and data section) stays neutral and reportorial.
+Card descriptions are the one place on most of the site we editorialize lightly — stating an implication based on evidence. A findings post's `<means>` and `<aside>` blocks, rendered under the labels "What this means" and "My take," are a full exception to the rules on this page, covered below. Everywhere else (cluster/signal assignments, JD entries, quotes, and a post's title, summary, and data section) stays neutral and reportorial.
 
 **Findings tab exception**
-The `<aside>` in a findings post (`findings/*.md`) is rendered on the site
-under the label "My take" — explicitly marked as Joe's personal reaction,
-not a claim the dataset backs number-for-number. Joe has complete creative
-freedom to editorialize inside it: none of the rules above — no-projections,
+A findings post (`findings/*.md`) has up to two editorial blocks after its
+data section, each rendered on the site under its own label and explicitly
+marked as Joe's reading, not a claim the dataset backs number-for-number.
+
+- `<means>` renders as **"What this means."** It is the default editorial
+  block: every post carries one unless Joe says otherwise. Draft it from the
+  finding's "What I think it means" paragraph in `jd-insights/findings.md`,
+  with stale facts corrected and nothing new argued.
+- `<aside>` renders as **"My take."** It is optional and is added only when
+  Joe asks for one on a specific post. Revising "My take" sections became a
+  bottleneck, so Claude does not draft or propose one unprompted.
+
+Both blocks carry the same license. Joe has complete creative freedom to
+editorialize inside either: none of the rules above — no-projections,
 no-overpromising, no value judgments, hedging/consulting-tone/generic-copy
-avoidance, any of it — apply inside the `<aside>`. It may rank, predict,
+avoidance, any of it — apply inside them. They may rank, predict,
 generalize past what the cited postings alone prove, draw on experience
 outside this dataset, or take a harder line than the evidence licenses on
-its own. This is a deliberate requirement, not just a nice-to-have: the
-point of "My take" is a genuine, unhedged personal reaction, not data
-reporting wearing a different label. The label "My take" is what carries
-the weight of marking that shift for the reader — it has to stay accurate
-and present precisely because everything inside it is now unconstrained.
+their own. This is a deliberate requirement, not just a nice-to-have: the
+point of these blocks is a genuine, unhedged reading, not data reporting
+wearing a different label. The labels are what carry the weight of marking
+that shift for the reader — they have to stay accurate and present precisely
+because everything inside them is now unconstrained. Claude's drafts in Joe's
+voice still avoid the two machine-prose habits named under "What to avoid"
+(the "not X, but Y" construction and importance-signaling intensifiers).
 
-A post's data section — everything outside the `<aside>` — carries no extra
-license, and neither do its `title` and `summary`. They stay as reportorial
-and citable as a card description's first sentence. The
-label "My take" is what keeps the two apart for the reader: everything
-above it is what the postings say, everything under it is Joe's own.
+A post's data section — everything outside the `<means>` and `<aside>`
+blocks — carries no extra license, and neither do its `title` and `summary`.
+They stay as reportorial and citable as a card description's first sentence.
+The labels are what keep the two apart for the reader: everything above them
+is what the postings say, everything under them is Joe's own.
 
 **Brand copy exception**
 The hero headline and pull-quote in `docs/index.html`, and the opening
@@ -277,7 +289,7 @@ that pitch — nowhere else. Section intros, card descriptions (beyond the
 light editorializing already permitted above), cluster/signal text, JD
 entries, quotes, and a findings post's title, summary, and data section all stay
 reportorial and grounded, no exceptions besides the two named above (Brand
-copy and the Findings tab's "My take").
+copy and the Findings tab's "What this means" and "My take").
 
 **Loading, empty, and error states**
 See `copy-patterns.md` for the rules and current copy. Strings live in the `COPY`
@@ -810,7 +822,7 @@ never be hand-edited; the next run overwrites anything typed into them.
 
 **`findings.md` is the only editorialized file in `jd-insights/`.** It is the
 one place within this directory a claim may go beyond what a posting
-literally states. (A findings post's `<aside>` is the other editorialized
+literally states. (A findings post's `<means>` and `<aside>` blocks are the other editorialized
 content in the repository — see the Findings tab exception above, which
 carries a broader license than findings.md's own rules below.) Two rules
 keep findings.md itself contained:
@@ -834,7 +846,7 @@ site is the Findings tab promotion process below.
 Findings posts are a small, hand-curated subset of `findings.md`, published
 as pages under `/findings/` and listed in the home page's Read our findings
 section (see the Findings tab exception in Voice & copy decisions for what
-license the "My take" section carries). Each post is a Markdown file in
+license "What this means" and "My take" carry). Each post is a Markdown file in
 `findings/`; the format is
 in `findings/README.md`. Promoting an entry is
 a separate step from writing it to `findings.md` in the first place — nothing
@@ -842,7 +854,11 @@ moves to the public tab straight from a single JD. A finding has to have
 already cleared `findings.md`'s own bar (Step 4: recurring across multiple
 JDs, not a single instance) before it's even eligible.
 
-**When to review.** Ad hoc — no fixed schedule and no entry-count trigger.
+**Cadence.** One finding roughly every two weeks, each a single idea (one
+finding in `findings.md`, not several combined), until the findings that have
+cleared the bar are published. Ad hoc timing otherwise.
+
+**When to review.** Ad hoc — no entry-count trigger.
 Either of us can raise it in a session when something in `findings.md`, or a
 fresh audit, looks worth surfacing publicly. Clearing `findings.md`'s bar is
 necessary but not sufficient for promotion — not everything that belongs
@@ -873,13 +889,13 @@ changes. CI runs `--check` and fails if anything is out of date.
 
 The build checks every quotation in a post's data section against
 `jd-source/` under the Quote field's three normalizations, and fails on a
-mismatch. A quotation in "My take" that isn't found is only reported, since
-the take may quote things that aren't postings. Passing the check means the
+mismatch. A quotation in "What this means" or "My take" that isn't found is only
+reported, since those blocks may quote things that aren't postings. Passing the check means the
 words exist in some archived JD, not that they belong to the company the post
 names — confirm attribution by hand.
 
 When a quotation matches exactly one archived posting, the build also links
-it to that posting on GitHub (in both the data section and "My take") — see
+it to that posting on GitHub (in the data section and in both editorial blocks) — see
 `findings/README.md`. A quotation that matches more than one posting stays
 unlinked rather than risk linking to the wrong one. This is a second,
 automatic check on attribution, not a replacement for confirming it by
@@ -896,10 +912,14 @@ visibly disagrees with the post's own text once clicked.
   companies instead: what postings actually say, not what share of the
   dataset says it. A citation to a named company doesn't expire the way a
   tally does.
-- The `<aside>` ("My take") is the one part of a post the Findings tab
-  exception covers — personal, experience-informed, not required to cite back
-  to the dataset the way the data section does. It comes last, after all of
-  the data section; the build rejects a post that interleaves the two.
+- `<means>` ("What this means") and `<aside>` ("My take") are the parts of a
+  post the Findings tab exception covers — personal, experience-informed, not
+  required to cite back to the dataset the way the data section does. They
+  come after the whole data section, `<means>` first and `<aside>` last, and
+  a post needs at least one of the two. The build rejects a post that
+  interleaves them with the data or puts `<aside>` before `<means>`. New
+  posts carry `<means>` and no `<aside>` unless Joe asks for one. Posts
+  published before this change keep their `<aside>`.
 - `title` and `summary` follow the data section's rules. `summary` is a
   required, hand-written front-matter field: one sentence, under 200
   characters (the build enforces the length), written for someone who
