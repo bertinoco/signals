@@ -59,6 +59,7 @@ Written posts drawn from the dataset. Each separates what the postings say from 
 
 The same list as JSON: https://signals.bertino.co/data/findings.json
 
+- [Postings expect candidates to already work with AI](https://signals.bertino.co/findings/ai-fluency-baseline/) (2026-12-05): Postings in healthcare, e-commerce, and finance describe AI use as part of how the candidate already works, in the role description, responsibilities, and what they look for.
 - [Content design is becoming a central systems discipline](https://signals.bertino.co/findings/content-design-central-systems/) (2026-10-22): Postings describe central owners for content standards, and several say outright that writing content is not the job.
 
 ## How to cite this work

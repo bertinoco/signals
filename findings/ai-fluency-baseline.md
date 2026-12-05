@@ -3,7 +3,6 @@ title: Postings expect candidates to already work with AI
 date: 2026-12-05
 summary: Postings in healthcare, e-commerce, and finance describe AI use as part of how the candidate already works, in the role description, responsibilities, and what they look for.
 signals: ai-native-expectation
-draft: true
 ---
 
 ## AI use is part of the job as posted
