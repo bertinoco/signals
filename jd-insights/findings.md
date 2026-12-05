@@ -1963,6 +1963,31 @@ First instance, so it stays here rather than becoming a key or a finding.
 (three or more categories, each with a named brand) as the role's actual
 working environment, rather than listing a skill requirement generically.*
 
+**AI-behavior observability as a named UX design responsibility — one
+instance.** Genesys's Staff UX Designer, Conversational AI states: "Design
+experiences that make AI behaviour visible and understandable to the people
+responsible for operating it" and "Help customers understand what AI did,
+why it did it, what context, knowledge and tools influenced the outcome,
+where uncertainty occurred and where intervention is needed." First instance
+of designing the UX of AI-behavior observability itself as a named
+responsibility, distinct from `eval-infrastructure` (which tracks authoring
+an eval mechanism) and from `human-in-the-loop` (a person reviewing AI
+output as a checkpoint) — this is designing an observability *interface* for
+someone else to use. One instance; note it, do not create a key. *Trigger to
+revisit: a second posting naming AI-behavior observability/explainability as
+its own stated UX design responsibility.*
+
+**AI orchestration/configuration as its own design surface, distinct from
+conversational design itself — one instance.** Same posting: "Design how
+customers configure agents, goals, conversation behaviour, knowledge, tools,
+policies and workflows." Distinct from designing the conversation itself
+(`model-behavior-design`'s territory) — this is designing the
+configuration/administration experience that shapes AI behavior upstream of
+any single conversation. One instance; note it, do not create a key.
+*Trigger to revisit: a second posting naming AI configuration/orchestration
+as its own stated design responsibility, separate from conversational
+design.*
+
 ---
 
 # What this data cannot support

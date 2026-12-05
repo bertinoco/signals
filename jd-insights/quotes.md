@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **106 of 107** entries carry one.
+Every stored quote, verbatim from the posting. **107 of 108** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -234,6 +234,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > You will shape how our AI Assistant thinks, speaks, and acts, defining the conversation flows, prompt structures, and behavioral standards that make agentic AI experiences feel trustworthy, capable, and human-centered.
 
 `gen-staff-ai-conversation-designer` · added 2026-08-15
+
+### Genesys — Staff User Experience Designer, Conversational AI
+
+> Define conversation flows, dialogue strategies, scripts, prompts, interaction patterns and conversational states.
+
+`genesys-staff-ux-designer-conversational-ai` · added 2026-12-05
 
 ### Glean — Content Systems Engineer, Technical Documentation
 

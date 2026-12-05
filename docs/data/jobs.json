@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-12-03",
-    "totalEntries": 107
+    "lastUpdated": "2026-12-05",
+    "totalEntries": 108
   },
   "entries": [
     {
@@ -3165,6 +3165,36 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-03",
       "quote": "Shape AI-powered advertiser experiences by writing clear system instructions, drafting AI evaluation frameworks (evals) for tone and accuracy, and defining quality standards for LLM-generated content."
+    },
+    {
+      "id": "genesys-staff-ux-designer-conversational-ai",
+      "company": "Genesys",
+      "title": "Staff User Experience Designer, Conversational AI",
+      "domain": "SaaS",
+      "engagement": "Full time",
+      "location": "North Carolina, USA",
+      "remote": null,
+      "coreFrame": "Designs the full AI experience for Genesys customers using conversational AI and AI orchestration, combining conversational design with systems thinking across voice and digital channels. Defines conversation flows, dialogue strategies, scripts, prompts, interaction patterns, and conversational states, and designs how AI understands intent and context, asks and answers questions, clarifies ambiguity, handles interruptions, repairs misunderstandings, manages uncertainty, and recovers from failure, including edge cases, escalation, and human handoff. Designs how customers configure agents, goals, conversation behaviour, knowledge, tools, policies, and workflows, and connects those configuration experiences to the conversations that result. Designs experiences that make AI behaviour visible and understandable to the people responsible for operating it, and connects observability, evaluation, and feedback to an ongoing experience of improving AI. Leads discovery and experience direction across complex, ambiguous problems, identifies patterns across products to establish reusable conversational and AI experience principles and frameworks, and mentors designers across Genesys.",
+      "clusters": [
+        "content-systems-design",
+        "enablement"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "ai-native-expectation",
+        "central-standards-function"
+      ],
+      "compRange": {
+        "min": 146500,
+        "max": 257700,
+        "currency": "USD",
+        "covers": "base",
+        "scope": null,
+        "extras": null
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-05",
+      "quote": "Define conversation flows, dialogue strategies, scripts, prompts, interaction patterns and conversational states."
     }
   ],
   "clusters": {
