@@ -100,36 +100,18 @@ def parse_post(path):
         raise BuildError(f"{name}: summary is {len(meta['summary'])} characters; keep it to one "
                          f"sentence under {SUMMARY_MAX}, since previews truncate past that")
 
-    # Two optional editorial blocks follow the data section, in this order:
-    # <means> ("What this means") and then <aside> ("My take"). At least one
-    # is required, and nothing may follow the last, so the data a post reports
-    # and the reading it offers never interleave.
-    def split_block(text, tag):
-        opens = re.findall(rf"^<{tag}>\s*$", text, re.M)
-        closes = re.findall(rf"^</{tag}>\s*$", text, re.M)
-        if not opens and not closes:
-            return text, None, ""
-        if len(opens) != 1 or len(closes) != 1:
-            raise BuildError(f"{name}: needs at most one <{tag}> ... </{tag}> block")
-        before, _, rest = re.split(rf"^(<{tag}>)\s*$", text, maxsplit=1, flags=re.M)
-        inner, _, after = re.split(rf"^(</{tag}>)\s*$", rest, maxsplit=1, flags=re.M)
-        return before, inner, after
-
-    before_take, take_md, after_take = split_block(body, "aside")
-    if after_take.strip():
+    # The <aside> is the "My take" section. Exactly one, and last, so the
+    # data a post reports and the opinion it offers never interleave.
+    opens = re.findall(r"^<aside>\s*$", body, re.M)
+    closes = re.findall(r"^</aside>\s*$", body, re.M)
+    if len(opens) != 1 or len(closes) != 1:
+        raise BuildError(f"{name}: needs exactly one <aside> ... </aside> block for My take")
+    data_md, _, rest = re.split(r"^(<aside>)\s*$", body, maxsplit=1, flags=re.M)
+    take_md, _, after = re.split(r"^(</aside>)\s*$", rest, maxsplit=1, flags=re.M)
+    if after.strip():
         raise BuildError(f"{name}: nothing may follow </aside>")
-    if take_md is not None and re.search(r"^<means>\s*$", take_md, re.M):
-        raise BuildError(f"{name}: <means> must come before <aside>, not inside it")
-    data_md, means_md, after_means = split_block(before_take, "means")
-    if after_means.strip():
-        raise BuildError(f"{name}: only <aside> may follow </means>")
-    if means_md is None and take_md is None:
-        raise BuildError(f"{name}: needs a <means> block (What this means), an <aside> block "
-                         f"(My take), or both, after the data section")
-    if not data_md.strip():
-        raise BuildError(f"{name}: the data section needs content")
-    if (means_md is not None and not means_md.strip()) or (take_md is not None and not take_md.strip()):
-        raise BuildError(f"{name}: <means> and <aside> blocks need content")
+    if not data_md.strip() or not take_md.strip():
+        raise BuildError(f"{name}: both the data section and the <aside> need content")
 
     slug = os.path.splitext(os.path.basename(path))[0]
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug):
@@ -145,8 +127,7 @@ def parse_post(path):
         "signals": [s.strip() for s in meta["signals"].split(",") if s.strip()],
         "draft": meta.get("draft", "false").lower() == "true",
         "data_md": data_md,
-        "means_md": means_md or "",
-        "take_md": take_md or "",
+        "take_md": take_md,
     }
 
 
@@ -396,32 +377,6 @@ def indent(block, spaces):
     return "\n".join(pad + line if line else line for line in block.splitlines())
 
 
-def render_editorial(post, where, corpus):
-    """The blocks after the data section: "What this means" and/or "My take",
-    each under its own label. The byline closes the last one."""
-    byline = f"""<div class="post-byline">
-  <img class="post-byline-photo" src="/images/joebertino.jpg" alt="" width="32" height="32">
-  <p class="post-byline-text">By <a href="https://bertino.co">Joe Bertino</a> · <time datetime="{post['date']}">{post['date']}</time></p>
-</div>"""
-    blocks = []
-    if post["means_md"]:
-        blocks.append(("section", "post-take post-means", "post-means-label", "What this means", post["means_md"]))
-    if post["take_md"]:
-        blocks.append(("aside", "post-take", "post-take-label", "My take", post["take_md"]))
-    out = []
-    for i, (tag, cls, label_id, label, md) in enumerate(blocks):
-        last = i == len(blocks) - 1
-        inner = render_blocks(md, where, corpus)
-        parts = [f'<{tag} class="{cls}" aria-labelledby="{label_id}">',
-                 f'  <h2 class="post-label" id="{label_id}">{label}</h2>',
-                 indent(inner, 2)]
-        if last:
-            parts.append(indent(byline, 2))
-        parts.append(f"</{tag}>")
-        out.append("\n".join(parts))
-    return "\n".join(out)
-
-
 def render_page(post, assets, corpus, taxonomy):
     e = lambda s: html.escape(s, quote=True)
     url = post_url(post)
@@ -504,7 +459,14 @@ def render_page(post, assets, corpus, taxonomy):
         <div class="post-body">
 {indent(render_blocks(post['data_md'], where, corpus), 10)}
         </div>
-{indent(render_editorial(post, where, corpus), 8)}
+        <aside class="post-take" aria-labelledby="post-take-label">
+          <h2 class="post-label" id="post-take-label">My take</h2>
+{indent(render_blocks(post['take_md'], where, corpus), 10)}
+          <div class="post-byline">
+            <img class="post-byline-photo" src="/images/joebertino.jpg" alt="" width="32" height="32">
+            <p class="post-byline-text">By <a href="https://bertino.co">Joe Bertino</a> · <time datetime="{post['date']}">{post['date']}</time></p>
+          </div>
+        </aside>
         <section class="post-signals" aria-labelledby="post-signals-label">
           <h2 class="post-label" id="post-signals-label">Signals cited</h2>
           <ul>
@@ -637,9 +599,9 @@ def render_llms(current, posts):
     lines = [
         "## Findings",
         "",
-        "Written posts drawn from the dataset. Each separates what the postings say from "
-        "sections labeled \"What this means\" and \"My take,\" which are Joe Bertino's reading and "
-        "personal view, not claims the dataset backs.",
+        "Written posts drawn from the dataset. Each separates what the postings say from a "
+        "section labeled \"My take,\" which is Joe Bertino's personal view and not a claim "
+        "the dataset backs.",
         "",
         f"The same list as JSON: {SITE}/data/findings.json",
         "",
@@ -683,9 +645,8 @@ def main():
                 f"{post['source']}: quoted text not found in jd-source/:\n"
                 + "\n".join(f"    {m!r}" for m in missing)
             )
-        for label, md in (("What this means", post["means_md"]), ("My take", post["take_md"])):
-            for span in unmatched_quotes(md, corpus):
-                print(f"note: {post['source']}: {label} quotes text not in jd-source/: {span!r}")
+        for span in unmatched_quotes(post["take_md"], corpus):
+            print(f"note: {post['source']}: My take quotes text not in jd-source/: {span!r}")
         unknown = [s for s in post["signals"] if s not in taxonomy]
         if unknown:
             raise BuildError(

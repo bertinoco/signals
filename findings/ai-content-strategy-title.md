@@ -16,10 +16,10 @@ Translated from Chinese, not the posting's own wording: this role isn't just abo
 
 Huge's Director, AI Content Strategy sits in an agency and is a Director-level title. Its responsibilities include "Create AI content pipelines, including frameworks for governance, training data readiness, and human-in-the-loop review." Client work appears alongside: "Lead client relationships as the senior content & AI strategist across engagements." and "Identify opportunities for account growth and partner with pitch teams to shape winning proposals."
 
-<means>
+<aside>
 
 This has the same shape as the taxonomy post. AI-specific content work looks like it's claiming its own title instead of staying a line item in a content strategist's scope.
 
 Three postings is thin, and two of them are big tech. I'd want a fourth in a different industry before calling it a pattern.
 
-</means>
+</aside>

@@ -16,10 +16,10 @@ Meta's title is "Taxonomist, Content Design". The posting asks for "5+ years of 
 
 Vinted's title is "Taxonomist, Supply". It sits within Product Management, on "a cross-functional group of taxonomists, decision scientists, and product managers". Its responsibilities include "Design, implement, and maintain ontologies and data structures that support our member-facing content." and "Balance Vinted's Member experience with taxonomy and metadata heuristics while maintaining Vinted's tone and voice."
 
-<means>
+<aside>
 
 I read taxonomy as becoming its own discipline. Vinted's posting shows it can stand apart from content design entirely and still classify content. Meta's keeps the content design identity in the title and the qualifications.
 
 Whether the next Taxonomist posting looks like Vinted's or Meta's will tell me which way this is going.
 
-</means>
+</aside>

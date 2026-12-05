@@ -21,10 +21,10 @@ Content and conversation designers are asked to build the evaluations that judge
 - Legora: "Turn your judgment into instructions, examples and evals that coding and design agents follow, so on-voice copy is produced automatically and your time goes to the cases that need a human."
 - Perplexity: "help build evaluation criteria, datasets, and reviewer guidance for AI-generated content"
 
-<means>
+<aside>
 
 I think this work gets undercounted. The most technically advanced postings gate on engineering skill, and validating language at scale is an engineering problem even when the thing being validated is language. A hiring filter that looks for content craft in a candidate's background will miss it.
 
 An eval is the criteria for judging what a model writes, built as software instead of a hand-run rubric. It will stay thin for a while, but it's the clearest case I've seen of content work and engineering work becoming the same work.
 
-</means>
+</aside>

@@ -23,10 +23,10 @@ Others say it in their own terms:
 
 Intuit says it in a company-level paragraph about designers, not in the role's own responsibilities: "using it to move faster, explore further, and save their energy for the decisions that only human judgment and creativity can make".
 
-<means>
+<aside>
 
 The AI fluency post says AI use is the baseline. This one is about what's left for the human once that baseline is assumed. The postings that pair judgment or taste with AI output draw a line between what the tool produces and what a person is still accountable for deciding is good.
 
 What's left is the part that was always the job — deciding what's good. Gap's line keeps pulling me back. When a tool can write copy all day, knowing what's worth saying is the skill.
 
-</means>
+</aside>

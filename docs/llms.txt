@@ -55,7 +55,7 @@ Each entry is assessed against a fixed taxonomy of clusters and signals derived 
 
 ## Findings
 
-Written posts drawn from the dataset. Each separates what the postings say from sections labeled "What this means" and "My take," which are Joe Bertino's reading and personal view, not claims the dataset backs.
+Written posts drawn from the dataset. Each separates what the postings say from a section labeled "My take," which is Joe Bertino's personal view and not a claim the dataset backs.
 
 The same list as JSON: https://signals.bertino.co/data/findings.json
 
