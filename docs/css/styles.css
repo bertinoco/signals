@@ -796,12 +796,11 @@ body {
   background: hsl(var(--card));
   border-radius: var(--radius);
   padding: var(--space-3);
-  border: 1px solid hsl(var(--border));
-  transition: border-color var(--duration-fast) ease;
+  transition: background-color var(--duration-fast) ease;
 }
 
 .cluster-card:hover {
-  border-color: hsl(var(--foreground) / 0.45);
+  background: hsl(var(--muted));
 }
 
 .cluster-card h3 {
@@ -1359,12 +1358,11 @@ body {
   background: hsl(var(--card));
   border-radius: var(--radius);
   padding: var(--space-3);
-  border: 1px solid hsl(var(--border));
-  transition: border-color var(--duration-fast) ease;
+  transition: background-color var(--duration-fast) ease;
 }
 
 .signal-card:hover {
-  border-color: hsl(var(--foreground) / 0.45);
+  background: hsl(var(--muted));
 }
 
 .signal-label {
