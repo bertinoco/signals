@@ -13,10 +13,10 @@ draft: true
 
 The Insurify range is stated as base. Netflix describes its range as the whole package, with a choice between salary and stock options.
 
-<means>
+<aside>
 
 Two roles whose titles would sit next to each other in a search result differ in stated pay by about a factor of ten. Allow for Netflix's range being total compensation and Insurify's being base, and the gap is still large. I read it as an absence of consensus about what the discipline is.
 
 Titles aren't carrying reliable information about scope yet. That makes the market hard to navigate by title, and it gives anyone who can describe scope precisely in an interview an edge.
 
-</means>
+</aside>

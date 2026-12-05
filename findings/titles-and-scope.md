@@ -24,10 +24,10 @@ Wellhub's title is "Senior Global UX Writer, Content Systems". The posting says 
 - UKG: "This is a systems design role, not a copywriting role."
 - Adobe: "Not product-level content decisions or UI copy (that lives with embedded product and domain content teams)"
 
-<means>
+<aside>
 
 This is the same story as the pay post, from a different angle. Titles have stopped carrying reliable information about scope, and employers compensate in the two places a posting has room for it: the number, and the paragraph right under the title.
 
 When an employer adds a disclaimer to its own title, the title has failed at its one job.
 
-</means>
+</aside>

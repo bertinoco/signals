@@ -27,15 +27,9 @@ What the postings say. Quote them: "single accountable owner"
 
 > A longer quotation from one posting
 
-<means>
-
-What this means. Everything inside renders under the "What this means" label.
-
-</means>
-
 <aside>
 
-My take (optional). Everything inside the aside renders under the "My take" label.
+My take. Everything inside the aside renders under the "My take" label.
 
 </aside>
 ```
@@ -54,19 +48,10 @@ results, link previews, the post's structured data, and `llms.txt` show. It
 follows the data section's rules: reportorial, no counts or percentages of
 the dataset.
 
-**Body.** Everything before the first editorial block is the data section.
-After it come up to two blocks, in this order:
-
-- `<means>` renders as "What this means." This is the default: a new post
-  carries one. Draft it from the finding's "What I think it means" paragraph
-  in `jd-insights/findings.md`.
-- `<aside>` renders as "My take." Optional. Add it only when Joe asks for one
-  on that post.
-
-A post needs at least one of the two, each at most once, and nothing may
-follow the last. Older posts that carry only an `<aside>` still build. Each
-block opens with `<means>` or `<aside>` alone on its line and closes with the
-matching tag alone on its line. The byline closes whichever block comes last.
+**Body.** Everything before `<aside>` is the data section; everything inside it
+is "My take". Exactly one `<aside>`, and nothing after it. Draft it from the
+finding's "What I think it means" paragraph in `jd-insights/findings.md`;
+Joe edits it from there.
 
 **Supported syntax**: `##` and `###` headings, paragraphs, `- ` lists, `> `
 blockquotes, `**bold**`, `*italic*`, `[links](https://…)`, and `@video
@@ -84,7 +69,7 @@ embeds a responsive 16:9 player. The quoted title is optional but worth
 including — it's the iframe's accessible name, so a screen reader hears
 something more useful than "Embedded video" (the fallback if you leave it
 off). Works in either section — the data section for supporting external
-material, or inside `<means>` or `<aside>` for something the block is reacting to.
+material, or inside `<aside>` for something the "My take" is reacting to.
 Only `youtube.com/watch?v=…`, `youtu.be/…`,
 `youtube.com/embed/…`, and `vimeo.com/<id>` URLs are recognized; anything
 else fails the build rather than embedding an unverified URL. A plain
@@ -96,8 +81,9 @@ an article, a tweet, a talk's writeup.
 Findings are numbered by the order of their sections in
 `jd-insights/findings.md`. The first published post,
 `content-design-central-systems`, combines findings 1 and 2 (central standards
-and producing systems), so those two are covered. The next finding to publish
-is 3, AI use as a baseline expectation (`ai-fluency-baseline.md`).
+and producing systems), so those two are covered. Finding 3, AI use expected
+(`ai-fluency-baseline.md`), is published. The next finding to publish is 4,
+judgment and taste (`judgment-and-taste.md`).
 
 ## Style
 
@@ -117,14 +103,14 @@ not just the one example in the Format section above. What makes it work:
   itself could be sharper, not that it needs a longer list.
 - **The data section stays reportorial even while it's persuasive.** Strong
   verbs are fine ("say outright," "spells out"); conclusions the quotes
-  don't support aren't. That's what `<means>` and `<aside>` are for.
-- **`<means>` and `<aside>` are a shift in register, not a recap.** They
-  should read like Joe talking, not like the data section restated in first
-  person — a reaction, a prediction, a tension the data raises without
+  don't support aren't. That's what `<aside>` is for.
+- **`<aside>` is a real shift in register, not a recap.** It should read like
+  Joe talking, not like the data section restated in first person — a
+  genuine reaction, a prediction, a tension the data raises without
   resolving. CLAUDE.md's Findings tab exception spells out exactly how much
-  license these blocks have; use it.
+  license this section has; use it.
 - **Length is a paragraph or two per idea, not an essay.** The published
-  post runs two `##` sections and a four-paragraph editorial block. That's the scale to
+  post runs two `##` sections and a four-paragraph take. That's the scale to
   aim for — long enough to ground the claim, short enough that a reader
   finishes it.
 
@@ -139,7 +125,7 @@ The build fails if a quotation in the data section can't be found in
 `jd-source/`. Commit the source file and everything the build writes together.
 
 Any `"quoted span"` or `> blockquote` that matches exactly one archived
-posting becomes a link to it on GitHub, in the data section and in both
-editorial blocks. A quote that happens to also appear verbatim in a different posting
+posting becomes a link to it on GitHub, in both the data section and "My
+take." A quote that happens to also appear verbatim in a different posting
 stays unlinked rather than risk pointing at the wrong one — nothing to fix,
 that's the intended behavior, not a bug.

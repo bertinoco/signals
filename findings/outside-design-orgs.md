@@ -14,10 +14,10 @@ draft: true
 - LinkedIn's Staff Content Architect sits on the "Knowledge Management Solutions" team, under a department called GBO.
 - Adobe's Staff Content Strategist, Content Systems Architect is tagged with "Job associated with 2 categories": Design, and Engineering and Product.
 
-<means>
+<aside>
 
 The discipline is being claimed by several functions at once, and none of them has won. Most of the conversation about content design's future assumes it stays in design, and these postings put it in engineering, marketing, and customer experience.
 
 I think this is the most under-discussed thing in the set.
 
-</means>
+</aside>
