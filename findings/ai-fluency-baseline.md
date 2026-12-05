@@ -1,12 +1,12 @@
 ---
-title: Postings ask for AI use as a baseline requirement
-date: 2026-11-12
-summary: Postings in healthcare, e-commerce, and finance expect candidates to already work with AI, and the expectation sits next to craft and portfolio.
+title: Postings expect candidates to already work with AI
+date: 2026-12-05
+summary: Postings in healthcare, e-commerce, and finance describe AI use as part of how the candidate already works, in the role description, responsibilities, and what they look for.
 signals: ai-native-expectation
 draft: true
 ---
 
-## AI use is a stated requirement
+## AI use is part of the job as posted
 
 Postings in healthcare, e-commerce, and finance expect AI to already be part of how the candidate works:
 
@@ -15,8 +15,6 @@ Postings in healthcare, e-commerce, and finance expect AI to already be part of 
 - Wealthsimple: "From shipping your own code changes to prototyping and research"
 - Wise: "You’ll be figuring out how to harness the potential of AI to scale your impact as a content designer"
 - Sanna: "You’re excited about building agents, prompt libraries, and workflows that elevate quality"
-
-It sits in the requirements, next to craft and portfolio.
 
 <means>
 

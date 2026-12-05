@@ -97,9 +97,7 @@ Findings are numbered by the order of their sections in
 `jd-insights/findings.md`. The first published post,
 `content-design-central-systems`, combines findings 1 and 2 (central standards
 and producing systems), so those two are covered. The next finding to publish
-is 3, AI use as a baseline requirement (`ai-fluency-baseline.md`). The drafts
-`central-standards.md` and `producing-systems.md` are the same two findings
-written as separate posts and overlap the published one.
+is 3, AI use as a baseline expectation (`ai-fluency-baseline.md`).
 
 ## Style
 
