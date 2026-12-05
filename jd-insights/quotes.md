@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **99 of 100** entries carry one.
+Every stored quote, verbatim from the posting. **107 of 108** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -85,6 +85,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 
 `autodesk-senior-principal-content-strategist` · added 2026-09-25
 
+### Autodesk — Principal Content Designer, Autodesk Assistant
+
+> Partner with Product and Engineering to shape how trusted knowledge supports retrieval, grounding, and customer-facing guidance.
+
+`autodesk-principal-content-designer-assistant` · added 2026-11-20
+
 ### Bank of America — Experience Design (XD) II, Content Design
 
 > Act as a human-in-the-loop for emerging platforms by defining, reviewing, and improving prompts, responses, agent behaviors, voice, tone, taxonomy, and content quality.
@@ -108,6 +114,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Instead of focusing only on isolated product screens, you will focus on building the foundational tools — including content design systems, voice guidelines, and structured prompt libraries — that empower broader product design teams to handle day-to-day writing tasks independently.
 
 `capitalone-senior-manager-content-designer` · added 2026-08-12
+
+### Causa Prima — Content Engineer (Brand & Communications)
+
+> We already write our content so agents recommend Causa Prima when companies ask how to pay their bills and get paid faster.
+
+`causa-prima-content-engineer` · added 2026-11-30
 
 ### Chime — Senior Content Strategist
 
@@ -223,11 +235,23 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 
 `gen-staff-ai-conversation-designer` · added 2026-08-15
 
+### Genesys — Staff User Experience Designer, Conversational AI
+
+> Define conversation flows, dialogue strategies, scripts, prompts, interaction patterns and conversational states.
+
+`genesys-staff-ux-designer-conversational-ai` · added 2026-12-05
+
 ### Glean — Content Systems Engineer, Technical Documentation
 
 > Create evaluations and guardrails for AI-generated and AI-maintained documentation, investigate failures, and improve the context, tools, prompts, and systems that shape output quality.
 
 `glean-content-systems-engineer-technical-documentation` · added 2026-10-14
+
+### Global Relay — Senior UX Writer
+
+> Contribute to the corporate content strategy, design system, UX writing style guide, content library, and content patterns, upholding brand and corporate voice.
+
+`global-relay-senior-ux-writer` · added 2026-12-02
 
 ### GM — Senior Content Designer, Language Systems
 
@@ -246,6 +270,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Consider the user experience, including AI-specific elements like prompt design and system instructions.
 
 `google-senior-ux-writer-chrome` · added 2026-05-25
+
+### Google — Senior UX Content Designer and Model Design, Analytics, Insights and Measurement
+
+> Shape AI-powered advertiser experiences by writing clear system instructions, drafting AI evaluation frameworks (evals) for tone and accuracy, and defining quality standards for LLM-generated content.
+
+`google-senior-ux-content-designer-model-design-analytics` · added 2026-12-03
 
 ### Government Digital Service — Senior Interaction Designer (Conversation)
 
@@ -348,6 +378,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Design, build, and maintain taxonomies, ontologies, and controlled vocabularies that support content organization and navigation across Meta products and platforms.
 
 `meta-taxonomist-content-design` · added 2026-08-07
+
+### n8n — Internal Context Engineer
+
+> Define the taxonomy, structure, contributor guidelines, and templates that turn fragmented company knowledge into reliable, reusable context.
+
+`n8n-internal-context-engineer` · added 2026-11-29
 
 ### Natural Cycles — Staff Product UX Writer
 
@@ -523,6 +559,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 
 `trustly-adoption-knowledge-manager` · added 2026-09-21
 
+### UBS — Senior Conversation Designer - Experience Design Center of Excellence
+
+> Define and structure user intents, goals, and conversation outcomes to support both deterministic and AI-assisted conversational experiences.
+
+`ubs-senior-conversation-designer` · added 2026-11-29
+
 ### UKG — Lead Conversational Designer - Agentic Experiences
 
 > Develop and extend ontologies and structured content systems that enable scalable, consistent AI behavior.
@@ -546,6 +588,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Design, implement, and maintain ontologies and data structures that support our member-facing content.
 
 `vinted-taxonomist-supply` · added 2026-09-06
+
+### Virta Health — Senior Content Designer
+
+> Develop and refine LLM prompts, instructions, and conversational frameworks that guide AI-generated responses.
+
+`virta-health-senior-content-designer` · added 2026-11-23
 
 ### Wealthsimple — Staff Content Designer, Investing
 

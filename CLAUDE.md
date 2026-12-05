@@ -419,6 +419,14 @@ first title using a spaced hyphen rather than an em dash or pipe; it needed
 no code change, only this note, since the existing regex already matched it
 correctly.
 
+A trailing parenthetical does the same job: `Content Engineer (Brand &
+Communications)` renders as `Content Engineer, Brand & Communications`.
+Unlike the spaced-hyphen case, this one did need a code change — the
+existing regex only matched whitespace-surrounded dashes/pipes, not
+parentheses — added to `formatTitle` in `docs/js/scripts.js` and mirrored in
+`scripts/build-home.py`. Causa Prima's Content Engineer entry is the first
+to use this separator.
+
 **What does not**
 
 - A forward slash joins two titles naming one role — Zoom's
@@ -726,6 +734,25 @@ prompting techniques") are all model-behavior work; nothing in it describes
 a content deliverable. Same category of near-miss as Redpine's
 "ontology"/`taxonomy` confusability above — different discipline, similar
 vocabulary.
+
+n8n's Internal Context Engineer posting — included — is the mirror case:
+identical title family ("Context Engineer"/"context engineering"), opposite
+discipline. Its stated work ("Define the taxonomy, structure, contributor
+guidelines, and templates that turn fragmented company knowledge into
+reliable, reusable context") is content-architecture work on an internal
+knowledge corpus — a content deliverable (the "company brain": taxonomy,
+style guides, contributor guidelines) — not managing what's fed into an
+LLM's context window at inference time. The posting explicitly disclaims
+owning the underlying technical architecture ("escalating genuine
+engineering challenges to our Automation team or vendor," "without needing
+to own the underlying technical architecture") and names a dual human-and-
+agent audience throughout, the opposite of Microsoft's zero-content-
+deliverable, agent-only framing. Two postings now use the identical "Context
+Engineer" vocabulary for genuinely opposite work — the title alone cannot
+resolve which side a new posting falls on; the distinguishing test is
+whether a content deliverable exists underneath the "context" language, the
+same test the Note on technical/engineering roles in service of language
+already states.
 
 **Game content design**, from Scopely's Content Designer (Monopoly GO!)
 posting — excluded, but the title itself is the near-miss this time, not

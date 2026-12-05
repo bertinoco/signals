@@ -365,7 +365,9 @@ function formatDate(iso) {
 // untouched. jobs.json keeps the verbatim title either way — that is what ties
 // an entry to its jd-source archive.
 function formatTitle(title) {
-  return title.replace(/\s+[-—–|]\s+/g, ', ');
+  return title
+    .replace(/\s+[-—–|]\s+/g, ', ')
+    .replace(/\s*\(([^()]+)\)\s*$/, ', $1');
 }
 
 function renderTitles(data) {

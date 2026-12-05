@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-11-16",
-    "totalEntries": 100
+    "lastUpdated": "2026-12-05",
+    "totalEntries": 108
   },
   "entries": [
     {
@@ -2959,6 +2959,242 @@
       "sourceUrl": null,
       "dateAdded": "2026-11-16",
       "quote": "Build the content and AI experience layer of our design system: voice, patterns, error and empty states, and the language of system reasoning, structured so both designers and agents can consume it."
+    },
+    {
+      "id": "autodesk-principal-content-designer-assistant",
+      "company": "Autodesk",
+      "title": "Principal Content Designer, Autodesk Assistant",
+      "domain": "SaaS",
+      "engagement": "Not specified",
+      "location": "Toronto, Ontario",
+      "remote": null,
+      "coreFrame": "Defines the help content strategy for education and knowledge across Autodesk Assistant and related agentic experiences within Experience Foundations for AEC, designing content that helps customers learn, orient, troubleshoot, recover, and build expertise in the context of their work. Establishes content models and patterns so authoritative knowledge can be structured and reused across products and AI experiences, and partners with Product and Engineering to shape how trusted knowledge supports retrieval, grounding, and customer-facing guidance. Designs patterns for AI-mediated learning, including contextual education, progressive guidance, explanations, and suggested next steps, and defines quality standards and evaluation approaches for help, learning, and AI-delivered knowledge. Creates scalable frameworks that let product and domain teams contribute knowledge while maintaining quality and consistency, and identifies fragmentation and gaps across help and knowledge experiences to improve findability and reuse.",
+      "clusters": [
+        "content-systems-design",
+        "taxonomy",
+        "enablement",
+        "ai-content-governance"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "agent-retrieval",
+        "central-standards-function",
+        "enabler-not-bottleneck",
+        "ai-native-expectation",
+        "governance-as-value-prop"
+      ],
+      "compRange": {
+        "min": 116000,
+        "max": 170500,
+        "currency": "CAD",
+        "covers": "base",
+        "scope": "Canada",
+        "extras": "bonus + equity"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-11-20",
+      "quote": "Partner with Product and Engineering to shape how trusted knowledge supports retrieval, grounding, and customer-facing guidance."
+    },
+    {
+      "id": "virta-health-senior-content-designer",
+      "company": "Virta Health",
+      "title": "Senior Content Designer",
+      "domain": "Healthcare",
+      "engagement": "Full-time",
+      "location": "Remote",
+      "remote": true,
+      "coreFrame": "Owns content strategy and execution for assigned product experiences, creating content across onboarding, product features, in-app messaging, articles, educational resources, and interactive experiences to help members through their health journey. Contributes to scalable content structures, taxonomies, metadata, and labeling systems, and partners with Product and Engineering to structure content in Sanity, Virta's CMS. Designs the voice, tone, and conversational experience for assigned AI-powered product features, develops and refines LLM prompts, instructions, and conversational frameworks that guide AI-generated responses, and develops and applies evaluation criteria to improve AI-generated content for clarity, usefulness, empathy, and brand alignment. Collaborates with Clinical and Care Delivery teams, who provide authoritative health guidance and own clinical accuracy.",
+      "clusters": [
+        "content-systems-design",
+        "taxonomy",
+        "ai-content-governance",
+        "ai-tooling"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "ai-native-expectation"
+      ],
+      "compRange": {
+        "min": 111750,
+        "max": 144250,
+        "currency": "USD",
+        "covers": null,
+        "scope": null,
+        "extras": "equity"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-11-23",
+      "quote": "Develop and refine LLM prompts, instructions, and conversational frameworks that guide AI-generated responses."
+    },
+    {
+      "id": "ubs-senior-conversation-designer",
+      "company": "UBS",
+      "title": "Senior Conversation Designer - Experience Design Center of Excellence",
+      "domain": "Finance",
+      "engagement": "Full-time",
+      "location": "Zürich, Switzerland",
+      "remote": "hybrid",
+      "coreFrame": "Designs and optimizes end-to-end conversational journeys across chat and voice interfaces, developing conversational flows, error handling, fallback strategies, and human handover paths. Writes dialog for chat and voice and maintains conversation design documentation. Defines and structures user intents, goals, and conversation outcomes to support both deterministic and AI-assisted conversational experiences, and designs and refines prompts and interaction patterns for LLM-based systems. Creates, documents, and evaluates system-level guidance for AI personas and interaction models, and analyzes conversation logs and KPIs such as intent success and resolution rate to identify improvements. Ensures conversational experiences comply with regulatory, legal, and data privacy requirements, and leads a community around conversation design while establishing conversation design standards across the organization.",
+      "clusters": [
+        "content-systems-design",
+        "ai-tooling",
+        "ai-content-governance",
+        "taxonomy"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "central-standards-function",
+        "governance-as-value-prop",
+        "ai-native-expectation"
+      ],
+      "sourceUrl": null,
+      "dateAdded": "2026-11-29",
+      "quote": "Define and structure user intents, goals, and conversation outcomes to support both deterministic and AI-assisted conversational experiences."
+    },
+    {
+      "id": "n8n-internal-context-engineer",
+      "company": "n8n",
+      "title": "Internal Context Engineer",
+      "domain": "SaaS",
+      "engagement": "Full-time",
+      "location": "Remote (Europe)",
+      "remote": true,
+      "coreFrame": "Builds and operates n8n's internal context platform — the shared knowledge base, or “company brain,” that both people and AI agents draw on. Defines the taxonomy, structure, contributor guidelines, and templates that turn fragmented company knowledge into reusable context, and establishes and evolves the standards that keep it navigable without duplication. Onboards functions to the platform and trains champions to structure and maintain their own knowledge, and gives non-technical contributors templates and support to contribute independently. Configures and operates ingestion from sources such as Slack, Gong, Drive, and Notion, owns day-to-day platform configuration and basic troubleshooting, and partners with IT, Security, and Legal on access requirements for sensitive company knowledge. Keeps content structures, contributor guidelines, and knowledge freshness current as the platform and company evolve.",
+      "clusters": [
+        "taxonomy",
+        "content-systems-design",
+        "enablement",
+        "ai-tooling"
+      ],
+      "signals": [
+        "agent-retrieval",
+        "governance-as-value-prop",
+        "content-adjacent",
+        "central-standards-function"
+      ],
+      "compRange": {
+        "min": 65500,
+        "max": 103600,
+        "currency": "EUR",
+        "covers": null,
+        "scope": null,
+        "extras": "equity"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-11-29",
+      "tag": "content-adjacent",
+      "quote": "Define the taxonomy, structure, contributor guidelines, and templates that turn fragmented company knowledge into reliable, reusable context."
+    },
+    {
+      "id": "causa-prima-content-engineer",
+      "company": "Causa Prima",
+      "title": "Content Engineer (Brand & Communications)",
+      "domain": "Finance",
+      "engagement": "Full-time",
+      "location": "Madrid, Spain",
+      "remote": false,
+      "coreFrame": "Builds Causa Prima's content engine — agents and workflows that turn raw material (call transcripts, product releases, founder takes) into drafts, repurposed formats, and a publishing calendar — and writes everything the company publishes across social, website, blog, newsletter, and sales collateral in one consistent voice. Keeps and grows the brand's tone of voice, maintaining a living library of what it sounds like and catching off-brand language before it ships, and audits every channel in the first two weeks to recommend what to stop doing. Structures content so AI agents recommend the company when researching on a buyer's behalf, and tracks which company gets named. Turns a marketing and brand lead's narrative briefs into finished work across channels, partners with GTM on events, case studies, and outbound copy, and measures output through analytics and UTM tracking.",
+      "clusters": [
+        "content-systems-design",
+        "ai-tooling"
+      ],
+      "signals": [
+        "geo-seo",
+        "content-marketing-adjacent",
+        "ai-native-expectation",
+        "human-in-the-loop"
+      ],
+      "sourceUrl": null,
+      "dateAdded": "2026-11-30",
+      "quote": "We already write our content so agents recommend Causa Prima when companies ask how to pay their bills and get paid faster."
+    },
+    {
+      "id": "global-relay-senior-ux-writer",
+      "company": "Global Relay",
+      "title": "Senior UX Writer",
+      "domain": "SaaS",
+      "engagement": "Not specified",
+      "location": "Vancouver, British Columbia",
+      "remote": null,
+      "coreFrame": "Sets the direction for content from ideation through delivery and implementation for Global Relay's enterprise archiving, surveillance, and compliance applications, writing UI content and microcopy for buttons, menus, error and confirmation messages, tooltips, navigation, and CTAs. Leads content for complex, cross-product initiatives, setting direction on language, structure, and approach, and partners with UX, Product, Technical Documentation, and Marketing to deliver consistent content across touchpoints. Contributes to the corporate content strategy, design system, UX writing style guide, content library, and content patterns, upholding brand and corporate voice, and reviews content against established strategies and styles. Streamlines content creation by improving UX writing and design processes, including the responsible use of AI tools, and supports hiring and onboarding of new UX Writers.",
+      "clusters": [
+        "content-systems-design",
+        "terminology-governance"
+      ],
+      "signals": [],
+      "compRange": {
+        "min": 85000,
+        "max": 110000,
+        "currency": "CAD",
+        "covers": "base",
+        "scope": "British Columbia",
+        "extras": "bonus"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-02",
+      "quote": "Contribute to the corporate content strategy, design system, UX writing style guide, content library, and content patterns, upholding brand and corporate voice."
+    },
+    {
+      "id": "google-senior-ux-content-designer-model-design-analytics",
+      "company": "Google",
+      "title": "Senior UX Content Designer and Model Design, Analytics, Insights and Measurement",
+      "domain": "Big Tech",
+      "engagement": "Not specified",
+      "location": "Mountain View, CA; Los Angeles, CA; New York, NY; Seattle, WA; or San Francisco, CA",
+      "remote": null,
+      "coreFrame": "Leads content strategy for Google Ads' advertiser-facing data and measurement products, helping advertisers connect first-party data and third-party platforms to activate audiences and measure performance. Shapes AI-powered advertiser experiences by writing system instructions, drafting AI evaluation frameworks for tone and accuracy, and defining quality standards for LLM-generated content, and crafts UI copy across data onboarding, audience management, and AI-assisted measurement workflows. Partners with Interaction Designers, PMs, Engineers, and Researchers to develop in-product narratives and align on AI behavior and product requirements, and establishes and maintains writing guidelines—including standards for deterministic UI and generative AI outputs—to keep content consistent, accessible, and scalable across Google Ads.",
+      "clusters": [
+        "content-systems-design",
+        "ai-content-governance"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "central-standards-function",
+        "governance-as-value-prop",
+        "ai-native-expectation",
+        "eval-infrastructure"
+      ],
+      "compRange": {
+        "min": 159000,
+        "max": 230000,
+        "currency": "USD",
+        "covers": null,
+        "scope": null,
+        "extras": "15% bonus target + equity"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-03",
+      "quote": "Shape AI-powered advertiser experiences by writing clear system instructions, drafting AI evaluation frameworks (evals) for tone and accuracy, and defining quality standards for LLM-generated content."
+    },
+    {
+      "id": "genesys-staff-ux-designer-conversational-ai",
+      "company": "Genesys",
+      "title": "Staff User Experience Designer, Conversational AI",
+      "domain": "SaaS",
+      "engagement": "Full time",
+      "location": "North Carolina, USA",
+      "remote": null,
+      "coreFrame": "Designs the full AI experience for Genesys customers using conversational AI and AI orchestration, combining conversational design with systems thinking across voice and digital channels. Defines conversation flows, dialogue strategies, scripts, prompts, interaction patterns, and conversational states, and designs how AI understands intent and context, asks and answers questions, clarifies ambiguity, handles interruptions, repairs misunderstandings, manages uncertainty, and recovers from failure, including edge cases, escalation, and human handoff. Designs how customers configure agents, goals, conversation behaviour, knowledge, tools, policies, and workflows, and connects those configuration experiences to the conversations that result. Designs experiences that make AI behaviour visible and understandable to the people responsible for operating it, and connects observability, evaluation, and feedback to an ongoing experience of improving AI. Leads discovery and experience direction across complex, ambiguous problems, identifies patterns across products to establish reusable conversational and AI experience principles and frameworks, and mentors designers across Genesys.",
+      "clusters": [
+        "content-systems-design",
+        "enablement"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "ai-native-expectation",
+        "central-standards-function"
+      ],
+      "compRange": {
+        "min": 146500,
+        "max": 257700,
+        "currency": "USD",
+        "covers": "base",
+        "scope": null,
+        "extras": null
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-05",
+      "quote": "Define conversation flows, dialogue strategies, scripts, prompts, interaction patterns and conversational states."
     }
   ],
   "clusters": {

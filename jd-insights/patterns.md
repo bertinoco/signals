@@ -877,3 +877,23 @@ CLAUDE.md's Step 4 caution that recurrence confined to one domain is weaker
 evidence of a discipline-wide shift than recurrence across domains — this
 could as easily reflect two companies watching the same hiring market as two
 independent discoveries of the same need.
+
+## Writing explicitly framed for a dual human/agent audience, with an ultimatum attached
+
+**Causa Prima**'s Content Engineer (Brand & Communications) names its reader
+split directly: "And more and more, the first reader isn't a person. It's an
+agent, researching and shortlisting on behalf of someone who may never visit
+our site, deciding which company to mention. You write for both." Other
+postings in the corpus carry the same underlying duality (it's what the
+`geo-seo` signal tracks), but none state it this self-consciously as a
+sentence about the act of writing itself, rather than as a responsibility to
+discover or optimize for.
+
+The posting pairs this with a second device: an explicit candidate
+self-selection gate around its own symmetric framing. "That's why the title
+says engineer. Writing the piece is half the job. The other half is the
+system around it... If either half feels beneath you, this isn't the role."
+Most postings that split writing from systems-building (Sanna among them)
+state the split as a description of the work; this one turns it into a
+filter aimed back at the reader. One instance of each device — nothing yet
+to compare either against.
