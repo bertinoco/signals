@@ -780,13 +780,12 @@ body {
 .cluster-grid {
   display: grid;
   grid-template-columns: 1fr;
-  grid-auto-rows: 1fr;
   gap: var(--space-3);
   text-align: left;
 }
 
 @media (min-width: 600px) {
-  .cluster-grid { grid-template-columns: 1fr 1fr; }
+  .cluster-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; }
 }
 
 @media (min-width: 900px) {
@@ -1332,13 +1331,12 @@ body {
 .signal-list {
   display: grid;
   grid-template-columns: 1fr;
-  grid-auto-rows: 1fr;
   gap: var(--space-3);
   text-align: left;
 }
 
 @media (min-width: 600px) {
-  .signal-list { grid-template-columns: 1fr 1fr; }
+  .signal-list { grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; }
 }
 
 @media (min-width: 900px) {
@@ -1359,7 +1357,9 @@ body {
 /* A cluster/signal card flips in place to show its back. Front and back
    share one grid cell, so the card is as tall as the taller face and
    nothing resizes during the flip; the grids use equal-height rows
-   (grid-auto-rows: 1fr), so every card is as tall as the longest back.
+   (grid-auto-rows: 1fr, from 600px up; in the single mobile column each
+   card is only as tall as its own content), so every card in a multi-column
+   grid is as tall as the longest back.
    The faces carry the card's fill, radius and padding because they are
    what rotates. See scripts.js for the toggle. */
 .flip-card {
@@ -1483,7 +1483,9 @@ body {
   font-size: var(--font-xs);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
-  color: hsl(var(--muted-foreground));
+  /* Secondary, not muted: the card's hover fill is --muted, and
+     muted-foreground on it falls below 4.5:1 in light mode. */
+  color: hsl(var(--secondary-foreground));
 }
 
 .flip-card-back-desc {
