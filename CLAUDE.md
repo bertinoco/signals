@@ -601,8 +601,8 @@ be, fix it if it's safe by that definition, and say so either way.
 ## Design tokens
 
 `--radius` and `--radius-sm` cover small controls — buttons, chips, inputs.
-`--radius-lg` (20px) is for panel-scale surfaces, currently just the
-flip-card overlay. Reach for it instead of a hardcoded radius value when a
+`--radius-lg` (20px) is for panel-scale surfaces; nothing uses it now that
+cluster and signal cards flip in place instead of opening an overlay. Reach for it instead of a hardcoded radius value when a
 new surface needs rounding at that scale, and add a new token rather than
 repeating a raw number if a third scale turns out to be needed.
 
