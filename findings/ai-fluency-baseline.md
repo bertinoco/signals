@@ -17,7 +17,7 @@ Postings in healthcare, e-commerce, and finance expect AI to already be part of 
 
 <aside>
 
-AI fluency used to be the thing that got you noticed. Now hiring managers expect it to be central to how you work (although the "how" part is often a bit vague). Postings list it next to Figma, but let's be honest. You're not getting hired today because you name your layers.
+AI fluency used to be the thing that got you noticed. Now hiring managers expect it to be central to how you work (although the "how" part is often a bit vague). Postings list it next to Figma, but let's be honest: you're not getting hired today because you name your layers.
 
 What's most telling about the job is whether the content team has a systems mandate. You can see that in whether the responsibilities describe building generative workflows or producing deterministic copy.
 
