@@ -40,6 +40,7 @@ Review the current state of `docs/index.html` and `docs/css/styles.css` against 
 
 **Design system adherence**
 - Are `--radius`/`--radius-sm` (small controls), `--radius-lg` (panel-scale surfaces; currently unused since the cards flip in place), `--max-width`, and the spacing scale applied consistently? A new panel-scale rounded surface should reuse `--radius-lg`, not introduce a raw value.
+- Do strokes follow the "Stroke rules" in `styles.css`'s header comment? Surfaces (cards, panels) are fill only. Controls get a `var(--stroke)` outline in `--border`, hover to `--border-strong`. Dividers are one `--border` hairline. Left bars are `var(--stroke-bar)`, `--rule` for quoted source text and `--foreground` for "My take". Flag any new border with a raw width or a raw alpha, a divider in `--muted`, or a card with a stroke. The hero sets its own alphas from `--hero-fg` and is exempt.
 - Does any element use inline styles or non-system values where a token already exists for that purpose? (Inline `style="display:none"` on the three show-more wrapper divs is an established, consistent pattern — not a violation to re-flag each time.)
 
 ## Output format

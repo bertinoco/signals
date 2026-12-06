@@ -24,6 +24,21 @@
    rule             0 0% 71%         0 0% 20%
    muted-foreground 0 0% 43.1%       0 0% 54.9%
    foreground       0 0% 7.1%        0 0% 98%
+   border-strong    foreground / 0.45 (hover on a control's outline)
+
+   Stroke rules. A stroke is something you can act on, or a quote;
+   a fill is the surface content sits on.
+   - Surfaces (cards, panels) are fill only: --card, no stroke.
+   - Controls (buttons, toggles, chips) get a var(--stroke) outline in
+     --border; hover moves it to --border-strong; focus is a 2px --ring
+     outline offset 2px.
+   - Dividers are one var(--stroke) hairline in --border. Nothing
+     lighter, nothing darker.
+   - Bars are var(--stroke-bar) on the left edge: --rule marks quoted
+     source text, --foreground marks Joe's own voice ("My take").
+   - Links underline in --rule and move to --foreground on hover.
+   The hero is fixed black in both schemes and sets its own alphas
+   from --hero-fg.
    ============================================================ */
 
 /* ── Invariants ───────────────────────────────────────────── */
@@ -76,6 +91,10 @@
   --radius:    4px;
   --radius-lg: 20px;
 
+  /* Stroke widths — see "Stroke rules" in the header comment */
+  --stroke:     1px;
+  --stroke-bar: 2px;
+
   /* Motion */
   --duration-fast: 140ms;
   --duration-base: 220ms;
@@ -104,6 +123,7 @@
   --muted-foreground:       0 0% 43.1%;    /*  5.10:1 */
   --secondary-foreground:   0 0% 36.1%;    /*  6.69:1 */
   --border:                 0 0% 85.1%;
+  --border-strong:          0 0% 7.1% / 0.45;
   --rule:                   0 0% 71%;
 
   /* Inversion pair — carries the active nav state. */
@@ -130,6 +150,7 @@
     --muted-foreground:       0 0% 54.9%;    /*  5.78:1 */
     --secondary-foreground:   0 0% 63.9%;    /*  7.70:1 */
     --border:                 0 0% 14.9%;
+    --border-strong:          0 0% 98% / 0.45;
     --rule:                   0 0% 20%;
 
     --primary:                0 0% 98%;
@@ -214,7 +235,7 @@ body {
   top: 0;
   z-index: 50;
   background: hsl(var(--hero-bg));
-  border-bottom: 1px solid hsl(var(--hero-fg) / 0.12);
+  border-bottom: var(--stroke) solid hsl(var(--hero-fg) / 0.12);
   text-align: left;
 }
 
@@ -409,7 +430,7 @@ body {
   font-weight: var(--weight-medium);
   color: hsl(var(--hero-fg));
   text-decoration: none;
-  border: 1px solid hsl(var(--hero-fg) / 0.35);
+  border: var(--stroke) solid hsl(var(--hero-fg) / 0.35);
   border-radius: var(--radius);
   transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease;
 }
@@ -499,7 +520,7 @@ body {
   flex-direction: column;
   overflow-y: auto;
   background: hsl(var(--background));
-  border-left: 1px solid hsl(var(--border));
+  border-left: var(--stroke) solid hsl(var(--border));
   text-align: left;
   transform: translateX(100%);
   transition: transform var(--duration-base) var(--ease-out);
@@ -520,7 +541,7 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: var(--space-3);
-  border-bottom: 1px solid hsl(var(--border));
+  border-bottom: var(--stroke) solid hsl(var(--border));
 }
 
 .site-menu-wordmark {
@@ -573,7 +594,7 @@ body {
   font-weight: var(--weight-regular);
   color: hsl(var(--foreground));
   text-decoration: none;
-  border-left: 2px solid transparent;
+  border-left: var(--stroke-bar) solid transparent;
   transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease;
 }
 
@@ -602,7 +623,7 @@ body {
 .site-menu-foot {
   margin-top: auto;
   padding: var(--space-3);
-  border-top: 1px solid hsl(var(--border));
+  border-top: var(--stroke) solid hsl(var(--border));
 }
 
 /* The hero's secondary "View on GitHub" link, retinted from --hero-fg to
@@ -644,7 +665,7 @@ body {
 
 .home-section + .home-section {
   padding-top: var(--space-8);
-  border-top: 1px solid hsl(var(--border));
+  border-top: var(--stroke) solid hsl(var(--border));
 }
 
 /* Anchor jumps land just under the sticky bar (html's scroll-padding-top).
@@ -686,7 +707,7 @@ body {
 .explore-toggle {
   display: inline-flex;
   flex-shrink: 0;
-  border: 1px solid hsl(var(--border));
+  border: var(--stroke) solid hsl(var(--border));
   border-radius: var(--radius);
   overflow: hidden;
 }
@@ -705,7 +726,7 @@ body {
 }
 
 .explore-toggle-btn + .explore-toggle-btn {
-  border-left: 1px solid hsl(var(--border));
+  border-left: var(--stroke) solid hsl(var(--border));
 }
 
 .explore-toggle-btn:hover {
@@ -814,7 +835,7 @@ body {
   flex-direction: column;
   gap: 5px;
   padding: var(--space-3) 0;
-  border-bottom: 1px solid hsl(var(--muted));
+  border-bottom: var(--stroke) solid hsl(var(--border));
 }
 
 /* Content holds a reading measure while the rule spans the full width.
@@ -857,7 +878,7 @@ body {
   font-weight: var(--weight-medium);
   color: hsl(var(--secondary-foreground));
   background: none;
-  border: 1px solid hsl(var(--border));
+  border: var(--stroke) solid hsl(var(--border));
   border-radius: var(--radius-sm);
   cursor: pointer;
   line-height: 1;
@@ -866,7 +887,7 @@ body {
 
 .title-expand:hover {
   color: hsl(var(--foreground));
-  border-color: hsl(var(--foreground) / 0.45);
+  border-color: hsl(var(--border-strong));
 }
 
 .title-expand:focus-visible {
@@ -894,7 +915,7 @@ body {
 .title-detail blockquote {
   margin-top: var(--space-2);
   padding-left: var(--space-2);
-  border-left: 2px solid hsl(var(--foreground));
+  border-left: var(--stroke-bar) solid hsl(var(--rule));
   font-family: var(--font-sans);
   font-size: var(--font-sm);
   font-style: normal;
@@ -947,7 +968,7 @@ body {
   text-transform: uppercase;
   color: hsl(var(--muted-foreground));
   background: none;
-  border: 1px solid hsl(var(--border));
+  border: var(--stroke) solid hsl(var(--border));
   border-radius: var(--radius);
   padding: 4px 8px;
   line-height: 1.35;
@@ -1011,7 +1032,7 @@ body {
   text-transform: uppercase;
   color: hsl(var(--secondary-foreground));
   background: none;
-  border: 1px solid hsl(var(--border));
+  border: var(--stroke) solid hsl(var(--border));
   border-radius: var(--radius);
   padding: 11px var(--space-3);
   cursor: pointer;
@@ -1020,7 +1041,7 @@ body {
 
 .show-more-btn:hover {
   color: hsl(var(--foreground));
-  border-color: hsl(var(--foreground) / 0.45);
+  border-color: hsl(var(--border-strong));
 }
 
 .show-more-btn:focus-visible {
@@ -1047,7 +1068,7 @@ body {
   flex-direction: column;
   gap: 5px;
   padding: var(--space-3) 0;
-  border-bottom: 1px solid hsl(var(--muted));
+  border-bottom: var(--stroke) solid hsl(var(--border));
   color: inherit;
   text-decoration: none;
 }
@@ -1251,7 +1272,7 @@ body {
   position: relative;
   aspect-ratio: 16 / 9;
   background: hsl(var(--muted));
-  border: 1px solid hsl(var(--border));
+  border: var(--stroke) solid hsl(var(--border));
   border-radius: var(--radius);
   overflow: hidden;
 }
@@ -1280,7 +1301,7 @@ body {
    for .post-take, so a quoted posting and an opinion never look alike. */
 .post-body blockquote {
   padding-left: var(--space-2);
-  border-left: 2px solid hsl(var(--rule));
+  border-left: var(--stroke-bar) solid hsl(var(--rule));
   color: hsl(var(--secondary-foreground));
 }
 
@@ -1299,7 +1320,7 @@ body {
 .post-take {
   margin-top: var(--space-6);
   padding-left: var(--space-2);
-  border-left: 2px solid hsl(var(--foreground));
+  border-left: var(--stroke-bar) solid hsl(var(--foreground));
   color: hsl(var(--secondary-foreground));
 }
 
@@ -1442,7 +1463,7 @@ body {
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: hsl(var(--foreground));
-  border: 1px solid hsl(var(--border));
+  border: var(--stroke) solid hsl(var(--border));
   border-radius: var(--radius-sm);
   padding: 2px 6px;
 }
@@ -1524,7 +1545,7 @@ body {
 /* No longer an inverted block — the ground is already dark half
    the time, so a rule does the separating. */
 .site-footer {
-  border-top: 1px solid hsl(var(--border));
+  border-top: var(--stroke) solid hsl(var(--border));
   padding: var(--space-6) 0;
 }
 
@@ -1631,7 +1652,7 @@ body {
   text-transform: uppercase;
   color: hsl(var(--secondary-foreground));
   background: none;
-  border: 1px solid hsl(var(--border));
+  border: var(--stroke) solid hsl(var(--border));
   border-radius: var(--radius);
   padding: 10px var(--space-3);
   margin-top: var(--space-3);
@@ -1641,7 +1662,7 @@ body {
 
 .state-action:hover {
   color: hsl(var(--foreground));
-  border-color: hsl(var(--foreground) / 0.45);
+  border-color: hsl(var(--border-strong));
 }
 
 .state-action:focus-visible {
