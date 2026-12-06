@@ -2,7 +2,7 @@
   "findings": [
     {
       "id": "ai-fluency-baseline",
-      "title": "Postings expect candidates to already work with AI",
+      "title": "Candidates are expected to already work with AI",
       "date": "2026-12-05",
       "summary": "Postings in healthcare, e-commerce, and finance describe AI use as part of how the candidate already works, in the role description, responsibilities, and what they look for.",
       "url": "findings/ai-fluency-baseline/",
