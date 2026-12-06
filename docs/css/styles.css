@@ -31,12 +31,16 @@
    - Surfaces (cards, panels) are fill only: --card, no stroke.
    - Controls (buttons, toggles, chips) get a var(--stroke) outline in
      --border; hover moves it to --border-strong; focus is a 2px --ring
-     outline offset 2px.
+     outline offset 2px. The exception is the glyph that ends a row which
+     is itself the target (the finding arrow, the role expand +): it is
+     unframed, --muted-foreground, and moves to --foreground on hover.
    - Dividers are one var(--stroke) hairline in --border. Nothing
      lighter, nothing darker.
    - Bars are var(--stroke-bar) on the left edge: --rule marks quoted
      source text, --foreground marks Joe's own voice ("My take").
-   - Links underline in --rule and move to --foreground on hover.
+   - Links underline in --rule and move to --foreground on hover, except
+     a row that is a link as a whole (a finding), which has no underline
+     and relies on its arrow.
    The hero is fixed black in both schemes and sets its own alphas
    from --hero-fg.
    ============================================================ */
@@ -871,23 +875,25 @@ body {
 
 .title-expand {
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
   width: 22px;
   height: 22px;
+  padding: 0;
   font-family: var(--font-mono);
-  font-size: var(--font-sm);
-  font-weight: var(--weight-medium);
-  color: hsl(var(--secondary-foreground));
+  font-size: var(--font-lg);
+  font-weight: var(--weight-regular);
+  color: hsl(var(--muted-foreground));
   background: none;
-  border: var(--stroke) solid hsl(var(--border));
-  border-radius: var(--radius-sm);
+  border: none;
   cursor: pointer;
   line-height: 1;
-  transition: color var(--duration-fast) ease, border-color var(--duration-fast) ease;
+  transition: color var(--duration-fast) ease;
 }
 
 .title-expand:hover {
   color: hsl(var(--foreground));
-  border-color: hsl(var(--border-strong));
 }
 
 .title-expand:focus-visible {
@@ -1107,15 +1113,6 @@ body {
   letter-spacing: var(--tracking-snug);
   text-wrap: balance;
   color: hsl(var(--foreground));
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  text-decoration-thickness: 1px;
-  text-decoration-color: hsl(var(--rule));
-  transition: text-decoration-color var(--duration-base) var(--ease-out);
-}
-
-.finding:hover .finding-title {
-  text-decoration-color: hsl(var(--foreground));
 }
 
 /* Signals "there's a full post to read" rather than "expand in place" —
@@ -1753,7 +1750,6 @@ body {
   .title-expand,
   .show-more-btn,
   .state-action,
-  .finding-title,
   .finding-arrow,
   .post-back,
   .flip-card-front,
