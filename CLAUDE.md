@@ -910,6 +910,12 @@ visibly disagrees with the post's own text once clicked.
   exception covers — personal, experience-informed, not required to cite back
   to the dataset the way the data section does. It comes last, after all of
   the data section; the build rejects a post that interleaves the two.
+- A post's `title` never contains the word "Posting" or "Postings" (Joe's
+  call: it reads as generic and uninteresting). Name the pattern directly,
+  for example "Candidates are expected to already work with AI", not
+  "Postings expect candidates to already work with AI". This applies to
+  titles only; a `summary` may still say "postings". Drafts written before
+  this rule need retitling before they are published.
 - `title` and `summary` follow the data section's rules. `summary` is a
   required, hand-written front-matter field: one sentence, under 200
   characters (the build enforces the length), written for someone who
