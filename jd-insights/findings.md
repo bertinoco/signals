@@ -1988,6 +1988,22 @@ any single conversation. One instance; note it, do not create a key.
 as its own stated design responsibility, separate from conversational
 design.*
 
+**Agency-to-client enablement, distinct from internal team enablement — one
+instance.** Invise's Content Strategist states: "Build each client's brand
+voice into connected AI systems in Claude, using skills, projects and
+connectors to tools like HubSpot, so content stays on-brand across every
+channel, and help clients set up the same way of working in-house." This
+trains a client's own organization to replicate the agency's AI-content-
+governance practice internally — a different shape from every existing
+`enablement` holder, all of which scale internal teammates'/teams' work,
+never an external client's. The cluster assignment on this entry is grounded
+on a separate line ("the methods you build become how Invise delivers
+content," Invise's own internal practice), not on this client-training line.
+One instance; note it, do not create a key. *Trigger to revisit: a second
+posting (ideally at a different agency) naming client-organization
+training/enablement as its own stated responsibility, distinct from scaling
+the poster's own internal team.*
+
 ---
 
 # What this data cannot support

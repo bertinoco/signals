@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **107 of 108** entries carry one.
+Every stored quote, verbatim from the posting. **108 of 109** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -336,6 +336,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > You will play a pivotal role in designing, training and evaluating conversational AI agents for our customers.
 
 `intuit-staff-conversation-designer-ai-design-technologist` · added 2026-10-23
+
+### Invise — Content Strategist
+
+> You're the guardian of each client's brand voice.
+
+`invise-content-strategist` · added 2026-12-07
 
 ### JPMorgan Chase — Content Design, Vice President
 
