@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-12-05",
-    "totalEntries": 108
+    "lastUpdated": "2026-12-07",
+    "totalEntries": 109
   },
   "entries": [
     {
@@ -3195,6 +3195,31 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-05",
       "quote": "Define conversation flows, dialogue strategies, scripts, prompts, interaction patterns and conversational states."
+    },
+    {
+      "id": "invise-content-strategist",
+      "company": "Invise",
+      "title": "Content Strategist",
+      "domain": "Agency",
+      "engagement": "Not specified",
+      "location": "Stockholm",
+      "remote": true,
+      "coreFrame": "Leads content strategy and production for B2B clients, turning interviews with subject matter experts, reports, and transcripts into website content, ads copy, social posts, long-form articles, emails, newsletters, and slide decks. Quality-assures AI-assisted production, owning the final call on relevance, credibility, and brand voice. Builds each client's brand voice into connected AI systems in Claude, using skills, projects, and connectors to tools like HubSpot so content stays on-brand across channels, and helps clients set up the same way of working in-house. Creates content aimed at earning citations in AI search engines (Google AI Overviews, Gemini, ChatGPT, and Perplexity), working with the company's own AEO tool, and publishes content in client CMS platforms.",
+      "clusters": [
+        "content-systems-design",
+        "ai-tooling",
+        "ai-content-governance",
+        "enablement"
+      ],
+      "signals": [
+        "geo-seo",
+        "governance-as-value-prop",
+        "ai-native-expectation",
+        "content-marketing-adjacent"
+      ],
+      "sourceUrl": null,
+      "dateAdded": "2026-12-07",
+      "quote": "You're the guardian of each client's brand voice, and you know it well enough to build it into prompts, workflows and systems that scale content across channels."
     }
   ],
   "clusters": {

@@ -3,43 +3,43 @@
 
 # Stats
 
-Dataset state: **108 entries**, `meta.lastUpdated` 2026-12-05. Generated 2026-12-05.
+Dataset state: **109 entries**, `meta.lastUpdated` 2026-12-07. Generated 2026-12-07.
 
 Every figure here is counted from `docs/data/jobs.json`. If you quote one in something published, quote the entry count with it — these move.
 
 ## Headline
 
-- **108** entries across **96** companies and **16** domains
-- Date range: 2026-05-24 to 2026-12-05
+- **109** entries across **97** companies and **16** domains
+- Date range: 2026-05-24 to 2026-12-07
 
 ## Responsibility clusters
 
 | | Entries | Share |
 |---|---:|---:|
-| Content systems design | 97 | 90% |
-| Enablement & team upskilling | 81 | 75% |
-| AI tooling & automation | 76 | 70% |
-| AI-generated content governance | 50 | 46% |
+| Content systems design | 98 | 90% |
+| Enablement & team upskilling | 82 | 75% |
+| AI tooling & automation | 77 | 71% |
+| AI-generated content governance | 51 | 47% |
 | Terminology & language governance | 40 | 37% |
 | Taxonomy & information architecture | 37 | 34% |
-| Localization & internationalization | 19 | 18% |
-| Technical writing & documentation | 19 | 18% |
+| Localization & internationalization | 19 | 17% |
+| Technical writing & documentation | 19 | 17% |
 
 ## Skill signals
 
 | | Entries | Share |
 |---|---:|---:|
-| AI fluency expected | 76 | 70% |
-| Governance emphasized | 44 | 41% |
+| AI fluency expected | 77 | 71% |
+| Governance emphasized | 45 | 41% |
 | Central standards function | 39 | 36% |
 | Model behavior design | 38 | 35% |
 | Enabler, not bottleneck | 37 | 34% |
-| Content systems for marketers | 15 | 14% |
+| Content systems for marketers | 16 | 15% |
 | Evaluation infrastructure | 14 | 13% |
 | Language as infrastructure | 13 | 12% |
 | Structured for agent retrieval | 11 | 10% |
 | Human in the loop | 11 | 10% |
-| GEO & SEO | 9 | 8% |
+| GEO & SEO | 10 | 9% |
 | Accessibility as structural constraint | 9 | 8% |
 | Structured data | 7 | 6% |
 | Content work under new titles | 6 | 6% |
@@ -49,7 +49,7 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 ## Compensation
 
-- Stated in **69 of 108** entries (57 USD, 6 CAD, 4 GBP, 2 EUR)
+- Stated in **69 of 109** entries (57 USD, 6 CAD, 4 GBP, 2 EUR)
 - Full spread: **$62,120** to **$710,000**
 - USD medians: **$144,000** low, **$190,000** high
 - `covers`: 41 base, 26 unstated, 2 total
@@ -80,23 +80,23 @@ Read the n column before quoting any of these. A median over fewer than roughly 
 
 ## Title vocabulary
 
-Words appearing in 3 or more of the 108 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
+Words appearing in 3 or more of the 109 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
 
 | Word | Titles | Share |
 |---|---:|---:|
-| Content | 72 | 67% |
+| Content | 73 | 67% |
 | Designer | 51 | 47% |
 | Senior | 29 | 27% |
 | UX | 23 | 21% |
 | AI | 22 | 20% |
-| Staff | 19 | 18% |
+| Staff | 19 | 17% |
 | Writer | 14 | 13% |
 | Design | 13 | 12% |
 | Systems | 12 | 11% |
 | Engineer | 11 | 10% |
 | Lead | 10 | 9% |
+| Strategist | 9 | 8% |
 | Architect | 8 | 7% |
-| Strategist | 8 | 7% |
 | Conversation | 8 | 7% |
 | Product | 7 | 6% |
 | Conversational | 7 | 6% |
@@ -118,7 +118,7 @@ Words appearing in 3 or more of the 108 stored titles. Counted from `title`, whi
 | Big Tech | 16 | Alibaba, Amazon, Anthropic, Apple, DeepMind, Google, LinkedIn, Meta, OpenAI, Perplexity |
 | Healthcare | 10 | Atria, Evinova, Felix, Function Health, Maven Clinic, Natural Cycles, Roche, Teladoc Health, UnitedHealth Group, Virta Health |
 | E-commerce | 9 | Airbnb, Coupang, Deliveroo, Etsy, HelloFresh, The Ride Platform, Vinted, Wellhub |
-| Agency | 5 | Accenture, Huge, Intercept, Phase2, WPP Enterprise Solutions |
+| Agency | 6 | Accenture, Huge, Intercept, Invise, Phase2, WPP Enterprise Solutions |
 | Media | 5 | Netflix, Spotify, Wrtn Technologies |
 | Retail | 2 | Adidas, Gap Inc. |
 | Legal | 2 | Harvey, Legora |
@@ -132,7 +132,7 @@ Words appearing in 3 or more of the 108 stored titles. Counted from `title`, whi
 
 ## Stated org placement
 
-Recorded in `jd-source` front matter. **83 of 108** postings say where the role sits; the rest do not, which is itself a fact about the posting.
+Recorded in `jd-source` front matter. **84 of 109** postings say where the role sits; the rest do not, which is itself a fact about the posting.
 
 | Company | Placement as stated |
 |---|---|
@@ -177,6 +177,7 @@ Recorded in `jd-source` front matter. **83 of 108** postings say where the role 
 | Insurify | Not stated as a department; partners with the Editor in Chief and editorial leadership |
 | Intercept | Content department |
 | Intuit | QuickBooks Digital Experiences team, within Design & User Experience |
+| Invise | Team: Growth Engine |
 | JPMorgan Chase | Business Unit: Consumer & Community Banking; Job Category: User Experience Design |
 | Legora | Product / Product Design |
 | LinkedIn | Department: GBO; Knowledge Management Solutions (KMS) team |
@@ -222,7 +223,7 @@ Recorded in `jd-source` front matter. **83 of 108** postings say where the role 
 
 ## Stated posting dates
 
-**15 of 108** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
+**15 of 109** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
 
 | Company | Posted | Added |
 |---|---|---|
