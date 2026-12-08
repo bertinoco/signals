@@ -897,3 +897,22 @@ Most postings that split writing from systems-building (Sanna among them)
 state the split as a description of the work; this one turns it into a
 filter aimed back at the reader. One instance of each device — nothing yet
 to compare either against.
+
+## Responsibilities weighted as explicit percentages
+
+**PayPal**'s Content Manager: AI-Powered Documentation breaks its "What
+You'll Do" section into three named buckets, each labeled with a percentage
+of the role: "Leadership & Strategy (25%)," "AI Workflow Design &
+Optimization (45%)," and "Team Management & Operations (30%)." No other
+posting in the corpus assigns its stated responsibilities a numeric weight
+this way — the usual device, where one appears at all, is ordering
+(leading with a responsibility to signal its weight) or a sentence like "the
+majority of your time," not an explicit number attached to each bucket.
+
+Worth noticing because the number did real work in this entry's own
+eligibility audit: on a literal read, the two people/operations-labeled
+buckets sum to 55% against 45% for the AI-workflow bucket, which is the same
+shape (stated majority in management/ops) that excluded DeepMind's Senior
+Manager, UX Content Design posting under required criterion 3 — see that
+entry's `excludedReason` and this entry's own `captureNote`. One instance;
+nothing yet to compare it against.

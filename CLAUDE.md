@@ -433,6 +433,12 @@ parentheses — added to `formatTitle` in `docs/js/scripts.js` and mirrored in
 `scripts/build-home.py`. Causa Prima's Content Engineer entry is the first
 to use this separator.
 
+A colon followed by whitespace does the same job too: `Content Manager:
+AI-Powered Documentation` renders as `Content Manager, AI-Powered
+Documentation`. Also needed a code change, added alongside the parenthetical
+rule in both `formatTitle` and `scripts/build-home.py`. PayPal's Content
+Manager entry is the first to use this separator.
+
 **What does not**
 
 - A forward slash joins two titles naming one role — Zoom's
