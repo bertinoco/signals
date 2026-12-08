@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **108 of 109** entries carry one.
+Every stored quote, verbatim from the posting. **109 of 110** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -339,7 +339,7 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 
 ### Invise — Content Strategist
 
-> You're the guardian of each client's brand voice.
+> You're the guardian of each client's brand voice, and you know it well enough to build it into prompts, workflows and systems that scale content across channels.
 
 `invise-content-strategist` · added 2026-12-07
 
@@ -426,6 +426,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Contribute to product language infrastructure, including glossaries, pattern libraries, review pathways, evaluation rubrics, prompt libraries, and quality guidance.
 
 `openai-content-designer` · added 2026-05-24
+
+### PayPal — Content Manager: AI-Powered Documentation
+
+> Define the human-in-the-loop process: what gets auto-published, what needs team review, what needs your approval.
+
+`paypal-content-manager-ai-powered-documentation` · added 2026-12-08
 
 ### Perplexity — Content Designer
 

@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-12-07",
-    "totalEntries": 109
+    "lastUpdated": "2026-12-08",
+    "totalEntries": 110
   },
   "entries": [
     {
@@ -3220,6 +3220,38 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-07",
       "quote": "You're the guardian of each client's brand voice, and you know it well enough to build it into prompts, workflows and systems that scale content across channels."
+    },
+    {
+      "id": "paypal-content-manager-ai-powered-documentation",
+      "company": "PayPal",
+      "title": "Content Manager: AI-Powered Documentation",
+      "domain": "Finance",
+      "engagement": "Full time",
+      "location": "San Jose, California",
+      "remote": null,
+      "coreFrame": "Leads a small team of content creators/writers producing technical documentation through a workflow that is fully AI-augmented: LLMs generate first drafts, variations, and formatting, and the team reviews and edits before publication. The role personally designs and builds the AI-powered workflow the team operates through — LLM orchestration, prompt engineering, and validation pipelines — and maintains and optimizes it over time. It defines the human-in-the-loop process, specifying what gets auto-published, what needs team review, and what needs the role's own approval, and sets content standards (voice, depth, technical accuracy) while making final publication decisions. The role also builds feedback loops so the system learns from team edits, and continuously experiments with new LLM approaches and prompts to improve quality and reduce effort.",
+      "clusters": [
+        "content-systems-design",
+        "ai-tooling",
+        "ai-content-governance"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "human-in-the-loop",
+        "ai-native-expectation",
+        "central-standards-function"
+      ],
+      "compRange": {
+        "min": 116500,
+        "max": 173250,
+        "currency": "USD",
+        "covers": "base",
+        "scope": "San Jose, California",
+        "extras": null
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-08",
+      "quote": "Define the human-in-the-loop process: what gets auto-published, what needs team review, what needs your approval."
     }
   ],
   "clusters": {

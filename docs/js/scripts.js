@@ -351,7 +351,8 @@ function formatDate(iso) {
 function formatTitle(title) {
   return title
     .replace(/\s+[-—–|]\s+/g, ', ')
-    .replace(/\s*\(([^()]+)\)\s*$/, ', $1');
+    .replace(/\s*\(([^()]+)\)\s*$/, ', $1')
+    .replace(/:\s+/, ', ');
 }
 
 function renderTitles(data) {
