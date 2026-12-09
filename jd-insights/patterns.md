@@ -916,3 +916,20 @@ shape (stated majority in management/ops) that excluded DeepMind's Senior
 Manager, UX Content Design posting under required criterion 3 — see that
 entry's `excludedReason` and this entry's own `captureNote`. One instance;
 nothing yet to compare it against.
+
+## A comp-tier table that contradicts the posting's own eligibility rule
+
+**Twilio**'s Staff Content Designer states, in its Location section, that the
+role "is not eligible to be hired in California (within the San Francisco Bay
+area), New York (within the New York City area), New Jersey (within the New
+York City area), or Washington State (within the Seattle area)." Its
+Compensation section then defines "Tier 1" pay for exactly those same four
+excluded areas, and separately bands Maryland two different ways across the
+table — once in the Tier 3 list ("Maryland (outside of the DC area)") and
+once, unqualified, in the Tier 2 list ("Washington D.C. area, Maryland"). The
+shape reads as a standard multi-tier comp-band template carried over without
+being reconciled against this posting's own remote-exclusion requirement —
+the kind of reused boilerplate that doesn't get fully adapted to the specific
+req it's attached to. No `compRange` was recorded for this entry as a result;
+see the archive's `captureNote` for the full reasoning. One instance;
+nothing yet to compare it against.
