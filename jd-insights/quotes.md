@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **109 of 110** entries carry one.
+Every stored quote, verbatim from the posting. **110 of 111** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -570,6 +570,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > Design and own the taxonomy that organizes Trustly's knowledge base end to end, defining what counts as the source of truth for each domain.
 
 `trustly-adoption-knowledge-manager` · added 2026-09-21
+
+### Twilio — Staff Content Designer
+
+> Experience developing, using, and maintaining AI tools that help teams create and manage content more efficiently.
+
+`twilio-staff-content-designer` · added 2026-12-09
 
 ### UBS — Senior Conversation Designer - Experience Design Center of Excellence
 

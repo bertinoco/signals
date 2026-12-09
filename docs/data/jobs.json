@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-12-08",
-    "totalEntries": 110
+    "lastUpdated": "2026-12-09",
+    "totalEntries": 111
   },
   "entries": [
     {
@@ -3252,6 +3252,27 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-08",
       "quote": "Define the human-in-the-loop process: what gets auto-published, what needs team review, what needs your approval."
+    },
+    {
+      "id": "twilio-staff-content-designer",
+      "company": "Twilio",
+      "title": "Staff Content Designer",
+      "domain": "SaaS",
+      "engagement": "Not specified",
+      "location": "Remote (US), excluding San Francisco Bay Area, New York City area, and Seattle area",
+      "remote": true,
+      "coreFrame": "The role drives strategic content initiatives across a broad, cross-platform product area, covering both the API and UI layers of Twilio's platform, and designing from the API layer up so foundational backend concepts and data models translate into coherent workflows. It works in partnership with product design, product management, product marketing, and engineering to shape mental models, flows, and information architecture, and leads and collaborates on highly complex cross-functional projects to maintain a cohesive content experience across the platform, including guiding discussions to resolve dependencies. The role uses research and existing data to guide decisions and improve content performance, and contributes to teamwide content design systems, critiques, and craft evolution intended to scale impact across the organization. It also coaches partners — product designers, product managers, and engineers — on applying content design principles to their own work.",
+      "clusters": [
+        "content-systems-design",
+        "ai-tooling",
+        "enablement"
+      ],
+      "signals": [
+        "ai-native-expectation"
+      ],
+      "sourceUrl": null,
+      "dateAdded": "2026-12-09",
+      "quote": "Experience developing, using, and maintaining AI tools that help teams create and manage content more efficiently."
     }
   ],
   "clusters": {
