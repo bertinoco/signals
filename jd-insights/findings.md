@@ -2004,6 +2004,34 @@ posting (ideally at a different agency) naming client-organization
 training/enablement as its own stated responsibility, distinct from scaling
 the poster's own internal team.*
 
+**An IC role built specifically to supply other internal teams' AI drafting,
+with an explicit non-writing disclaimer — one instance.** Booksy's Senior
+Content Infrastructure Designer states: "That means turning our style guide,
+tone of voice and writing principles into AI skills and agents that product,
+lifecycle, support and marketing teams can draft with," and, load-bearing
+for the shape: "You'll work with the Content Design team, product designers
+and product managers, and you won't write product copy yourself." The role
+builds the prompt library and agentic workflows; four other named
+functions — product, lifecycle, support, marketing — are the ones who draft
+with them.
+
+The closest existing instance is Taxfix's Content Engineer, which carries
+the same "someone else does the writing" disclaimer ("you won't be writing
+blog posts or landing pages. We have an excellent agency partner handling
+content production"), but differently shaped on both ends of the
+comparison: Taxfix's "other writer" is an external agency, not internal
+teams across multiple named functions, and Taxfix's own stated work skews
+SEO and structured-data automation (schema markup, translation pipelines,
+CRO/ASO experiments), not cross-functional internal AI tooling built so
+other teams can draft. Booksy is the first instance of the disclaimer paired
+with infrastructure built for multiple internal teams' own drafting, rather
+than for an external partner or for the posting's own content team.
+
+One instance; note it, do not create a key. *Trigger to revisit: a second
+posting describing the same shape — AI tooling built specifically for other
+internal writers or teams across multiple named functions, paired with an
+explicit disclaimer that the role itself does not do the writing.*
+
 ---
 
 # What this data cannot support

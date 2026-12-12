@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-12-09",
-    "totalEntries": 111
+    "lastUpdated": "2026-12-12",
+    "totalEntries": 112
   },
   "entries": [
     {
@@ -3273,6 +3273,29 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-09",
       "quote": "Experience developing, using, and maintaining AI tools that help teams create and manage content more efficiently."
+    },
+    {
+      "id": "booksy-senior-content-infrastructure-designer",
+      "company": "Booksy",
+      "title": "Senior Content Infrastructure Designer",
+      "domain": "E-commerce",
+      "engagement": "Full-time",
+      "location": "Remote (Poland / United Kingdom)",
+      "remote": true,
+      "coreFrame": "The role designs and builds the content system every writer at Booksy draws from, working with the Content Design team, and builds and maintains AI-assisted writing tools, including a shared library of prompts and agentic workflows, that turn the style guide, tone of voice and writing principles into AI skills and agents that product, lifecycle, support and marketing teams can draft with. It works with product designers and product managers, and the posting states the role will not write product copy itself. The role tests the system before release, updates it from writers' feedback, and coaches writers so they use and trust it. It agrees content principles that hold across features and teams, and works with the localisation team so they hold across languages. It also measures content quality, edit rates on AI drafts, and time to first draft, and acts on what it finds.",
+      "clusters": [
+        "content-systems-design",
+        "ai-tooling",
+        "enablement"
+      ],
+      "signals": [
+        "model-behavior-design",
+        "language-infrastructure",
+        "ai-native-expectation"
+      ],
+      "sourceUrl": null,
+      "dateAdded": "2026-12-12",
+      "quote": "That means turning our style guide, tone of voice and writing principles into AI skills and agents that product, lifecycle, support and marketing teams can draft with."
     }
   ],
   "clusters": {
