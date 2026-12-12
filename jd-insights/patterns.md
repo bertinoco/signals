@@ -12,7 +12,7 @@ Every claim here should name the companies it came from, so a reader can go to
 
 ## Roles defined by what they are not
 
-Eight postings define scope by exclusion, and the more senior the role, the
+Ten postings define scope by exclusion, and the more senior the role, the
 more formal the device gets.
 
 **Adobe** goes furthest, with a headed section:
@@ -84,6 +84,14 @@ pages. We have an excellent agency partner handling content production across
 DE, UK, and ES." Closest in form to Sanna's one-liner, but Taxfix names the
 reason the exclusion holds (an agency owns production) rather than leaving the
 boundary unexplained.
+
+**Booksy**'s Senior Content Infrastructure Designer is the tenth instance, and
+the first to fold the exclusion into a sentence about who the role works with
+rather than front it as its own declarative sentence: "You'll work with the
+Content Design team, product designers and product managers, and you won't
+write product copy yourself." Unlike Taxfix, no reason is named for the
+exclusion — closest in form to Sanna's and Wealthsimple's unexplained
+one-liners — but embedded as a clause rather than standing alone.
 
 ## A posting that disclaims its own title
 

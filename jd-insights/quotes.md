@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **110 of 111** entries carry one.
+Every stored quote, verbatim from the posting. **111 of 112** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -108,6 +108,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > From AI-driven creative ads and ad-hoc campaigns to subscription management with legal nuances, the topics you own require experience with LLMs and attention to detail.
 
 `booking-ux-writer-growth-marketing` · added 2026-09-02
+
+### Booksy — Senior Content Infrastructure Designer
+
+> That means turning our style guide, tone of voice and writing principles into AI skills and agents that product, lifecycle, support and marketing teams can draft with.
+
+`booksy-senior-content-infrastructure-designer` · added 2026-12-12
 
 ### Capital One — Senior Manager Content Designer (Individual Contributor)
 

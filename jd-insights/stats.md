@@ -3,23 +3,23 @@
 
 # Stats
 
-Dataset state: **111 entries**, `meta.lastUpdated` 2026-12-09. Generated 2026-12-09.
+Dataset state: **112 entries**, `meta.lastUpdated` 2026-12-12. Generated 2026-12-12.
 
 Every figure here is counted from `docs/data/jobs.json`. If you quote one in something published, quote the entry count with it — these move.
 
 ## Headline
 
-- **111** entries across **99** companies and **16** domains
-- Date range: 2026-05-24 to 2026-12-09
+- **112** entries across **100** companies and **16** domains
+- Date range: 2026-05-24 to 2026-12-12
 
 ## Responsibility clusters
 
 | | Entries | Share |
 |---|---:|---:|
-| Content systems design | 100 | 90% |
-| Enablement & team upskilling | 83 | 75% |
-| AI tooling & automation | 79 | 71% |
-| AI-generated content governance | 52 | 47% |
+| Content systems design | 101 | 90% |
+| Enablement & team upskilling | 84 | 75% |
+| AI tooling & automation | 80 | 71% |
+| AI-generated content governance | 52 | 46% |
 | Terminology & language governance | 40 | 36% |
 | Taxonomy & information architecture | 37 | 33% |
 | Localization & internationalization | 19 | 17% |
@@ -29,14 +29,14 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 | | Entries | Share |
 |---|---:|---:|
-| AI fluency expected | 79 | 71% |
-| Governance emphasized | 45 | 41% |
+| AI fluency expected | 80 | 71% |
+| Governance emphasized | 45 | 40% |
 | Central standards function | 40 | 36% |
-| Model behavior design | 39 | 35% |
+| Model behavior design | 40 | 36% |
 | Enabler, not bottleneck | 37 | 33% |
 | Content systems for marketers | 16 | 14% |
-| Evaluation infrastructure | 14 | 13% |
-| Language as infrastructure | 13 | 12% |
+| Language as infrastructure | 14 | 12% |
+| Evaluation infrastructure | 14 | 12% |
 | Human in the loop | 12 | 11% |
 | Structured for agent retrieval | 11 | 10% |
 | GEO & SEO | 10 | 9% |
@@ -49,7 +49,7 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 ## Compensation
 
-- Stated in **70 of 111** entries (58 USD, 6 CAD, 4 GBP, 2 EUR)
+- Stated in **70 of 112** entries (58 USD, 6 CAD, 4 GBP, 2 EUR)
 - Full spread: **$62,120** to **$710,000**
 - USD medians: **$144,000** low, **$190,000** high
 - `covers`: 42 base, 26 unstated, 2 total
@@ -80,17 +80,17 @@ Read the n column before quoting any of these. A median over fewer than roughly 
 
 ## Title vocabulary
 
-Words appearing in 3 or more of the 111 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
+Words appearing in 3 or more of the 112 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
 
 | Word | Titles | Share |
 |---|---:|---:|
-| Content | 75 | 68% |
-| Designer | 52 | 47% |
-| Senior | 29 | 26% |
+| Content | 76 | 68% |
+| Designer | 53 | 47% |
+| Senior | 30 | 27% |
 | UX | 23 | 21% |
 | AI | 23 | 21% |
 | Staff | 20 | 18% |
-| Writer | 14 | 13% |
+| Writer | 14 | 12% |
 | Design | 13 | 12% |
 | Systems | 12 | 11% |
 | Engineer | 11 | 10% |
@@ -102,7 +102,7 @@ Words appearing in 3 or more of the 111 stored titles. Counted from `title`, whi
 | Conversational | 7 | 6% |
 | Manager | 6 | 5% |
 | Experience | 6 | 5% |
-| Principal | 5 | 5% |
+| Principal | 5 | 4% |
 | Language | 4 | 4% |
 | Knowledge | 3 | 3% |
 | Specialist | 3 | 3% |
@@ -117,8 +117,8 @@ Words appearing in 3 or more of the 111 stored titles. Counted from `title`, whi
 | Finance | 27 | Ally Financial, American Express, Bank of America, Capital One, Causa Prima, Chime, Citizens, Cleo, Ethos, Insurify, Intuit, JPMorgan Chase, Nedbank, PayPal, Robinhood, Rocket, Sanna, Sequence, Taxfix, Trustly, UBS, Wealthsimple, Wise, ZEN.COM, iCapital |
 | SaaS | 27 | Adobe, Autodesk, Bolt.new, CoLab, Deepgram, Docebo, Engrain, Figma, Fin, Genesys, Glean, Global Relay, HoneyBook, Notion, Personio, Render, Salesforce, Slang AI, Smartly, Soda, Splunk, Twilio, UKG, Wix, Zoom, n8n |
 | Big Tech | 16 | Alibaba, Amazon, Anthropic, Apple, DeepMind, Google, LinkedIn, Meta, OpenAI, Perplexity |
+| E-commerce | 10 | Airbnb, Booksy, Coupang, Deliveroo, Etsy, HelloFresh, The Ride Platform, Vinted, Wellhub |
 | Healthcare | 10 | Atria, Evinova, Felix, Function Health, Maven Clinic, Natural Cycles, Roche, Teladoc Health, UnitedHealth Group, Virta Health |
-| E-commerce | 9 | Airbnb, Coupang, Deliveroo, Etsy, HelloFresh, The Ride Platform, Vinted, Wellhub |
 | Agency | 6 | Accenture, Huge, Intercept, Invise, Phase2, WPP Enterprise Solutions |
 | Media | 5 | Netflix, Spotify, Wrtn Technologies |
 | Retail | 2 | Adidas, Gap Inc. |
@@ -133,7 +133,7 @@ Words appearing in 3 or more of the 111 stored titles. Counted from `title`, whi
 
 ## Stated org placement
 
-Recorded in `jd-source` front matter. **85 of 111** postings say where the role sits; the rest do not, which is itself a fact about the posting.
+Recorded in `jd-source` front matter. **86 of 112** postings say where the role sits; the rest do not, which is itself a fact about the posting.
 
 | Company | Placement as stated |
 |---|---|
@@ -150,6 +150,7 @@ Recorded in `jd-source` front matter. **85 of 111** postings say where the role 
 | Autodesk | Department: Experience Design Architect; Experience Foundations team for AEC (Architecture, Engineering, and Construction); reports to a Senior Manager of Content Strategy |
 | Bank of America | Bank of America Experience Design (XD) team, supporting Digital Consumer Investing and Workplace Benefits |
 | Booking.com | UX Writing and Content Design organisation, within the Marketing department |
+| Booksy | Department: Product Engineering |
 | Capital One | Category: Design |
 | Causa Prima | Department: GTM; reports to the founding marketing and brand lead |
 | Chime | Not stated as a department; framed within Chime's member support organization |
@@ -225,7 +226,7 @@ Recorded in `jd-source` front matter. **85 of 111** postings say where the role 
 
 ## Stated posting dates
 
-**15 of 111** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
+**15 of 112** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
 
 | Company | Posted | Added |
 |---|---|---|
