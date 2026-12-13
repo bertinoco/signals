@@ -156,18 +156,24 @@ Commerce` rendered. A separator matching neither rule is the user's call, not
 something to settle by widening the rule.
 
 **Step 6 — Archive the source text and update metadata after writing**
-After writing the entry to `jobs.json`, always complete all eight of the
+After writing the entry to `jobs.json`, always complete both of the
 following in the same pass:
 - write the raw JD text to `jd-source/{id}.md`, following the file format in `jd-source/README.md`
-- `meta.totalEntries` in `jobs.json`
-- `meta.lastUpdated` in `jobs.json`
-- `<lastmod>` in `docs/sitemap.xml`
-- the entry count and date in the "What this dataset tracks" section of `docs/llms.txt`
-- the citation date in the "How to cite this work" section of `docs/llms.txt`
-- run `python3 jd-insights/refresh.py`, which regenerates `jd-insights/stats.md` and `jd-insights/quotes.md`
-- run `python3 scripts/build-home.py`, which rewrites the home page's cards, roles list, role count, and "Last updated" dates in `docs/index.html` from `jobs.json` — so the dataset is in the page for crawlers that don't run JavaScript. Run it after `meta.lastUpdated` is set, since it reads it.
+- run `python3 scripts/update-dataset.py`
 
-All eight must stay in sync. Never write an entry without completing this step.
+`update-dataset.py` sets every value that restates `jobs.json` elsewhere:
+`meta.totalEntries` and `meta.lastUpdated` (today, or `--date YYYY-MM-DD`) in
+`jobs.json`, the home page's `<lastmod>` in `docs/sitemap.xml`, and the entry
+count and both dates in `docs/llms.txt`. It then runs `jd-insights/refresh.py`
+(`stats.md`, `quotes.md`), `scripts/build-home.py` (the home page's cards,
+roles list, role count, and "Last updated" dates, written into
+`docs/index.html` for crawlers that don't run JavaScript),
+`scripts/build-findings.py`, and `scripts/check-jobs-json.py`, and stops at
+the first failure. Don't edit those values by hand. CI runs
+`update-dataset.py --check` and fails if any of them disagree with
+`jobs.json`.
+
+Never write an entry without completing this step.
 The same applies when an entry is removed, not only when one is added.
 
 Then check, but only update if the entry warrants it:
@@ -534,10 +540,18 @@ Read `index.html` for the current numbers. They are not reproduced here,
 because a version written into this file goes stale the next time an asset
 changes and then reads as the value to restore.
 
-Browsers cache those files against that string. A change to `scripts.js`,
-`menu.js`, or `styles.css` that does not bump the matching `?v=` number
-ships to nobody — visitors keep running the previously cached version, and
-the deployed site silently disagrees with the repo.
+`docs/_headers` tells browsers to cache everything under `/css/` and `/js/`
+for a year without rechecking, so they cache those files against that
+string. A change to `scripts.js`, `menu.js`, or `styles.css` that does not
+bump the matching `?v=` number ships to nobody who has visited before —
+they keep running the previously cached version, and the deployed site
+silently disagrees with the repo. Never load a file from `/css/` or `/js/`
+without a `?v=`.
+
+Images have no version string, so `_headers` caches them for one week. A
+replaced image can take that long to reach returning visitors; give it a
+new filename to ship it at once. Pages and the data files keep Netlify's
+default, which rechecks on every view.
 
 Bump the version in the same commit as the change. Never bump one asset's
 version to publish a change to another; they are cached independently.

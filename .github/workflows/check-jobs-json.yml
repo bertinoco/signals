@@ -8,12 +8,18 @@ on:
       - 'docs/index.html'
       - 'docs/js/scripts.js'
       - 'scripts/build-home.py'
+      - 'scripts/update-dataset.py'
+      - 'docs/sitemap.xml'
+      - 'docs/llms.txt'
   pull_request:
     paths:
       - 'docs/data/jobs.json'
       - 'docs/index.html'
       - 'docs/js/scripts.js'
       - 'scripts/build-home.py'
+      - 'scripts/update-dataset.py'
+      - 'docs/sitemap.xml'
+      - 'docs/llms.txt'
 
 # These checks only read the repository.
 permissions:
@@ -28,3 +34,5 @@ jobs:
         run: python3 scripts/check-jobs-json.py
       - name: Verify index.html's pre-rendered home sections match jobs.json
         run: python3 scripts/build-home.py --check
+      - name: Verify sitemap.xml and llms.txt restate jobs.json's count and date
+        run: python3 scripts/update-dataset.py --check
