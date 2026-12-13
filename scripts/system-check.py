@@ -50,6 +50,7 @@ def check_commands():
         ("Findings pages match findings/*.md", [sys.executable, "scripts/build-findings.py", "--check"]),
         ("Home page sections match jobs.json", [sys.executable, "scripts/build-home.py", "--check"]),
         ("jobs.json structure", [sys.executable, "scripts/check-jobs-json.py"]),
+        ("sitemap.xml and llms.txt match jobs.json", [sys.executable, "scripts/update-dataset.py", "--check"]),
         ("Asset cache-bust versions", ["bash", "scripts/check-asset-versions.sh"]),
     ]
     for label, cmd in checks:
