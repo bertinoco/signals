@@ -941,3 +941,25 @@ the kind of reused boilerplate that doesn't get fully adapted to the specific
 req it's attached to. No `compRange` was recorded for this entry as a result;
 see the archive's `captureNote` for the full reasoning. One instance;
 nothing yet to compare it against.
+
+## A specialty name substituted into a fixed leveling template
+
+**Allstate**'s Senior Conversational AI Designer repeats the phrase
+"conversational AI design" roughly 15 times across its responsibilities,
+qualifications, and framing section. Most of those instances modify a verb
+or noun that reads as generic corporate design-role leveling language with
+the specialty name dropped in: "Oversees the conversational AI design
+process across multi-disciplinary teams," "Develops innovative
+conversational AI design solutions and systems to support strategic business
+unit objectives," "Uses conversational AI design experience, innovation and
+judgment to make decisions." The sentence frames read as reusable across
+unrelated design specialties — swap in a different discipline's name and the
+sentence still parses.
+
+None of the posting's text names dialogue- or behavior-specific vocabulary —
+no "script," "prompt," "persona," or "turn-taking" anywhere in the
+responsibilities or qualifications sections. The one voice/chat-specific
+language in the posting is in its named deliverables and tools ("flow
+diagrams and prototypes using industry software like Figma, Mural, Visio,
+Voiceflow, and CX Agent Studio") rather than in the repeated phrase itself.
+One instance; nothing yet to compare it against.

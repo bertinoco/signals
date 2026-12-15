@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **111 of 112** entries carry one.
+Every stored quote, verbatim from the posting. **112 of 113** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -30,6 +30,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > This role isn't just about using AI to generate content — it requires understanding business goals, product UX/UI, brand voice, channel strategy, and B2B industry differences, to judge what content is suited to AI mass-production versus what needs human refinement, and how to safeguard content quality through standards, templates, terminology banks, industry insight, and evaluation mechanisms.
 
 `alibaba-ai-content-strategist` · added 2026-08-15
+
+### Allstate — Senior Conversational AI Designer
+
+> Oversees the conversational AI design process across multi-disciplinary teams, helping educate all UX designers on how to collaborate with other disciplines.
+
+`allstate-senior-conversational-ai-designer` · added 2026-12-15
 
 ### Ally Financial — Content Architect
 

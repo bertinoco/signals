@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-12-12",
-    "totalEntries": 112
+    "lastUpdated": "2026-12-15",
+    "totalEntries": 113
   },
   "entries": [
     {
@@ -3296,6 +3296,32 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-12",
       "quote": "That means turning our style guide, tone of voice and writing principles into AI skills and agents that product, lifecycle, support and marketing teams can draft with."
+    },
+    {
+      "id": "allstate-senior-conversational-ai-designer",
+      "company": "Allstate",
+      "title": "Senior Conversational AI Designer",
+      "domain": "Insurance",
+      "engagement": "Not specified",
+      "location": "United States",
+      "remote": null,
+      "coreFrame": "The role independently designs highly complex voice and chat conversational AI products for virtual assistants serving Allstate customers, consumers, and employees. It develops conversational AI design solutions and systems that support strategic business unit objectives, using human-centered design methods. It oversees the conversational AI design process across multi-disciplinary teams and helps educate UX designers on how to collaborate with other disciplines. It applies human-centered design approaches to frame conversational AI design problems, uncover patterns, and create interactive prototypes for voice and chat experiences, and it coordinates work priorities and timelines, producing deliverables such as flow diagrams and prototypes. The posting states the role does not include supervisory responsibilities, though it may occasionally involve mentoring others on conversation design work.",
+      "clusters": [
+        "content-systems-design",
+        "enablement"
+      ],
+      "signals": [],
+      "compRange": {
+        "min": 98100,
+        "max": 167850,
+        "currency": "USD",
+        "covers": null,
+        "scope": null,
+        "extras": null
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-15",
+      "quote": "Oversees the  conversational AI design process across multi-disciplinary teams, helping educate all UX designers on how to collaborate with other disciplines."
     }
   ],
   "clusters": {
