@@ -3,24 +3,24 @@
 
 # Stats
 
-Dataset state: **112 entries**, `meta.lastUpdated` 2026-12-12. Generated 2026-12-12.
+Dataset state: **113 entries**, `meta.lastUpdated` 2026-12-15. Generated 2026-12-15.
 
 Every figure here is counted from `docs/data/jobs.json`. If you quote one in something published, quote the entry count with it — these move.
 
 ## Headline
 
-- **112** entries across **100** companies and **16** domains
-- Date range: 2026-05-24 to 2026-12-12
+- **113** entries across **101** companies and **17** domains
+- Date range: 2026-05-24 to 2026-12-15
 
 ## Responsibility clusters
 
 | | Entries | Share |
 |---|---:|---:|
-| Content systems design | 101 | 90% |
-| Enablement & team upskilling | 84 | 75% |
+| Content systems design | 102 | 90% |
+| Enablement & team upskilling | 85 | 75% |
 | AI tooling & automation | 80 | 71% |
 | AI-generated content governance | 52 | 46% |
-| Terminology & language governance | 40 | 36% |
+| Terminology & language governance | 40 | 35% |
 | Taxonomy & information architecture | 37 | 33% |
 | Localization & internationalization | 19 | 17% |
 | Technical writing & documentation | 19 | 17% |
@@ -31,8 +31,8 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 |---|---:|---:|
 | AI fluency expected | 80 | 71% |
 | Governance emphasized | 45 | 40% |
-| Central standards function | 40 | 36% |
-| Model behavior design | 40 | 36% |
+| Central standards function | 40 | 35% |
+| Model behavior design | 40 | 35% |
 | Enabler, not bottleneck | 37 | 33% |
 | Content systems for marketers | 16 | 14% |
 | Language as infrastructure | 14 | 12% |
@@ -49,18 +49,18 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 ## Compensation
 
-- Stated in **70 of 112** entries (58 USD, 6 CAD, 4 GBP, 2 EUR)
+- Stated in **71 of 113** entries (59 USD, 6 CAD, 4 GBP, 2 EUR)
 - Full spread: **$62,120** to **$710,000**
 - USD medians: **$144,000** low, **$190,000** high
-- `covers`: 42 base, 26 unstated, 2 total
+- `covers`: 42 base, 27 unstated, 2 total
 
 ## Compensation by signal
 
-USD entries only (58 of 70 stated ranges). Signals carried by at least 3 of them.
+USD entries only (59 of 71 stated ranges). Signals carried by at least 3 of them.
 
 | Signal | n | Median low | Median high | vs. all USD |
 |---|---:|---:|---:|---:|
-| **All USD entries** | 58 | $144,000 | $190,000 | — |
+| **All USD entries** | 59 | $144,000 | $190,000 | — |
 | Language as infrastructure | 8 | $149,650 | $233,000 | +$43,000 |
 | Enabler, not bottleneck | 18 | $146,650 | $232,750 | +$42,750 |
 | Evaluation infrastructure | 10 | $160,000 | $230,000 | +$40,000 |
@@ -80,15 +80,15 @@ Read the n column before quoting any of these. A median over fewer than roughly 
 
 ## Title vocabulary
 
-Words appearing in 3 or more of the 112 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
+Words appearing in 3 or more of the 113 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
 
 | Word | Titles | Share |
 |---|---:|---:|
-| Content | 76 | 68% |
-| Designer | 53 | 47% |
-| Senior | 30 | 27% |
-| UX | 23 | 21% |
-| AI | 23 | 21% |
+| Content | 76 | 67% |
+| Designer | 54 | 48% |
+| Senior | 31 | 27% |
+| AI | 24 | 21% |
+| UX | 23 | 20% |
 | Staff | 20 | 18% |
 | Writer | 14 | 12% |
 | Design | 13 | 12% |
@@ -98,8 +98,8 @@ Words appearing in 3 or more of the 112 stored titles. Counted from `title`, whi
 | Strategist | 9 | 8% |
 | Architect | 8 | 7% |
 | Conversation | 8 | 7% |
+| Conversational | 8 | 7% |
 | Product | 7 | 6% |
-| Conversational | 7 | 6% |
 | Manager | 6 | 5% |
 | Experience | 6 | 5% |
 | Principal | 5 | 4% |
@@ -130,10 +130,11 @@ Words appearing in 3 or more of the 112 stored titles. Counted from `title`, whi
 | Travel | 1 | Booking.com |
 | Consumer Goods | 1 | Red Bull |
 | AdTech | 1 | Ibotta |
+| Insurance | 1 | Allstate |
 
 ## Stated org placement
 
-Recorded in `jd-source` front matter. **86 of 112** postings say where the role sits; the rest do not, which is itself a fact about the posting.
+Recorded in `jd-source` front matter. **87 of 113** postings say where the role sits; the rest do not, which is itself a fact about the posting.
 
 | Company | Placement as stated |
 |---|---|
@@ -141,6 +142,7 @@ Recorded in `jd-source` front matter. **86 of 112** postings say where the role 
 | Adobe | Job associated with 2 categories: Design; Engineering and Product |
 | Airbnb | UX Writing is described as 'a core design discipline at Airbnb'; the role sits on the International team within that discipline, working alongside the London-based team and reporting relationships including the central UX Writing team. |
 | Alibaba | Global Content Strategy & Design team |
+| Allstate | Marketing & Communications |
 | Ally Financial | Career area: Marketing; the role "sits above channels and formats", acting as a connective engine between editorial, UX, data, PR and SEO/GEO teams |
 | Amazon | Amazon's Customer Service (CS) UX (CS-UX) Word and Voice Design team; part of the bigger Customer Service UX Studio |
 | American Express | Design (Job Category), Product (Career Area) |
@@ -226,7 +228,7 @@ Recorded in `jd-source` front matter. **86 of 112** postings say where the role 
 
 ## Stated posting dates
 
-**15 of 112** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
+**16 of 113** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
 
 | Company | Posted | Added |
 |---|---|---|
@@ -245,3 +247,4 @@ Recorded in `jd-source` front matter. **86 of 112** postings say where the role 
 | Bank of America | 2026-09-18 | 2026-09-21 |
 | Gap Inc. | 2026-10-01 | 2026-10-06 |
 | American Express | 2026-10-28 | 2026-10-29 |
+| Allstate | 2026-12-14 | 2026-12-15 |
