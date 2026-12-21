@@ -3,25 +3,25 @@
 
 # Stats
 
-Dataset state: **113 entries**, `meta.lastUpdated` 2026-12-15. Generated 2026-12-15.
+Dataset state: **114 entries**, `meta.lastUpdated` 2026-12-21. Generated 2026-12-21.
 
 Every figure here is counted from `docs/data/jobs.json`. If you quote one in something published, quote the entry count with it — these move.
 
 ## Headline
 
-- **113** entries across **101** companies and **17** domains
-- Date range: 2026-05-24 to 2026-12-15
+- **114** entries across **102** companies and **17** domains
+- Date range: 2026-05-24 to 2026-12-21
 
 ## Responsibility clusters
 
 | | Entries | Share |
 |---|---:|---:|
-| Content systems design | 102 | 90% |
-| Enablement & team upskilling | 85 | 75% |
-| AI tooling & automation | 80 | 71% |
+| Content systems design | 103 | 90% |
+| Enablement & team upskilling | 86 | 75% |
+| AI tooling & automation | 81 | 71% |
 | AI-generated content governance | 52 | 46% |
 | Terminology & language governance | 40 | 35% |
-| Taxonomy & information architecture | 37 | 33% |
+| Taxonomy & information architecture | 37 | 32% |
 | Localization & internationalization | 19 | 17% |
 | Technical writing & documentation | 19 | 17% |
 
@@ -29,13 +29,13 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 | | Entries | Share |
 |---|---:|---:|
-| AI fluency expected | 80 | 71% |
-| Governance emphasized | 45 | 40% |
+| AI fluency expected | 81 | 71% |
+| Governance emphasized | 45 | 39% |
 | Central standards function | 40 | 35% |
 | Model behavior design | 40 | 35% |
-| Enabler, not bottleneck | 37 | 33% |
+| Enabler, not bottleneck | 37 | 32% |
 | Content systems for marketers | 16 | 14% |
-| Language as infrastructure | 14 | 12% |
+| Language as infrastructure | 15 | 13% |
 | Evaluation infrastructure | 14 | 12% |
 | Human in the loop | 12 | 11% |
 | Structured for agent retrieval | 11 | 10% |
@@ -49,51 +49,51 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 ## Compensation
 
-- Stated in **71 of 113** entries (59 USD, 6 CAD, 4 GBP, 2 EUR)
-- Full spread: **$62,120** to **$710,000**
-- USD medians: **$144,000** low, **$190,000** high
-- `covers`: 42 base, 27 unstated, 2 total
+- Stated in **72 of 114** entries (60 USD, 6 CAD, 4 GBP, 2 EUR)
+- Full spread: **$37,200** to **$710,000**
+- USD medians: **$142,000** low, **$189,300** high
+- `covers`: 42 base, 28 unstated, 2 total
 
 ## Compensation by signal
 
-USD entries only (59 of 71 stated ranges). Signals carried by at least 3 of them.
+USD entries only (60 of 72 stated ranges). Signals carried by at least 3 of them.
 
 | Signal | n | Median low | Median high | vs. all USD |
 |---|---:|---:|---:|---:|
-| **All USD entries** | 59 | $144,000 | $190,000 | — |
-| Language as infrastructure | 8 | $149,650 | $233,000 | +$43,000 |
-| Enabler, not bottleneck | 18 | $146,650 | $232,750 | +$42,750 |
-| Evaluation infrastructure | 10 | $160,000 | $230,000 | +$40,000 |
-| Content work under new titles | 4 | $154,100 | $213,350 | +$23,350 |
-| Model behavior design | 23 | $146,500 | $209,000 | +$19,000 |
-| AI fluency expected | 38 | $145,700 | $204,500 | +$14,500 |
-| Central standards function | 24 | $145,700 | $203,000 | +$13,000 |
-| Governance emphasized | 26 | $159,500 | $195,000 | +$5,000 |
-| Accessibility as structural constraint | 6 | $152,550 | $189,300 | −$700 |
-| Human in the loop | 5 | $136,000 | $173,250 | −$16,750 |
-| Content systems for marketers | 8 | $118,750 | $173,000 | −$17,000 |
-| Structured for agent retrieval | 5 | $140,000 | $160,000 | −$30,000 |
-| GEO & SEO | 7 | $110,000 | $157,800 | −$32,200 |
-| Structured data | 6 | $112,500 | $153,900 | −$36,100 |
+| **All USD entries** | 60 | $142,000 | $189,300 | — |
+| Enabler, not bottleneck | 18 | $146,650 | $232,750 | +$43,450 |
+| Evaluation infrastructure | 10 | $160,000 | $230,000 | +$40,700 |
+| Language as infrastructure | 9 | $146,300 | $216,000 | +$26,700 |
+| Content work under new titles | 4 | $154,100 | $213,350 | +$24,050 |
+| Model behavior design | 23 | $146,500 | $209,000 | +$19,700 |
+| Central standards function | 24 | $145,700 | $203,000 | +$13,700 |
+| AI fluency expected | 39 | $145,100 | $200,000 | +$10,700 |
+| Governance emphasized | 26 | $159,500 | $195,000 | +$5,700 |
+| Accessibility as structural constraint | 6 | $152,550 | $189,300 | — |
+| Human in the loop | 5 | $136,000 | $173,250 | −$16,050 |
+| Content systems for marketers | 8 | $118,750 | $173,000 | −$16,300 |
+| Structured for agent retrieval | 5 | $140,000 | $160,000 | −$29,300 |
+| GEO & SEO | 7 | $110,000 | $157,800 | −$31,500 |
+| Structured data | 6 | $112,500 | $153,900 | −$35,400 |
 
 Read the n column before quoting any of these. A median over fewer than roughly eight entries moves substantially when one more lands, so the smaller groups are indicative rather than conclusive.
 
 ## Title vocabulary
 
-Words appearing in 3 or more of the 113 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
+Words appearing in 3 or more of the 114 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
 
 | Word | Titles | Share |
 |---|---:|---:|
-| Content | 76 | 67% |
-| Designer | 54 | 48% |
+| Content | 77 | 68% |
+| Designer | 54 | 47% |
 | Senior | 31 | 27% |
 | AI | 24 | 21% |
 | UX | 23 | 20% |
 | Staff | 20 | 18% |
 | Writer | 14 | 12% |
-| Design | 13 | 12% |
+| Design | 13 | 11% |
+| Engineer | 12 | 11% |
 | Systems | 12 | 11% |
-| Engineer | 11 | 10% |
 | Lead | 10 | 9% |
 | Strategist | 9 | 8% |
 | Architect | 8 | 7% |
@@ -114,8 +114,8 @@ Words appearing in 3 or more of the 113 stored titles. Counted from `title`, whi
 
 | | Entries | Companies |
 |---|---:|---|
+| SaaS | 28 | Adobe, Autodesk, Bolt.new, CoLab, Deepgram, Docebo, Engrain, Figma, Fin, Genesys, Glean, Global Relay, HoneyBook, Notion, Personio, Render, Salesforce, Slang AI, Smartly, Soda, Spekit, Splunk, Twilio, UKG, Wix, Zoom, n8n |
 | Finance | 27 | Ally Financial, American Express, Bank of America, Capital One, Causa Prima, Chime, Citizens, Cleo, Ethos, Insurify, Intuit, JPMorgan Chase, Nedbank, PayPal, Robinhood, Rocket, Sanna, Sequence, Taxfix, Trustly, UBS, Wealthsimple, Wise, ZEN.COM, iCapital |
-| SaaS | 27 | Adobe, Autodesk, Bolt.new, CoLab, Deepgram, Docebo, Engrain, Figma, Fin, Genesys, Glean, Global Relay, HoneyBook, Notion, Personio, Render, Salesforce, Slang AI, Smartly, Soda, Splunk, Twilio, UKG, Wix, Zoom, n8n |
 | Big Tech | 16 | Alibaba, Amazon, Anthropic, Apple, DeepMind, Google, LinkedIn, Meta, OpenAI, Perplexity |
 | E-commerce | 10 | Airbnb, Booksy, Coupang, Deliveroo, Etsy, HelloFresh, The Ride Platform, Vinted, Wellhub |
 | Healthcare | 10 | Atria, Evinova, Felix, Function Health, Maven Clinic, Natural Cycles, Roche, Teladoc Health, UnitedHealth Group, Virta Health |
@@ -134,7 +134,7 @@ Words appearing in 3 or more of the 113 stored titles. Counted from `title`, whi
 
 ## Stated org placement
 
-Recorded in `jd-source` front matter. **87 of 113** postings say where the role sits; the rest do not, which is itself a fact about the posting.
+Recorded in `jd-source` front matter. **88 of 114** postings say where the role sits; the rest do not, which is itself a fact about the posting.
 
 | Company | Placement as stated |
 |---|---|
@@ -204,6 +204,7 @@ Recorded in `jd-source` front matter. **87 of 113** postings say where the role 
 | Salesforce | Job Category: Program & Project Management (job-board metadata); team builds AI and automation tools for Customer Success Managers |
 | Slang AI | Reports to Head of Product; partners with the Lead Conversation Designer |
 | Soda | Growth team, reporting to a co-founder |
+| Spekit | Customer Success |
 | Splunk | Content Design and Information Architecture team |
 | Spotify | Annotation Platform Ops team, within the Content Platform R&D studio |
 | Spotify | Design And User Experience - Experience |
@@ -228,7 +229,7 @@ Recorded in `jd-source` front matter. **87 of 113** postings say where the role 
 
 ## Stated posting dates
 
-**16 of 113** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
+**16 of 114** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
 
 | Company | Posted | Added |
 |---|---|---|

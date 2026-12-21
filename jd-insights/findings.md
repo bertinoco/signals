@@ -2032,6 +2032,40 @@ posting describing the same shape — AI tooling built specifically for other
 internal writers or teams across multiple named functions, paired with an
 explicit disclaimer that the role itself does not do the writing.*
 
+**A "Forward Deployed" title applied to a content role, paired with personal
+content authorship plus AI-tooling construction — one instance.** Spekit's
+Forward Deployed Content Engineer is the first instance in this corpus of the
+"Forward Deployed" title pattern — a title paradigm associated with
+Palantir's engineering culture — applied to a content role. The posting
+frames the title in three stated parts: "Forward deployed: You're embedded
+in live customer builds alongside our Customer Success team, turning each
+customer's business into a Spekit org that fits how they sell and win,"
+"Content: The output is customer-facing content inside Spekit, plus the
+decks, pages and templates that support it," and "Engineer: You build the
+system behind generating beautiful content. That means breaking content work
+into steps, building an AI skill for each step, and connecting them into
+agents and workflows the whole team can reuse."
+
+The role shape paired with the title is the notable part: an IC embedded in
+live customer implementations who personally authors and ships the
+customer-facing content, while also building the reusable AI-skill/agent
+pipeline that generates it — content authorship and AI-tooling construction
+combined in the same role, rather than either alone.
+
+This is confirmed *not* a match to the Booksy Watching entry above ("An IC
+role built specifically to supply other internal teams' AI drafting, with an
+explicit non-writing disclaimer"). Spekit is the structural opposite: Booksy's
+role explicitly does not write product copy itself ("you won't write product
+copy yourself"), while Spekit's role explicitly does produce and ship the
+content ("The output is customer-facing content inside Spekit"). The two
+postings share AI-tooling construction but split on exactly the axis the
+Booksy entry's disclaimer turns on.
+
+One instance; note it, do not create a key. *Trigger to revisit: a second
+posting combining a "Forward Deployed" (or structurally similar
+embedded-with-customers) title with this same shape — personal content
+authorship paired with AI-tooling construction in one role.*
+
 ---
 
 # What this data cannot support
