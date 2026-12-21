@@ -21,14 +21,14 @@ alone — that is Step 2 of the audit process and this file does not amend it. I
 a finding here seems to justify an assignment, the finding has drifted from its
 evidence.
 
-Figures below are as of **106 entries, 2026-12-02**. They move. Regenerate
+Figures below are as of **116 entries, 2026-12-21**. They move. Regenerate
 `stats.md` before quoting any of them.
 
 ---
 
 ## Content standards are being pulled into central functions
 
-**What the data shows.** The `central-standards-function` signal now has 37
+**What the data shows.** The `central-standards-function` signal now has 41
 holders across 12 domains — Big Tech, Finance, Media, SaaS, Cybersecurity,
 Government, E-commerce, Retail, Consumer Goods, Healthcare, Legal, AdTech — up from 8 holders in 7 companies when this
 finding was first written. They describe it in their own words rather than a
@@ -55,9 +55,9 @@ and the other branch ends somewhere closer to platform engineering.
 
 ## The work has moved from producing content to producing systems
 
-**What the data shows.** Content systems design appears in 95 of 106 postings
-(90%). Enablement — building templates, playbooks, and guidance so other people
-can write — appears in 80 (75%). Both are more common than any craft
+**What the data shows.** Content systems design appears in 105 of 116 postings
+(91%). Enablement — building templates, playbooks, and guidance so other people
+can write — appears in 87 (75%). Both are more common than any craft
 responsibility.
 
 Several postings say outright that writing is not the job. CoLab: "not by
@@ -74,13 +74,13 @@ people who are excellent at the mechanism.
 
 ## AI fluency is a baseline, not a differentiator
 
-**What the data shows.** 74 of 106 postings (70%) expect the candidate to
+**What the data shows.** 82 of 116 postings (71%) expect the candidate to
 already be working with AI tools — not curious about them. HelloFresh names the
 tools: "Active usage of AI as a core part of your daily workflow… building
 rapid interactive prototypes (using tools like Claude Code, Gemini, or Figma
 AI)." Wealthsimple asks for "shipping your own code changes" via AI.
 
-The 32 postings that omit it are not the ones you would guess. Whether a
+The 34 postings that omit it are not the ones you would guess. Whether a
 content role involves AI does not track whether the employer builds AI. Two
 excluded records are AI companies posting content roles with no AI in the work
 at all: Google's YouTube Staff UX Content Designer, rejected because the JD
@@ -179,13 +179,29 @@ a competitor — SaaS still accounts for four of the ten included instances
 (CoLab, Docebo, Fin, Soda). Finance repeats three times, with Sanna,
 Sequence, and Intuit. Gap is the first Retail-domain instance.
 
+**Pending recheck, 2026-12-21.** This count was last touched at Intuit's
+addition (2026-10-23). 32 entries have been added to the corpus since, and
+none of them has been individually read against this pattern — that read is
+a judgment call about framing, not a structured-field count, so it isn't
+done here. A keyword scan (not a substitute for that read) turns up at least
+three plausible candidates not yet confirmed: Rocket ("You'll pair these
+tools with strong editorial judgment to ensure content remains accurate"),
+Invise ("AI handles much of the production, and you own the judgment: what's
+relevant, what's credible and what sounds like the client"), and Spekit ("We
+care more about your design taste, your AI fluency and your ability to learn
+than your years of experience"). Flagged rather than added; a proper audit
+of the 32 would confirm or rule out each one and update the count and domain
+spread accordingly.
+
 ## Nobody agrees what this work is worth
 
-**What the data shows.** Stated ranges run from **$65,000** (Insurify, Editor,
-AI Content Systems) to **$710,000** (Netflix, Staff Systems Designer,
-Language). Both have "Systems" in the title. 67 of 106 postings state a range —
-down from 22 of 29 (76%) when this was first written to 63% now, a real shift
-toward fewer postings disclosing comp, not just a bigger sample.
+**What the data shows.** Stated ranges run from **$37,200** (Spekit, Forward
+Deployed Content Engineer, a range scoped to Mexico) to **$710,000** (Netflix,
+Staff Systems Designer, Language). Restricted to US-scoped postings, the floor
+is Insurify's **$65,000** (Editor, AI Content Systems) — both it and Netflix's
+title carry "Systems." 73 of 116 postings state a range — down from 22 of 29
+(76%) when this was first written to 63% now, a real shift toward fewer
+postings disclosing comp, not just a bigger sample.
 
 **What I think it means.** An order of magnitude between two roles whose titles
 would sit next to each other in a search result is not a seniority gap; it is
@@ -220,11 +236,11 @@ design-system-compliant content patterns) carry more systems scope than a
 generic "Content Designer" title signals on its own. Separately,
 `jd-insights/patterns.md`'s "Roles defined by
 what they are not" device — a posting stating explicitly what its own role
-does *not* cover — is now at nine instances (Adobe, Sanna, Wealthsimple,
-HelloFresh, Meta, UKG, Docebo, Fin's Brand Voice Lead, Systems, Taxfix), up from the
-five recorded when that pattern note was first written, and has grown a
-second form: UKG states a matched "is / is not" pair rather than an
-exclusion sentence alone.
+does *not* cover — is now at ten instances (Adobe, Sanna, Wealthsimple,
+HelloFresh, Meta, UKG, Docebo, Fin's Brand Voice Lead, Systems, Taxfix,
+Booksy), up from the five recorded when that pattern note was first written,
+and has grown a second form: UKG states a matched "is / is not" pair rather
+than an exclusion sentence alone.
 
 **What I think it means.** This is the same underlying claim as "Nobody
 agrees what this work is worth" above, from a different angle: that finding
@@ -239,7 +255,7 @@ and employers are compensating for it in the two places that show up in a
 posting — the number, and the paragraph right under the title.
 
 This is thinner evidence than the compensation finding — five included
-signal/pattern holders, one excluded existence-evidence instance, plus nine
+signal/pattern holders, one excluded existence-evidence instance, plus ten
 disclaimer instances, no time dimension, and no claim here should be read as
 the problem worsening rather than simply being visible once enough postings
 are collected to notice it.
@@ -289,8 +305,13 @@ instance alongside Soda, Glean, and Deepgram: "Test changes with evals and
 keep the system reliable as output grows." Ibotta's Senior Content Designer,
 Conversational AI is a thirteenth, and the first in AdTech: "Set up a
 repeatable way to review the quality of AI-generated responses, and use what
-you learn to improve them." Thirteen companies, eight
-domains (Media, Big Tech ×2, SaaS ×4, Agency, E-commerce ×2, Finance, Legal, AdTech) — the
+you learn to improve them." Google's Senior UX Content Designer and Model
+Design, Analytics, Insights and Measurement is a fourteenth, and a third Big
+Tech instance alongside Anthropic and Perplexity: "Shape AI-powered
+advertiser experiences by writing clear system instructions, drafting AI
+evaluation frameworks (evals) for tone and accuracy, and defining quality
+standards for LLM-generated content." Fourteen companies, eight
+domains (Media, Big Tech ×3, SaaS ×4, Agency, E-commerce ×2, Finance, Legal, AdTech) — the
 `eval-infrastructure` signal this finding grounds.
 
 Two structurally similar postings were checked and stay excluded, for
@@ -317,17 +338,18 @@ being validated is language. A hiring filter built around "does the
 candidate's background show content craft" will systematically undercount
 this work. Expect this signal to be thin for a while — it names a real
 pattern, not yet a common one, and future JDs should be left to fill it out
-rather than backfilling every past posting with a passing mention. Nine more
+rather than backfilling every past posting with a passing mention. Ten more
 instances have landed since this was first written — Etsy (E-commerce), Huge
 (Agency), Deepgram (SaaS), Intuit (Finance), Deliveroo (E-commerce), Legora
-(Legal), Perplexity (Big Tech), Render (SaaS), and Ibotta (AdTech) —
-bringing this to thirteen companies across eight domains, past the point where it reads as two adjacent sectors' shared house
+(Legal), Perplexity (Big Tech), Render (SaaS), Ibotta (AdTech), and Google
+(Big Tech) —
+bringing this to fourteen companies across eight domains, past the point where it reads as two adjacent sectors' shared house
 style, though still worth a fresh read before calling it a settled
 discipline-wide pattern rather than a signal still filling out.
 
 ## Taxonomy work is starting to get its own title, and its own org
 
-**What the data shows.** 37 entries carry the `taxonomy` cluster. In 35, it's
+**What the data shows.** 38 entries carry the `taxonomy` cluster. In 36, it's
 one responsibility folded into a broader content-design, architecture, or
 strategy title: Wellhub's "Senior Global UX Writer, Content Systems",
 LinkedIn's "Staff Content Architect", Ally's "Content Architect." Still only
@@ -389,7 +411,7 @@ within either one.
 
 ## Content roles are appearing outside design orgs
 
-**What the data shows.** 83 of 106 postings state where the role sits (up from
+**What the data shows.** 90 of 116 postings state where the role sits (up from
 23 of 29 when this was first written; counted from the `orgPlacement` fields
 in `jd-source/`, excluding those that read "Not stated"), and the placements still do not
 cluster in design. HelloFresh files its Staff AI Content Designer under
@@ -400,12 +422,12 @@ tagged to two categories at once — Design, and Engineering and Product.
 
 The `content-marketing-adjacent` signal — marketing- or editorial-sited roles
 whose systems or AI responsibilities are substantive enough to include
-despite that placement — now has 15 holders, up from the 5 postings (CoLab,
+despite that placement — now has 17 holders, up from the 5 postings (CoLab,
 Insurify, The Ride Platform, Ally, Meta's AI Content Strategy Lead) originally
 named here. Note this signal isn't a perfect proxy for "sits in marketing":
 Insurify itself doesn't carry it (it's tagged `title-dilution` instead), so
 the two counts were never counting exactly the same thing. Worth a full
-re-read of org placement across the current 106 rather than treating 15 as a
+re-read of org placement across the current 116 rather than treating 17 as a
 direct update of "five."
 
 **What I think it means.** The discipline is being claimed by several
@@ -432,7 +454,7 @@ of 6 comparable postings claim any content-design lineage at all. Note: Fin
 has a second, later, *included* posting (Brand Voice Lead - Systems) that is
 not part of this lineage — the exclusion applies to the Staff AI Designer
 posting specifically, not to Fin as a company. This "2 of 6" count itself has
-not been re-checked against the current 106-entry corpus for new
+not been re-checked against the current 116-entry corpus for new
 conversation/model-design instances since this was written; treat it as
 dated pending that recheck.
 
@@ -447,10 +469,11 @@ direction is accelerating. Nothing here should be read as a trend over time.
 
 ## Content is being built for an agent as the reader, not only a person searching
 
-**What the data shows.** Nine entries carry the `geo-seo` signal, across four
+**What the data shows.** Ten entries carry the `geo-seo` signal, across four
 domains and spanning nearly the full life of this dataset so far: Phase2's
-Content Architect (Agency, 2026-05-24) and Accenture's Content Strategist,
-Agentic Commerce (Agency, 2026-06-10); The Ride Platform's AI-Powered Content
+Content Architect (Agency, 2026-05-24), Accenture's Content Strategist,
+Agentic Commerce (Agency, 2026-06-10), and Invise's Content Strategist
+(Agency, 2026-12-07); The Ride Platform's AI-Powered Content
 Systems Specialist (E-commerce, 2026-07-13); Zoom's AI Information Architect
 / Content Strategist (SaaS, 2026-07-29) and Render's Senior Content Engineer
 (SaaS, 2026-11-16); Ally Financial's Content Architect, Citizens' Content
@@ -478,7 +501,10 @@ and cite Render." Causa Prima, most directly: "We already write our content
 so agents recommend Causa Prima when companies ask how to pay their bills
 and get paid faster" — paired with "the first reader isn't a person. It's an
 agent, researching and shortlisting on behalf of someone who may never visit
-our site, deciding which company to mention. You write for both."
+our site, deciding which company to mention. You write for both." Invise:
+"You turn interviews with subject matter experts, reports and transcripts
+into content that positions clients as thought leaders and earns citations
+in AI search engines."
 
 Four domains, not one, and a span from the dataset's earliest entries to its
 most recent — this isn't a single industry's recruiting language, and it
@@ -487,7 +513,7 @@ isn't a sudden arrival either.
 **What I think it means.** Unlike taxonomy, which has started to break off
 into its own standalone title in a couple of instances (Meta's Taxonomist,
 Vinted's Taxonomist), GEO work has stayed folded inside a broader
-content-systems identity in every one of its nine instances so far — a
+content-systems identity in every one of its ten instances so far — a
 responsibility inside a "Content Architect," "Content Engineer," or "Content
 Strategist" title, never the title itself. That may just reflect where this
 dataset happens to be sampling from, but it's also consistent with GEO work
@@ -2131,7 +2157,7 @@ positioning. The dataset is filtered *toward* forward-leaning roles by
 construction. It shows what ambitious employers are asking for. It says nothing
 about the median content design job.
 
-**n = 106, over about 27 weeks (2026-05-24 to 2026-12-02).** Enough to notice a
+**n = 116, over about 30 weeks (2026-05-24 to 2026-12-21).** Enough to notice a
 pattern across companies. Not enough for a trend over time, and the entries
 are unevenly distributed — 15 landed in May (nine of them on a single day),
 25 in August alone.
