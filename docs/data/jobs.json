@@ -3,7 +3,7 @@
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
     "lastUpdated": "2026-12-21",
-    "totalEntries": 115
+    "totalEntries": 116
   },
   "entries": [
     {
@@ -3375,6 +3375,34 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-21",
       "quote": "Today content is a one-person function, so the role starts hands-on: writing, shipping and setting the standard directly."
+    },
+    {
+      "id": "coreweave-knowledge-architect-fleet",
+      "company": "CoreWeave",
+      "title": "Knowledge Architect, Fleet",
+      "domain": "Cloud",
+      "engagement": "Not specified",
+      "location": "Livingston, NJ; New York, NY; Sunnyvale, CA; or Bellevue, WA",
+      "remote": null,
+      "coreFrame": "The role is a dedicated Knowledge Architect embedded with Fleet Engineering's FROps team, bringing Knowledge Architecture's standards, templates, and information architecture to that team. It writes and maintains internal technical documentation for operations engineers, including systems documentation, workflows, runbooks, escalation guides, and a vocabulary glossary. It builds and maintains an onboarding curriculum with role-based paths for operations engineers, quarterbacks, and operations managers, and develops measurements for onboarding effectiveness, including time to productivity and new hire satisfaction. It owns the Confluence space structure, navigation, labeling, templates, and content lifecycle, consolidating duplicated or fragmented content. The posting states the role works directly with operations engineers, quarterbacks, operations managers, and subject matter experts to capture knowledge that today exists only informally, takes documentation requests through an intake process from scoping to publication, and runs recurring audits of published knowledge assets for accuracy, coverage, and discoverability, escalating staff-level strategy or standards decisions to the Staff Knowledge Architect.",
+      "clusters": [
+        "content-systems-design",
+        "technical-writing",
+        "taxonomy",
+        "enablement"
+      ],
+      "signals": [],
+      "compRange": {
+        "min": 134000,
+        "max": 179000,
+        "currency": "USD",
+        "covers": "base",
+        "scope": "New York, NY",
+        "extras": "discretionary bonus, equity awards"
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-21",
+      "quote": "You will work directly with operations engineers, quarterbacks, operations managers, and Fleet Engineering subject matter experts to capture knowledge that today exists only in people's heads, and you will own the Confluence structure, navigation, and content lifecycle that makes it findable."
     }
   ],
   "clusters": {
