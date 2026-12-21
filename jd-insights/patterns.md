@@ -360,6 +360,11 @@ Retained deliberately in `jd-source`, since they are facts about the posting:
   `jd-source/render-senior-content-engineer.md`'s `orgPlacement` to the two
   distinct values it actually names, "Marketing / Developer Experience";
   the archive itself keeps the chrome's doubled text verbatim.
+- **Quantum**'s Head of Content posting ends a qualifications bullet mid-word
+  with a stray fragment from what reads as a repeated page header: "A builder
+  who sees a gap, makes the case and fixes it.Head f". The bullet itself
+  reads as complete at "...makes the case and fixes it."; "Head f" is leftover
+  scrape noise, not posting text. Retained verbatim in the archive.
 
 Six of the stored quotes needed a character corrected to match their source —
 five apostrophes and one hyphen. None was visible on screen.

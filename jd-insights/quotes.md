@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **113 of 114** entries carry one.
+Every stored quote, verbatim from the posting. **114 of 115** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -462,6 +462,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > By architecting content for both human users and machine learning systems, this role ensures clients capture opportunities across traditional search, generative engine optimization (GEO), and AI-powered experiences.
 
 `phase2-content-architect` · added 2026-05-24
+
+### Quantum — Head of Content
+
+> Today content is a one-person function, so the role starts hands-on: writing, shipping and setting the standard directly.
+
+`quantum-head-of-content` · added 2026-12-21
 
 ### Red Bull — Senior Specialist – Knowledge Semantics and AI-Ready Content
 
