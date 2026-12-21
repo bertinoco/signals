@@ -2066,6 +2066,34 @@ posting combining a "Forward Deployed" (or structurally similar
 embedded-with-customers) title with this same shape — personal content
 authorship paired with AI-tooling construction in one role.*
 
+**An iGaming/affiliate-marketing business model paired with
+regulated-multi-market compliance ownership as a stated content
+responsibility — one instance, 2026-12-21.** Quantum's Head of Content is the
+first entry in this corpus describing an iGaming/affiliate-marketing business
+model alongside compliance-heavy content ownership spanning multiple
+regulated verticals and markets. The posting states: "Own compliance
+standards and training for content, covering advertising standards,
+responsible gambling requirements and consumer law in every market we
+operate in."
+
+The company structure is itself distinctive — a performance/affiliate
+marketing business ("Our growth is driven by data-driven affiliate marketing
+built for performance from day one") operating across iGaming (US and UK)
+and Rewards/cashback (UK, with the US next) — and the compliance ownership
+spans both verticals and both markets at once, in the same bullet.
+
+This is a different shape from the corpus's existing compliance-adjacent
+entries, which skew financial-services regulation (e.g. finance-sector
+governance work). Here the compliance domain is gambling-specific advertising
+and responsible-gambling law, not financial services regulation, paired with
+an affiliate/performance-marketing company structure rather than a direct
+consumer-product company.
+
+One instance; note it, do not create a key. *Trigger to revisit: a second
+posting describing content work in a regulated-vertical, affiliate/
+performance-marketing business model with similar multi-market compliance
+ownership.*
+
 ---
 
 # What this data cannot support

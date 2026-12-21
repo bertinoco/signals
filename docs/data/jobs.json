@@ -3,7 +3,7 @@
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
     "lastUpdated": "2026-12-21",
-    "totalEntries": 114
+    "totalEntries": 115
   },
   "entries": [
     {
@@ -3352,6 +3352,29 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-21",
       "quote": "That means breaking content work into steps, building an AI skill for each step, and connecting them into agents and workflows the whole team can reuse."
+    },
+    {
+      "id": "quantum-head-of-content",
+      "company": "Quantum",
+      "title": "Head of Content",
+      "domain": "AdTech",
+      "engagement": "Full time",
+      "location": "London",
+      "remote": "hybrid",
+      "coreFrame": "The role is the first to lead content at Quantum. The JD states that content is currently a one-person function, so the role begins hands-on, writing, shipping, and setting the standard directly, across the company's iGaming and Rewards verticals in the UK and US. It owns content strategy, tone of voice, and brand language across every Quantum brand, market, and vertical, and builds and maintains messaging frameworks, guidelines, and content toolkits. It owns compliance standards and training for content, covering advertising standards, responsible gambling requirements, and consumer law in every market the company operates in, and owns the content library, version control, and governance across brands. The posting states that, after auditing how content is made today and building a business case, the role will design an operating model, define roles, and hire the first team members.",
+      "clusters": [
+        "content-systems-design",
+        "ai-content-governance"
+      ],
+      "signals": [
+        "governance-as-value-prop",
+        "central-standards-function",
+        "ai-native-expectation",
+        "content-marketing-adjacent"
+      ],
+      "sourceUrl": null,
+      "dateAdded": "2026-12-21",
+      "quote": "Today content is a one-person function, so the role starts hands-on: writing, shipping and setting the standard directly."
     }
   ],
   "clusters": {

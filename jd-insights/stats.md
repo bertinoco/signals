@@ -3,23 +3,23 @@
 
 # Stats
 
-Dataset state: **114 entries**, `meta.lastUpdated` 2026-12-21. Generated 2026-12-21.
+Dataset state: **115 entries**, `meta.lastUpdated` 2026-12-21. Generated 2026-12-21.
 
 Every figure here is counted from `docs/data/jobs.json`. If you quote one in something published, quote the entry count with it — these move.
 
 ## Headline
 
-- **114** entries across **102** companies and **17** domains
+- **115** entries across **103** companies and **17** domains
 - Date range: 2026-05-24 to 2026-12-21
 
 ## Responsibility clusters
 
 | | Entries | Share |
 |---|---:|---:|
-| Content systems design | 103 | 90% |
+| Content systems design | 104 | 90% |
 | Enablement & team upskilling | 86 | 75% |
-| AI tooling & automation | 81 | 71% |
-| AI-generated content governance | 52 | 46% |
+| AI tooling & automation | 81 | 70% |
+| AI-generated content governance | 53 | 46% |
 | Terminology & language governance | 40 | 35% |
 | Taxonomy & information architecture | 37 | 32% |
 | Localization & internationalization | 19 | 17% |
@@ -29,15 +29,15 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 | | Entries | Share |
 |---|---:|---:|
-| AI fluency expected | 81 | 71% |
-| Governance emphasized | 45 | 39% |
-| Central standards function | 40 | 35% |
+| AI fluency expected | 82 | 71% |
+| Governance emphasized | 46 | 40% |
+| Central standards function | 41 | 36% |
 | Model behavior design | 40 | 35% |
 | Enabler, not bottleneck | 37 | 32% |
-| Content systems for marketers | 16 | 14% |
+| Content systems for marketers | 17 | 15% |
 | Language as infrastructure | 15 | 13% |
 | Evaluation infrastructure | 14 | 12% |
-| Human in the loop | 12 | 11% |
+| Human in the loop | 12 | 10% |
 | Structured for agent retrieval | 11 | 10% |
 | GEO & SEO | 10 | 9% |
 | Accessibility as structural constraint | 9 | 8% |
@@ -49,7 +49,7 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 ## Compensation
 
-- Stated in **72 of 114** entries (60 USD, 6 CAD, 4 GBP, 2 EUR)
+- Stated in **72 of 115** entries (60 USD, 6 CAD, 4 GBP, 2 EUR)
 - Full spread: **$37,200** to **$710,000**
 - USD medians: **$142,000** low, **$189,300** high
 - `covers`: 42 base, 28 unstated, 2 total
@@ -80,20 +80,20 @@ Read the n column before quoting any of these. A median over fewer than roughly 
 
 ## Title vocabulary
 
-Words appearing in 3 or more of the 114 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
+Words appearing in 3 or more of the 115 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
 
 | Word | Titles | Share |
 |---|---:|---:|
-| Content | 77 | 68% |
+| Content | 78 | 68% |
 | Designer | 54 | 47% |
 | Senior | 31 | 27% |
 | AI | 24 | 21% |
 | UX | 23 | 20% |
-| Staff | 20 | 18% |
+| Staff | 20 | 17% |
 | Writer | 14 | 12% |
 | Design | 13 | 11% |
-| Engineer | 12 | 11% |
-| Systems | 12 | 11% |
+| Engineer | 12 | 10% |
+| Systems | 12 | 10% |
 | Lead | 10 | 9% |
 | Strategist | 9 | 8% |
 | Architect | 8 | 7% |
@@ -103,7 +103,7 @@ Words appearing in 3 or more of the 114 stored titles. Counted from `title`, whi
 | Manager | 6 | 5% |
 | Experience | 6 | 5% |
 | Principal | 5 | 4% |
-| Language | 4 | 4% |
+| Language | 4 | 3% |
 | Knowledge | 3 | 3% |
 | Specialist | 3 | 3% |
 | Sr | 3 | 3% |
@@ -123,18 +123,18 @@ Words appearing in 3 or more of the 114 stored titles. Counted from `title`, whi
 | Media | 5 | Netflix, Spotify, Wrtn Technologies |
 | Retail | 2 | Adidas, Gap Inc. |
 | Legal | 2 | Harvey, Legora |
+| AdTech | 2 | Ibotta, Quantum |
 | Automotive | 1 | GM |
 | Cybersecurity | 1 | Gen Digital |
 | Government | 1 | Government Digital Service |
 | Logistics | 1 | Relay |
 | Travel | 1 | Booking.com |
 | Consumer Goods | 1 | Red Bull |
-| AdTech | 1 | Ibotta |
 | Insurance | 1 | Allstate |
 
 ## Stated org placement
 
-Recorded in `jd-source` front matter. **88 of 114** postings say where the role sits; the rest do not, which is itself a fact about the posting.
+Recorded in `jd-source` front matter. **89 of 115** postings say where the role sits; the rest do not, which is itself a fact about the posting.
 
 | Company | Placement as stated |
 |---|---|
@@ -196,6 +196,7 @@ Recorded in `jd-source` front matter. **88 of 114** postings say where the role 
 | Perplexity | Design Systems team |
 | Personio | Localisation team, within Product, Technology & Design |
 | Phase2 | Reports to: Director, Marketing Services |
+| Quantum | Department: Marketing, reporting to the Creative Director |
 | Red Bull | Global Data Knowledge Management team |
 | Relay | Design team, Department: Technology |
 | Render | Marketing / Developer Experience |
@@ -229,7 +230,7 @@ Recorded in `jd-source` front matter. **88 of 114** postings say where the role 
 
 ## Stated posting dates
 
-**16 of 114** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
+**16 of 115** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
 
 | Company | Posted | Added |
 |---|---|---|
