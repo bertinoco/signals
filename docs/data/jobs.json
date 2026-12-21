@@ -2,8 +2,8 @@
   "meta": {
     "title": "BCO Content Skills Tracker",
     "description": "A curated skills tracker for the content design community.",
-    "lastUpdated": "2026-12-15",
-    "totalEntries": 113
+    "lastUpdated": "2026-12-21",
+    "totalEntries": 114
   },
   "entries": [
     {
@@ -3322,6 +3322,36 @@
       "sourceUrl": null,
       "dateAdded": "2026-12-15",
       "quote": "Oversees the  conversational AI design process across multi-disciplinary teams, helping educate all UX designers on how to collaborate with other disciplines."
+    },
+    {
+      "id": "spekit-forward-deployed-content-engineer",
+      "company": "Spekit",
+      "title": "Forward Deployed Content Engineer",
+      "domain": "SaaS",
+      "engagement": "Full time",
+      "location": "Mexico",
+      "remote": true,
+      "coreFrame": "The role is embedded in live customer implementations alongside the Customer Success team, turning each customer's business into a Spekit org that fits how they sell and win. It produces customer-facing content inside Spekit — decks, pages, and templates — and builds the system that generates it, breaking the build into discrete steps, building an AI skill for each step, and connecting the skills into agents and workflows the team can reuse. It adapts that structure to each customer's industry and business reality, so that a healthcare company, a fintech, a nonprofit, and a SaaS company do not receive the same structure. It holds a quality bar across every build, reviews content from across the team, and documents its process so the build pipeline can keep maturing. It uses Spekit's own AI Content Builder and gives feedback the posting states will shape how the product evolves. The posting states this is not a software engineering role and does not require a computer science background.",
+      "clusters": [
+        "content-systems-design",
+        "ai-tooling",
+        "enablement"
+      ],
+      "signals": [
+        "language-infrastructure",
+        "ai-native-expectation"
+      ],
+      "compRange": {
+        "min": 37200,
+        "max": 50400,
+        "currency": "USD",
+        "covers": null,
+        "scope": "Mexico",
+        "extras": null
+      },
+      "sourceUrl": null,
+      "dateAdded": "2026-12-21",
+      "quote": "That means breaking content work into steps, building an AI skill for each step, and connecting them into agents and workflows the whole team can reuse."
     }
   ],
   "clusters": {
