@@ -3,27 +3,27 @@
 
 # Stats
 
-Dataset state: **115 entries**, `meta.lastUpdated` 2026-12-21. Generated 2026-12-21.
+Dataset state: **116 entries**, `meta.lastUpdated` 2026-12-21. Generated 2026-12-21.
 
 Every figure here is counted from `docs/data/jobs.json`. If you quote one in something published, quote the entry count with it — these move.
 
 ## Headline
 
-- **115** entries across **103** companies and **17** domains
+- **116** entries across **104** companies and **18** domains
 - Date range: 2026-05-24 to 2026-12-21
 
 ## Responsibility clusters
 
 | | Entries | Share |
 |---|---:|---:|
-| Content systems design | 104 | 90% |
-| Enablement & team upskilling | 86 | 75% |
+| Content systems design | 105 | 91% |
+| Enablement & team upskilling | 87 | 75% |
 | AI tooling & automation | 81 | 70% |
 | AI-generated content governance | 53 | 46% |
-| Terminology & language governance | 40 | 35% |
-| Taxonomy & information architecture | 37 | 32% |
-| Localization & internationalization | 19 | 17% |
-| Technical writing & documentation | 19 | 17% |
+| Terminology & language governance | 40 | 34% |
+| Taxonomy & information architecture | 38 | 33% |
+| Technical writing & documentation | 20 | 17% |
+| Localization & internationalization | 19 | 16% |
 
 ## Skill signals
 
@@ -31,14 +31,14 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 |---|---:|---:|
 | AI fluency expected | 82 | 71% |
 | Governance emphasized | 46 | 40% |
-| Central standards function | 41 | 36% |
-| Model behavior design | 40 | 35% |
+| Central standards function | 41 | 35% |
+| Model behavior design | 40 | 34% |
 | Enabler, not bottleneck | 37 | 32% |
 | Content systems for marketers | 17 | 15% |
 | Language as infrastructure | 15 | 13% |
 | Evaluation infrastructure | 14 | 12% |
 | Human in the loop | 12 | 10% |
-| Structured for agent retrieval | 11 | 10% |
+| Structured for agent retrieval | 11 | 9% |
 | GEO & SEO | 10 | 9% |
 | Accessibility as structural constraint | 9 | 8% |
 | Structured data | 7 | 6% |
@@ -49,42 +49,42 @@ Every figure here is counted from `docs/data/jobs.json`. If you quote one in som
 
 ## Compensation
 
-- Stated in **72 of 115** entries (60 USD, 6 CAD, 4 GBP, 2 EUR)
+- Stated in **73 of 116** entries (61 USD, 6 CAD, 4 GBP, 2 EUR)
 - Full spread: **$37,200** to **$710,000**
-- USD medians: **$142,000** low, **$189,300** high
-- `covers`: 42 base, 28 unstated, 2 total
+- USD medians: **$140,000** low, **$188,600** high
+- `covers`: 43 base, 28 unstated, 2 total
 
 ## Compensation by signal
 
-USD entries only (60 of 72 stated ranges). Signals carried by at least 3 of them.
+USD entries only (61 of 73 stated ranges). Signals carried by at least 3 of them.
 
 | Signal | n | Median low | Median high | vs. all USD |
 |---|---:|---:|---:|---:|
-| **All USD entries** | 60 | $142,000 | $189,300 | — |
-| Enabler, not bottleneck | 18 | $146,650 | $232,750 | +$43,450 |
-| Evaluation infrastructure | 10 | $160,000 | $230,000 | +$40,700 |
-| Language as infrastructure | 9 | $146,300 | $216,000 | +$26,700 |
-| Content work under new titles | 4 | $154,100 | $213,350 | +$24,050 |
-| Model behavior design | 23 | $146,500 | $209,000 | +$19,700 |
-| Central standards function | 24 | $145,700 | $203,000 | +$13,700 |
-| AI fluency expected | 39 | $145,100 | $200,000 | +$10,700 |
-| Governance emphasized | 26 | $159,500 | $195,000 | +$5,700 |
-| Accessibility as structural constraint | 6 | $152,550 | $189,300 | — |
-| Human in the loop | 5 | $136,000 | $173,250 | −$16,050 |
-| Content systems for marketers | 8 | $118,750 | $173,000 | −$16,300 |
-| Structured for agent retrieval | 5 | $140,000 | $160,000 | −$29,300 |
-| GEO & SEO | 7 | $110,000 | $157,800 | −$31,500 |
-| Structured data | 6 | $112,500 | $153,900 | −$35,400 |
+| **All USD entries** | 61 | $140,000 | $188,600 | — |
+| Enabler, not bottleneck | 18 | $146,650 | $232,750 | +$44,150 |
+| Evaluation infrastructure | 10 | $160,000 | $230,000 | +$41,400 |
+| Language as infrastructure | 9 | $146,300 | $216,000 | +$27,400 |
+| Content work under new titles | 4 | $154,100 | $213,350 | +$24,750 |
+| Model behavior design | 23 | $146,500 | $209,000 | +$20,400 |
+| Central standards function | 24 | $145,700 | $203,000 | +$14,400 |
+| AI fluency expected | 39 | $145,100 | $200,000 | +$11,400 |
+| Governance emphasized | 26 | $159,500 | $195,000 | +$6,400 |
+| Accessibility as structural constraint | 6 | $152,550 | $189,300 | +$700 |
+| Human in the loop | 5 | $136,000 | $173,250 | −$15,350 |
+| Content systems for marketers | 8 | $118,750 | $173,000 | −$15,600 |
+| Structured for agent retrieval | 5 | $140,000 | $160,000 | −$28,600 |
+| GEO & SEO | 7 | $110,000 | $157,800 | −$30,800 |
+| Structured data | 6 | $112,500 | $153,900 | −$34,700 |
 
 Read the n column before quoting any of these. A median over fewer than roughly eight entries moves substantially when one more lands, so the smaller groups are indicative rather than conclusive.
 
 ## Title vocabulary
 
-Words appearing in 3 or more of the 115 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
+Words appearing in 3 or more of the 116 stored titles. Counted from `title`, which is stored verbatim — so this reflects what employers wrote, not what the site renders.
 
 | Word | Titles | Share |
 |---|---:|---:|
-| Content | 78 | 68% |
+| Content | 78 | 67% |
 | Designer | 54 | 47% |
 | Senior | 31 | 27% |
 | AI | 24 | 21% |
@@ -95,8 +95,8 @@ Words appearing in 3 or more of the 115 stored titles. Counted from `title`, whi
 | Engineer | 12 | 10% |
 | Systems | 12 | 10% |
 | Lead | 10 | 9% |
+| Architect | 9 | 8% |
 | Strategist | 9 | 8% |
-| Architect | 8 | 7% |
 | Conversation | 8 | 7% |
 | Conversational | 8 | 7% |
 | Product | 7 | 6% |
@@ -104,7 +104,7 @@ Words appearing in 3 or more of the 115 stored titles. Counted from `title`, whi
 | Experience | 6 | 5% |
 | Principal | 5 | 4% |
 | Language | 4 | 3% |
-| Knowledge | 3 | 3% |
+| Knowledge | 4 | 3% |
 | Specialist | 3 | 3% |
 | Sr | 3 | 3% |
 | Model | 3 | 3% |
@@ -131,10 +131,11 @@ Words appearing in 3 or more of the 115 stored titles. Counted from `title`, whi
 | Travel | 1 | Booking.com |
 | Consumer Goods | 1 | Red Bull |
 | Insurance | 1 | Allstate |
+| Cloud | 1 | CoreWeave |
 
 ## Stated org placement
 
-Recorded in `jd-source` front matter. **89 of 115** postings say where the role sits; the rest do not, which is itself a fact about the posting.
+Recorded in `jd-source` front matter. **90 of 116** postings say where the role sits; the rest do not, which is itself a fact about the posting.
 
 | Company | Placement as stated |
 |---|---|
@@ -159,6 +160,7 @@ Recorded in `jd-source` front matter. **89 of 115** postings say where the role 
 | Citizens | Digital Content Experience Strategy team, reporting to Head of Web Experience; department listed as Marketing, Digital Experience, and Communications |
 | Cleo | > |
 | CoLab | Not stated as a department; the role works closely with the CMO |
+| CoreWeave | Sits within Knowledge Architecture and works day-to-day with FRO-OED (Onboarding, Education, and Documentation) as its primary stakeholder, per the posting's own words. |
 | DeepMind | Trust and Safety, GeminiApp, DeepMind |
 | Deepgram | Product (reports to the Director of Product Design, Staff IC) |
 | Deliveroo | Product team (Design & Engineering), supporting AI-powered support across Deliveroo, DoorDash and Wolt |
@@ -230,7 +232,7 @@ Recorded in `jd-source` front matter. **89 of 115** postings say where the role 
 
 ## Stated posting dates
 
-**16 of 115** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
+**16 of 116** postings state a date. Where both exist, the gap to `dateAdded` varies enough that one is not a proxy for the other.
 
 | Company | Posted | Added |
 |---|---|---|

@@ -3,7 +3,7 @@
 
 # Quotes
 
-Every stored quote, verbatim from the posting. **114 of 115** entries carry one.
+Every stored quote, verbatim from the posting. **115 of 116** entries carry one.
 
 These are the lines that anchor each entry's cluster and signal assignments, so they are the strongest citable evidence in the dataset. Each is checked against its `jd-source` archive before commit.
 
@@ -156,6 +156,12 @@ These are the lines that anchor each entry's cluster and signal assignments, so 
 > As Content Systems Architect, your job is to own the execution and growth of those series — not by writing content yourself, but by building AI-powered systems.
 
 `colab-content-systems-architect` · added 2026-05-24
+
+### CoreWeave — Knowledge Architect, Fleet
+
+> You will work directly with operations engineers, quarterbacks, operations managers, and Fleet Engineering subject matter experts to capture knowledge that today exists only in people's heads, and you will own the Confluence structure, navigation, and content lifecycle that makes it findable.
+
+`coreweave-knowledge-architect-fleet` · added 2026-12-21
 
 ### Coupang — Senior Content Strategist (Core UX)
 

@@ -2094,6 +2094,31 @@ posting describing content work in a regulated-vertical, affiliate/
 performance-marketing business model with similar multi-market compliance
 ownership.*
 
+**"Knowledge Architect" as a recurring title, now across two domains — 2
+instances, 2026-12-21.** CoreWeave's Knowledge Architect, Fleet is the second
+instance in this corpus of the "Knowledge Architect" title, after Notion's CX
+Knowledge Architect (`notion-cx-knowledge-architect`). The two sit in
+different domains — SaaS (Notion) and Cloud (CoreWeave) — which is stronger
+cross-domain evidence per Step 4's weighting than a same-domain repeat would
+be.
+
+Both instances ground entirely inside existing clusters and signals
+(`content-systems-design`, `taxonomy`, `enablement`, `technical-writing` for
+CoreWeave; a similar set for Notion) — the recurring title does not itself
+imply a new cluster or signal key. What's worth tracking is the title and
+discipline shape underneath it: both postings describe a dedicated
+information-architecture function over internal documentation and
+onboarding content, and CoreWeave's posting states its own career ladder for
+the title ("Escalate work requiring staff-level strategy or standards
+decisions to the Staff Knowledge Architect"), suggesting this is an
+established discipline name at CoreWeave rather than a one-off title choice
+for this posting.
+
+Two instances, in different domains; note it, do not create a key. *Trigger
+to revisit: a third "Knowledge Architect" instance, ideally in a third
+domain, which would raise this from a cross-domain pair to a confirmed
+recurring title pattern.*
+
 ---
 
 # What this data cannot support

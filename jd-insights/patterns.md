@@ -968,3 +968,14 @@ language in the posting is in its named deliverables and tools ("flow
 diagrams and prototypes using industry software like Figma, Mural, Visio,
 Voiceflow, and CX Agent Studio") rather than in the repeated phrase itself.
 One instance; nothing yet to compare it against.
+
+## An uncorrected typo in an internal team reference
+
+**CoreWeave**'s Knowledge Architect, Fleet reads "Under the guidance of KA
+managerment and FRO-OED, assist in building and maintaining the FROps
+onboarding curriculum..." — "managerment" for "management," left uncorrected
+in the posting as published. The posting is otherwise dense with internal
+shorthand for its own org structure (FROps, FRO-OED, KA, "quarterbacks" as a
+named role), consistent with a posting drafted by the hiring team itself
+rather than passed through a central recruiting or copy-editing function.
+One instance; nothing yet to compare it against.
